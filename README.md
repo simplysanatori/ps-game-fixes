@@ -4,7 +4,7 @@ Widescreen patches, 60 FPS patches, fixes, translations, cheats and texture pack
 
 ## What is here
 
-- 147 entries in [catalog/mods.json](catalog/mods.json): 47 widescreen, 39 frame rate, 30 graphics, 22 fan translations, 9 region fixes
+- 148 entries in [catalog/mods.json](catalog/mods.json): 47 widescreen, 39 frame rate, 30 graphics, 22 fan translations, 9 region fixes, 1 gameplay
 - 21 texture packs in [catalog/textures.json](catalog/textures.json): 18 PS2, 3 PSP
 - 5 cheat collections in [catalog/cheats.json](catalog/cheats.json)
 - Our own fixes, one folder per game under `games/` (none yet)
