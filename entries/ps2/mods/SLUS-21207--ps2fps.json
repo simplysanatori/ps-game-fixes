@@ -1,0 +1,28 @@
+[
+  {
+    "id": "ps2-slus21207-no-interlacing",
+    "console": "ps2",
+    "name": "No-Interlacing",
+    "title": "Dragon Quest VIII - Journey of the Cursed King (NTSC-U)",
+    "serials": [
+      "SLUS-21207"
+    ],
+    "crc": "F4715852",
+    "kind": "pnach",
+    "lines": [
+      "patch=0,EE,003B5C58,word,001467AC",
+      "patch=0,EE,003B5C5C,word,001467C4",
+      "patch=0,EE,003B5C60,word,001467DC",
+      "patch=0,EE,001A0DD4,word,00000000"
+    ],
+    "category": "graphics",
+    "author": "heavyjam",
+    "author_url": "https://github.com/heavyjam-code",
+    "licence": "Not stated",
+    "homepage": "https://github.com/heavyjam-code/pcsx2-cheats-n-patches",
+    "updated": "2026-11-28",
+    "notes": "Outputs progressive 480p instead of interlaced 480i. The source also sets gsinterlacemode=1, which is not carried in lines.",
+    "verified": false,
+    "recommended": false
+  }
+]

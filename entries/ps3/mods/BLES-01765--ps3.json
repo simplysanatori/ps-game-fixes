@@ -1,0 +1,24 @@
+[
+  {
+    "id": "ps3-bles-01765-unlock-fps",
+    "console": "ps3",
+    "kind": "builtin",
+    "emulator": "rpcs3",
+    "code_name": "Unlock FPS",
+    "category": "framerate",
+    "name": "Unlock FPS",
+    "title": "Dark Souls: Prepare to Die Edition",
+    "serials": [
+      "BLES-01765"
+    ],
+    "hash": "PPU-03679186107dbc5525c9527efdab0f4818d3a5b4",
+    "author": "Pappapatu",
+    "author_url": "",
+    "updated": "",
+    "licence": "Not stated",
+    "homepage": "https://rpcs3.net/compatibility?patch&api=v1&v=1.2",
+    "notes": "Removes the frame rate limit so the game can run above 30 FPS. Enable it in RPCS3's Patch Manager.",
+    "verified": false,
+    "recommended": false
+  }
+]

@@ -1,0 +1,46 @@
+[
+  {
+    "id": "ps3-bcus-98176-unlock-fps",
+    "console": "ps3",
+    "kind": "builtin",
+    "emulator": "rpcs3",
+    "code_name": "Unlock FPS",
+    "category": "framerate",
+    "name": "Unlock FPS",
+    "title": "Resistance 3",
+    "serials": [
+      "BCUS-98176"
+    ],
+    "hash": "PPU-4aa1887bfdd285e3026e6a97d65ed617ddcf4789",
+    "author": "Whatcookie, boma, digant73",
+    "author_url": "",
+    "updated": "",
+    "licence": "Not stated",
+    "homepage": "https://rpcs3.net/compatibility?patch&api=v1&v=1.2",
+    "notes": "Removes the frame rate limit so the game can run above 30 FPS. Enable it in RPCS3's Patch Manager.",
+    "verified": false,
+    "recommended": false
+  },
+  {
+    "id": "ps3-bcus-98176-disable-depth-of-field",
+    "console": "ps3",
+    "kind": "builtin",
+    "emulator": "rpcs3",
+    "code_name": "Disable Depth of Field",
+    "category": "graphics",
+    "name": "Disable Depth of Field",
+    "title": "Resistance 3",
+    "serials": [
+      "BCUS-98176"
+    ],
+    "hash": "PPU-4aa1887bfdd285e3026e6a97d65ed617ddcf4789",
+    "author": "digant73",
+    "author_url": "",
+    "updated": "",
+    "licence": "Not stated",
+    "homepage": "https://rpcs3.net/compatibility?patch&api=v1&v=1.2",
+    "notes": "Turns off the depth of field effect. Enable it in RPCS3's Patch Manager.",
+    "verified": false,
+    "recommended": false
+  }
+]

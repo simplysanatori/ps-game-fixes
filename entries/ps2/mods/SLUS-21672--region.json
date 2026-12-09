@@ -1,0 +1,22 @@
+[
+  {
+    "id": "ps2-slus-21672-progressive-scan",
+    "console": "ps2",
+    "name": "Progressive Scan",
+    "title": "Guitar Hero III - Legends of Rock",
+    "serials": ["SLUS-21672"],
+    "crc": ["A46E2D44"],
+    "kind": "pnach",
+    "category": "region",
+    "lines": [
+      "patch=1,EE,00368770,extended,00000001"
+    ],
+    "author": "Mahoneyt944",
+    "licence": "Not stated",
+    "homepage": "https://github.com/PCSX2/pcsx2_patches/blob/main/patches/SLUS-21672_A46E2D44.pnach",
+    "updated": "2026-03",
+    "notes": "Sets the video output mode to progressive scan at start. The pnach file's CRC is A46E2D44.",
+    "verified": false,
+    "recommended": false
+  }
+]

@@ -1,0 +1,46 @@
+[
+  {
+    "id": "ps3-blus-30061-full-60-fps",
+    "console": "ps3",
+    "kind": "builtin",
+    "emulator": "rpcs3",
+    "code_name": "Full 60FPS",
+    "category": "framerate",
+    "name": "Full 60 FPS",
+    "title": "Burnout Paradise",
+    "serials": [
+      "BLUS-30061"
+    ],
+    "hash": "PPU-c1701baaa053fa811968301a2749cbfb011c9930",
+    "author": "Alexis",
+    "author_url": "",
+    "updated": "",
+    "licence": "Not stated",
+    "homepage": "https://rpcs3.net/compatibility?patch&api=v1&v=1.2",
+    "notes": "Runs the game at 60 FPS. Enable it in RPCS3's Patch Manager.",
+    "verified": false,
+    "recommended": false
+  },
+  {
+    "id": "ps3-blus-30061-motion-blur-control",
+    "console": "ps3",
+    "kind": "builtin",
+    "emulator": "rpcs3",
+    "code_name": "Motion Blur Control",
+    "category": "graphics",
+    "name": "Motion Blur Control",
+    "title": "Burnout Paradise",
+    "serials": [
+      "BLUS-30061"
+    ],
+    "hash": "PPU-c1701baaa053fa811968301a2749cbfb011c9930",
+    "author": "Alexis",
+    "author_url": "",
+    "updated": "",
+    "licence": "Not stated",
+    "homepage": "https://rpcs3.net/compatibility?patch&api=v1&v=1.2",
+    "notes": "Adjusts the motion blur. Enable it in RPCS3's Patch Manager.",
+    "verified": false,
+    "recommended": false
+  }
+]

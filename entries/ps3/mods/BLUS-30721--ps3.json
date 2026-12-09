@@ -1,0 +1,46 @@
+[
+  {
+    "id": "ps3-blus-30721-unlock-fps",
+    "console": "ps3",
+    "kind": "builtin",
+    "emulator": "rpcs3",
+    "code_name": "Unlock FPS",
+    "category": "framerate",
+    "name": "Unlock FPS",
+    "title": "Asura's Wrath",
+    "serials": [
+      "BLUS-30721"
+    ],
+    "hash": "PPU-83096111daff850cc92b637aec1780c4079e1c58",
+    "author": "Whatcookie",
+    "author_url": "",
+    "updated": "",
+    "licence": "Not stated",
+    "homepage": "https://rpcs3.net/compatibility?patch&api=v1&v=1.2",
+    "notes": "Removes the frame rate limit so the game can run above 30 FPS. Enable it in RPCS3's Patch Manager.",
+    "verified": false,
+    "recommended": false
+  },
+  {
+    "id": "ps3-blus-30721-disable-motion-blur",
+    "console": "ps3",
+    "kind": "builtin",
+    "emulator": "rpcs3",
+    "code_name": "Disable Motion Blur",
+    "category": "graphics",
+    "name": "Disable Motion Blur",
+    "title": "Asura's Wrath",
+    "serials": [
+      "BLUS-30721"
+    ],
+    "hash": "PPU-83096111daff850cc92b637aec1780c4079e1c58",
+    "author": "boma",
+    "author_url": "",
+    "updated": "",
+    "licence": "Not stated",
+    "homepage": "https://rpcs3.net/compatibility?patch&api=v1&v=1.2",
+    "notes": "Turns off the motion blur effect. Enable it in RPCS3's Patch Manager.",
+    "verified": false,
+    "recommended": false
+  }
+]

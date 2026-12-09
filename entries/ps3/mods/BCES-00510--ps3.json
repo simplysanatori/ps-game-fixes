@@ -1,0 +1,56 @@
+[
+  {
+    "id": "ps3-bces-00510-disable-motion-blur",
+    "console": "ps3",
+    "kind": "builtin",
+    "emulator": "rpcs3",
+    "code_name": "Disable Motion Blur",
+    "category": "graphics",
+    "name": "Disable Motion Blur",
+    "title": "God of War 3 (God of War III)",
+    "serials": [
+      "BCES-00510",
+      "BCES-00799",
+      "BCUS-98111",
+      "BCJS-37001",
+      "BCAS-25003",
+      "BCKS-15003"
+    ],
+    "hash": "PPU-19724fde16a5b111b7b4d2a065f5dccaf8e01962",
+    "author": "ZEROx",
+    "author_url": "",
+    "updated": "",
+    "licence": "Not stated",
+    "homepage": "https://rpcs3.net/compatibility?patch&api=v1&v=1.2",
+    "notes": "Turns off the motion blur effect. Enable it in RPCS3's Patch Manager.",
+    "verified": false,
+    "recommended": false
+  },
+  {
+    "id": "ps3-bces-00510-disable-depth-of-field",
+    "console": "ps3",
+    "kind": "builtin",
+    "emulator": "rpcs3",
+    "code_name": "Disable Depth of Field",
+    "category": "graphics",
+    "name": "Disable Depth of Field",
+    "title": "God of War 3 (God of War III)",
+    "serials": [
+      "BCES-00510",
+      "BCES-00799",
+      "BCUS-98111",
+      "BCJS-37001",
+      "BCAS-25003",
+      "BCKS-15003"
+    ],
+    "hash": "PPU-19724fde16a5b111b7b4d2a065f5dccaf8e01962",
+    "author": "ZEROx",
+    "author_url": "",
+    "updated": "",
+    "licence": "Not stated",
+    "homepage": "https://rpcs3.net/compatibility?patch&api=v1&v=1.2",
+    "notes": "Turns off the depth of field effect. Enable it in RPCS3's Patch Manager.",
+    "verified": false,
+    "recommended": false
+  }
+]

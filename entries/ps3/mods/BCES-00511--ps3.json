@@ -1,0 +1,48 @@
+[
+  {
+    "id": "ps3-bces-00511-unlock-fps",
+    "console": "ps3",
+    "kind": "builtin",
+    "emulator": "rpcs3",
+    "code_name": "Unlock FPS",
+    "category": "framerate",
+    "name": "Unlock FPS",
+    "title": "Ratchet & Clank Future: A Crack in Time",
+    "serials": [
+      "BCES-00511",
+      "BCES-00748"
+    ],
+    "hash": "PPU-d4c05d9af92fcedd667375d06ae698fdb51557db",
+    "author": "illusion, FlexBy",
+    "author_url": "",
+    "updated": "",
+    "licence": "Not stated",
+    "homepage": "https://rpcs3.net/compatibility?patch&api=v1&v=1.2",
+    "notes": "Removes the frame rate limit so the game can run above 30 FPS. Enable it in RPCS3's Patch Manager.",
+    "verified": false,
+    "recommended": false
+  },
+  {
+    "id": "ps3-bces-00511-1280x720-resolution",
+    "console": "ps3",
+    "kind": "builtin",
+    "emulator": "rpcs3",
+    "code_name": "1280x720 Resolution",
+    "category": "graphics",
+    "name": "1280x720 Resolution",
+    "title": "Ratchet & Clank Future: A Crack in Time",
+    "serials": [
+      "BCES-00511",
+      "BCES-00748"
+    ],
+    "hash": "PPU-d4c05d9af92fcedd667375d06ae698fdb51557db",
+    "author": "Margen67, FlexBy",
+    "author_url": "",
+    "updated": "",
+    "licence": "Not stated",
+    "homepage": "https://rpcs3.net/compatibility?patch&api=v1&v=1.2",
+    "notes": "Changes the render resolution to 1280x720. Enable it in RPCS3's Patch Manager.",
+    "verified": false,
+    "recommended": false
+  }
+]

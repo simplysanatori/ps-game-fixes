@@ -1,0 +1,77 @@
+{
+ "schema": 1,
+ "collections": [
+  {
+   "id": "ps1-duckstation-cheats",
+   "console": "ps1",
+   "name": "DuckStation cheat database",
+   "author": "stenzek",
+   "licence": "GNU General Public License v3 (repo LICENSE file; GitHub reports NOASSERTION)",
+   "homepage": "https://github.com/stenzek/duckstation",
+   "updated": "2026-12-08",
+   "source": {
+    "type": "github_repo_path",
+    "repo": "stenzek/duckstation",
+    "ref": "master",
+    "path": "data/resources/"
+   },
+   "format": "duckstation_cht",
+   "games": 9837,
+   "notes": "data/resources/chtdb.txt, the cheat database shipped with DuckStation. Codes are GameShark-style (80012345 0001) under #name lines, grouped under '; [ title ]' headers. About 9,800 game headers and 5,200 ':' system-id lines. The file has no licence header of its own. Read from a local DuckStation checkout, not copied here."
+  },
+  {
+   "id": "ps1-libretro-cheats",
+   "console": "ps1",
+   "name": "libretro Sony - PlayStation cheats",
+   "author": "libretro",
+   "licence": "CC-BY-SA-4.0",
+   "homepage": "https://github.com/libretro/libretro-database",
+   "updated": "2026-12-08",
+   "source": {
+    "type": "github_repo_path",
+    "repo": "libretro/libretro-database",
+    "ref": "master",
+    "path": "cht/Sony - PlayStation/"
+   },
+   "format": "libretro_cht",
+   "games": 1000,
+   "notes": "One .cht file per release, named by title and region. The GitHub listing is capped at 1000 files, so the real count is higher and not verified. Region tags are in the file names. Code syntax not checked here."
+  },
+  {
+   "id": "ps2-pcsx2-patches",
+   "console": "ps2",
+   "name": "PCSX2 patches repository",
+   "author": "PCSX2 team",
+   "licence": "Not stated",
+   "homepage": "https://github.com/PCSX2/pcsx2_patches",
+   "updated": "2026-11-29",
+   "source": {
+    "type": "github_repo_path",
+    "repo": "PCSX2/pcsx2_patches",
+    "ref": "main",
+    "path": "patches/"
+   },
+   "format": "pcsx2_pnach",
+   "games": 1000,
+   "notes": "Patches shipped with PCSX2 builds, named by CRC or by serial_CRC (e.g. PAPX-90203_55CE5111.pnach). The README says the repo does not create or fix patches and points to the original authors. The listing is capped at 1000 files, so the real count is higher and not verified. Line syntax not checked here. No LICENSE file in the repo."
+  },
+  {
+   "id": "psp-libretro-cheats",
+   "console": "psp",
+   "name": "libretro Sony - PlayStation Portable cheats",
+   "author": "libretro",
+   "licence": "CC-BY-SA-4.0",
+   "homepage": "https://github.com/libretro/libretro-database",
+   "updated": "2026-12-08",
+   "source": {
+    "type": "github_repo_path",
+    "repo": "libretro/libretro-database",
+    "ref": "master",
+    "path": "cht/Sony - PlayStation Portable/"
+   },
+   "format": "libretro_cht",
+   "games": 1000,
+   "notes": "One .cht file per release. The GitHub listing is capped at 1000 files, so the real count is higher and not verified. Codes are libretro cht form. Not checked for code type."
+  }
+ ]
+}

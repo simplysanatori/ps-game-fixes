@@ -1,0 +1,26 @@
+[
+  {
+    "id": "ps3-blus-30127-unlock-fps",
+    "console": "ps3",
+    "kind": "builtin",
+    "emulator": "rpcs3",
+    "code_name": "Unlock FPS",
+    "category": "framerate",
+    "name": "Unlock FPS",
+    "title": "Grand Theft Auto IV (Grand Theft Auto 4)",
+    "serials": [
+      "BLUS-30127",
+      "NPUB-30702",
+      "BLUS-30682"
+    ],
+    "hash": "PPU-d5041972c3464b734ed27f0b94b505a2a14471c8",
+    "author": "Zolika1351",
+    "author_url": "",
+    "updated": "",
+    "licence": "Not stated",
+    "homepage": "https://rpcs3.net/compatibility?patch&api=v1&v=1.2",
+    "notes": "Removes the frame rate limit so the game can run above 30 FPS. Enable it in RPCS3's Patch Manager.",
+    "verified": false,
+    "recommended": false
+  }
+]

@@ -1,0 +1,13 @@
+{
+  "id": "psp-saramagrean-cwcheat-database-plus",
+  "console": "psp",
+  "name": "CWCheat Database Plus",
+  "author": "Saramagrean",
+  "licence": "Not stated",
+  "homepage": "https://github.com/Saramagrean/CWCheat-Database-Plus-",
+  "updated": "2026-12",
+  "source": {"type": "github_repo_path", "repo": "Saramagrean/CWCheat-Database-Plus-", "ref": "master", "path": "cheat.db"},
+  "format": "ppsspp_cheatdb",
+  "games": null,
+  "notes": "A single cheat.db (about 9.2 MB) for PPSSPP. The README credits the PPSSPP forum CWCheat threads, GameHacking, LunaMoo and others. No licence in the repo. The game count is not verified here. Code syntax not checked here. The PPSSPP download option saves it to PSP/Cheats/cheat.db."
+}

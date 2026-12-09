@@ -1,0 +1,24 @@
+[
+  {
+    "id": "ps3-blus-30059-disable-motion-blur",
+    "console": "ps3",
+    "kind": "builtin",
+    "emulator": "rpcs3",
+    "code_name": "Disable Motion Blur",
+    "category": "graphics",
+    "name": "Disable Motion Blur",
+    "title": "Skate",
+    "serials": [
+      "BLUS-30059"
+    ],
+    "hash": "PPU-c00f2b02e71f7e9b04683958bda712d66af4be15",
+    "author": "tuukkas",
+    "author_url": "",
+    "updated": "",
+    "licence": "Not stated",
+    "homepage": "https://rpcs3.net/compatibility?patch&api=v1&v=1.2",
+    "notes": "Turns off the motion blur effect. Enable it in RPCS3's Patch Manager.",
+    "verified": false,
+    "recommended": false
+  }
+]

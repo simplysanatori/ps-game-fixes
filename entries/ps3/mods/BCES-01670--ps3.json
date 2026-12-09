@@ -1,0 +1,25 @@
+[
+  {
+    "id": "ps3-bces-01670-disable-motion-blur",
+    "console": "ps3",
+    "kind": "builtin",
+    "emulator": "rpcs3",
+    "code_name": "Disable Motion Blur",
+    "category": "graphics",
+    "name": "Disable Motion Blur",
+    "title": "Uncharted 3: Drake's Deception",
+    "serials": [
+      "BCES-01670",
+      "BCAS-25014"
+    ],
+    "hash": "PPU-664fb0e4a94c62c15a6474841c202fb2bf80ce16",
+    "author": "ZEROx",
+    "author_url": "",
+    "updated": "",
+    "licence": "Not stated",
+    "homepage": "https://rpcs3.net/compatibility?patch&api=v1&v=1.2",
+    "notes": "Turns off the motion blur effect. Enable it in RPCS3's Patch Manager.",
+    "verified": false,
+    "recommended": false
+  }
+]

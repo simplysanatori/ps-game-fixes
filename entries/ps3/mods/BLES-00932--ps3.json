@@ -1,0 +1,68 @@
+[
+  {
+    "id": "ps3-bles-00932-unlock-fps",
+    "console": "ps3",
+    "kind": "builtin",
+    "emulator": "rpcs3",
+    "code_name": "Unlock FPS",
+    "category": "framerate",
+    "name": "Unlock FPS",
+    "title": "Demon's Souls",
+    "serials": [
+      "BLES-00932"
+    ],
+    "hash": "PPU-5446a2645880eefa75f7e374abd6b7818511e2ef",
+    "author": "Whatcookie, Gibbed",
+    "author_url": "",
+    "updated": "",
+    "licence": "Not stated",
+    "homepage": "https://rpcs3.net/compatibility?patch&api=v1&v=1.2",
+    "notes": "Removes the frame rate limit; the author rewrote the timing code for higher frame rates. Enable it in RPCS3's Patch Manager.",
+    "verified": false,
+    "recommended": false
+  },
+  {
+    "id": "ps3-bles-00932-aspect-ratio",
+    "console": "ps3",
+    "kind": "builtin",
+    "emulator": "rpcs3",
+    "code_name": "Aspect Ratio",
+    "category": "widescreen",
+    "name": "Aspect Ratio",
+    "title": "Demon's Souls",
+    "serials": [
+      "BLES-00932"
+    ],
+    "hash": "PPU-5446a2645880eefa75f7e374abd6b7818511e2ef",
+    "author": "Whatcookie",
+    "author_url": "",
+    "updated": "",
+    "licence": "Not stated",
+    "homepage": "https://rpcs3.net/compatibility?patch&api=v1&v=1.2",
+    "notes": "Changes the picture aspect ratio. Enable it in RPCS3's Patch Manager.",
+    "verified": false,
+    "recommended": false
+  },
+  {
+    "id": "ps3-bles-00932-disable-motion-blur",
+    "console": "ps3",
+    "kind": "builtin",
+    "emulator": "rpcs3",
+    "code_name": "Disable Motion Blur",
+    "category": "graphics",
+    "name": "Disable Motion Blur",
+    "title": "Demon's Souls",
+    "serials": [
+      "BLES-00932"
+    ],
+    "hash": "PPU-5446a2645880eefa75f7e374abd6b7818511e2ef",
+    "author": "illusion",
+    "author_url": "",
+    "updated": "",
+    "licence": "Not stated",
+    "homepage": "https://rpcs3.net/compatibility?patch&api=v1&v=1.2",
+    "notes": "Turns off the motion blur effect. Enable it in RPCS3's Patch Manager.",
+    "verified": false,
+    "recommended": false
+  }
+]

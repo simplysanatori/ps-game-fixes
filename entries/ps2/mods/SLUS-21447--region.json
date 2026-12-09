@@ -1,0 +1,22 @@
+[
+  {
+    "id": "ps2-slus-21447-progressive-scan",
+    "console": "ps2",
+    "name": "Progressive Scan",
+    "title": "Guitar Hero II",
+    "serials": ["SLUS-21447"],
+    "crc": ["2A6C845B"],
+    "kind": "pnach",
+    "category": "region",
+    "lines": [
+      "patch=1,EE,0046D02C,extended,00000001"
+    ],
+    "author": "Mahoneyt944",
+    "licence": "Not stated",
+    "homepage": "https://github.com/PCSX2/pcsx2_patches/blob/main/patches/SLUS-21447_2A6C845B.pnach",
+    "updated": "2026-03",
+    "notes": "Switches the output to progressive scan (480p) when the game starts. The pnach file's CRC is 2A6C845B.",
+    "verified": false,
+    "recommended": false
+  }
+]

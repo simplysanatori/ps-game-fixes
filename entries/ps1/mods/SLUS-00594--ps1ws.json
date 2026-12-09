@@ -1,0 +1,88 @@
+[
+  {
+    "id": "ps1-slus-00594-widescreen",
+    "console": "ps1",
+    "kind": "gameshark",
+    "category": "widescreen",
+    "name": "Widescreen 16:9",
+    "title": "Metal Gear Solid",
+    "serials": [
+      "SLUS-00594",
+      "SLUS-00776"
+    ],
+    "author": "DuckStation cheat database",
+    "author_url": "https://github.com/stenzek/duckstation",
+    "licence": "GPL-3.0 (DuckStation, April 2024)",
+    "homepage": "https://github.com/stenzek/duckstation/blob/5060c0fc31c6fee2a839f59909fd75bb86b2d53f/data/resources/chtdb.txt",
+    "updated": "2024-04-16",
+    "notes": "DuckStation cheat database code, copied as listed. Set the display to 16:9 as well (settings entry).",
+    "verified": false,
+    "recommended": false,
+    "lines": [
+      "8001F6E0 4415",
+      "8001F6E2 0800",
+      "80011054 0000",
+      "80011056 84A2",
+      "80011058 0000",
+      "8001105A 0000",
+      "8001105C D883",
+      "8001105E 0002",
+      "80011060 1043",
+      "80011062 0002",
+      "80011064 1021",
+      "80011066 005B",
+      "80011068 0000",
+      "8001106A A4A2",
+      "8001106C 0004",
+      "8001106E 84A2",
+      "80011070 0000",
+      "80011072 0000",
+      "80011074 D883",
+      "80011076 0002",
+      "80011078 1043",
+      "8001107A 0002",
+      "8001107C 1021",
+      "8001107E 005B",
+      "80011080 0008",
+      "80011082 03E0",
+      "80011084 0004",
+      "80011086 A4A2"
+    ],
+    "aspect": "16:9"
+  },
+  {
+    "id": "ps1-slus-00594-gte-widescreen",
+    "console": "ps1",
+    "kind": "settings",
+    "category": "widescreen",
+    "name": "Widescreen Hack",
+    "title": "Metal Gear Solid",
+    "serials": [
+      "SLUS-00594",
+      "SLUS-00776"
+    ],
+    "author": "DuckStation",
+    "author_url": "https://github.com/stenzek/duckstation",
+    "licence": "Not stated",
+    "homepage": "https://github.com/stenzek/duckstation",
+    "updated": "2024-08-31",
+    "notes": "DuckStation GTE widescreen hack with the 16:9 display. The GameDB does not turn the hack off for this game; the source does not say how it looks.",
+    "verified": false,
+    "recommended": false,
+    "aspect": "16:9",
+    "settings": [
+      {
+        "emulator": "duckstation",
+        "section": "GPU",
+        "key": "WidescreenHack",
+        "value": "true"
+      },
+      {
+        "emulator": "duckstation",
+        "section": "Display",
+        "key": "AspectRatio",
+        "value": "16:9"
+      }
+    ]
+  }
+]

@@ -1,0 +1,25 @@
+[
+  {
+    "id": "ps3-bles-02247-60-fps",
+    "console": "ps3",
+    "kind": "builtin",
+    "emulator": "rpcs3",
+    "code_name": "60 FPS",
+    "category": "framerate",
+    "name": "60 FPS",
+    "title": "Persona 5",
+    "serials": [
+      "BLES-02247",
+      "NPEB-02436"
+    ],
+    "hash": "PPU-b8c34f774adb367761706a7f685d4f8d9d355426",
+    "author": "TGEnigma, rexis",
+    "author_url": "",
+    "updated": "",
+    "licence": "Not stated",
+    "homepage": "https://rpcs3.net/compatibility?patch&api=v1&v=1.2",
+    "notes": "Runs the game at 60 FPS. Enable it in RPCS3's Patch Manager.",
+    "verified": false,
+    "recommended": false
+  }
+]

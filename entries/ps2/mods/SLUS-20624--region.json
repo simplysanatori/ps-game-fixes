@@ -1,0 +1,22 @@
+[
+  {
+    "id": "ps2-slus-20624-480p",
+    "console": "ps2",
+    "name": "480p Mode",
+    "title": "The Simpsons - Hit & Run",
+    "serials": ["SLUS-20624"],
+    "crc": ["FC99EC8C"],
+    "kind": "pnach",
+    "category": "region",
+    "lines": [
+      "patch=1,EE,0064F2D0,word,00000001"
+    ],
+    "author": "PeterDelta",
+    "licence": "Not stated",
+    "homepage": "https://github.com/PCSX2/pcsx2_patches/blob/main/patches/SLUS-20624_FC99EC8C.pnach",
+    "updated": "2026-07",
+    "notes": "Runs the game in SDTV 480p mode from the start. The pnach file's CRC is FC99EC8C; its 16:9 patch is a separate section and is not included here.",
+    "verified": false,
+    "recommended": false
+  }
+]

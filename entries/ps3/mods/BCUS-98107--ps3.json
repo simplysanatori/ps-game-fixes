@@ -1,0 +1,51 @@
+[
+  {
+    "id": "ps3-bcus-98107-60-fps-menus-and-multiplayer",
+    "console": "ps3",
+    "kind": "builtin",
+    "emulator": "rpcs3",
+    "code_name": "60 FPS (menus + multiplayer)",
+    "category": "framerate",
+    "name": "60 FPS (Menus and Multiplayer)",
+    "title": "Resistance: Fall of Man",
+    "serials": [
+      "BCUS-98107",
+      "BCES-00001",
+      "BCJS-30003",
+      "BCAS-20003"
+    ],
+    "hash": "PPU-cb404d48be1763eb75feb28752083ade05a92ab6",
+    "author": "Score",
+    "author_url": "",
+    "updated": "",
+    "licence": "Not stated",
+    "homepage": "https://rpcs3.net/compatibility?patch&api=v1&v=1.2",
+    "notes": "Runs the menus and multiplayer at 60 FPS. Enable it in RPCS3's Patch Manager.",
+    "verified": false,
+    "recommended": false
+  },
+  {
+    "id": "ps3-bcus-98107-unlock-fps",
+    "console": "ps3",
+    "kind": "builtin",
+    "emulator": "rpcs3",
+    "code_name": "Unlock FPS",
+    "category": "framerate",
+    "name": "Unlock FPS",
+    "title": "Resistance: Fall of Man (Updated)",
+    "serials": [
+      "BCUS-98107",
+      "BCES-00001",
+      "BCAS-20003"
+    ],
+    "hash": "PPU-a08a187d78dd68ebc15b4c6c34335ea55d8dc0f7",
+    "author": "Whatcookie, FlexBy",
+    "author_url": "",
+    "updated": "",
+    "licence": "Not stated",
+    "homepage": "https://rpcs3.net/compatibility?patch&api=v1&v=1.2",
+    "notes": "Removes the frame rate limit so the game can run above 30 FPS. Enable it in RPCS3's Patch Manager.",
+    "verified": false,
+    "recommended": false
+  }
+]

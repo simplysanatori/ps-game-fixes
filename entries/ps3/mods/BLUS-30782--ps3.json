@@ -1,0 +1,24 @@
+[
+  {
+    "id": "ps3-blus-30782-unlock-fps",
+    "console": "ps3",
+    "kind": "builtin",
+    "emulator": "rpcs3",
+    "code_name": "Unlock FPS",
+    "category": "framerate",
+    "name": "Unlock FPS",
+    "title": "Dark Souls",
+    "serials": [
+      "BLUS-30782"
+    ],
+    "hash": "PPU-3577a3e8efa233c68dedce81a3d0a63dab05dbed",
+    "author": "Whatcookie",
+    "author_url": "",
+    "updated": "",
+    "licence": "Not stated",
+    "homepage": "https://rpcs3.net/compatibility?patch&api=v1&v=1.2",
+    "notes": "Removes the frame rate limit so the game can run above 30 FPS. Enable it in RPCS3's Patch Manager.",
+    "verified": false,
+    "recommended": false
+  }
+]

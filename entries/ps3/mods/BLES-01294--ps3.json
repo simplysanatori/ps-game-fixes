@@ -1,0 +1,71 @@
+[
+  {
+    "id": "ps3-bles-01294-unlock-fps",
+    "console": "ps3",
+    "kind": "builtin",
+    "emulator": "rpcs3",
+    "code_name": "Unlock FPS",
+    "category": "framerate",
+    "name": "Unlock FPS",
+    "title": "Red Dead Redemption GOTY Edition",
+    "serials": [
+      "BLES-01294",
+      "BLUS-30758"
+    ],
+    "hash": "PPU-950f2a3e4ca3a76fbee60386f7e489fb39bb6710",
+    "author": "Whatcookie, illusion",
+    "author_url": "",
+    "updated": "",
+    "licence": "Not stated",
+    "homepage": "https://rpcs3.net/compatibility?patch&api=v1&v=1.2",
+    "notes": "Removes the frame rate limit so the game can run above 30 FPS. Enable it in RPCS3's Patch Manager.",
+    "verified": false,
+    "recommended": false
+  },
+  {
+    "id": "ps3-bles-01294-aspect-ratio",
+    "console": "ps3",
+    "kind": "builtin",
+    "emulator": "rpcs3",
+    "code_name": "Aspect Ratio",
+    "category": "widescreen",
+    "name": "Aspect Ratio",
+    "title": "Red Dead Redemption GOTY Edition",
+    "serials": [
+      "BLES-01294",
+      "BLUS-30758"
+    ],
+    "hash": "PPU-cb1117efb6af95a8ea5bdcc64b9704ea28c07399",
+    "author": "vStar925",
+    "author_url": "",
+    "updated": "",
+    "licence": "Not stated",
+    "homepage": "https://rpcs3.net/compatibility?patch&api=v1&v=1.2",
+    "notes": "Changes the picture aspect ratio. Enable it in RPCS3's Patch Manager.",
+    "verified": false,
+    "recommended": false
+  },
+  {
+    "id": "ps3-bles-01294-disable-motion-blur",
+    "console": "ps3",
+    "kind": "builtin",
+    "emulator": "rpcs3",
+    "code_name": "Disable Motion Blur",
+    "category": "graphics",
+    "name": "Disable Motion Blur",
+    "title": "Red Dead Redemption GOTY Edition",
+    "serials": [
+      "BLES-01294",
+      "BLUS-30758"
+    ],
+    "hash": "PPU-cb1117efb6af95a8ea5bdcc64b9704ea28c07399",
+    "author": "illusion",
+    "author_url": "",
+    "updated": "",
+    "licence": "Not stated",
+    "homepage": "https://rpcs3.net/compatibility?patch&api=v1&v=1.2",
+    "notes": "Turns off the motion blur effect. Enable it in RPCS3's Patch Manager.",
+    "verified": false,
+    "recommended": false
+  }
+]

@@ -1,0 +1,46 @@
+[
+  {
+    "id": "ps3-bces-01893-1920x1080-resolution",
+    "console": "ps3",
+    "kind": "builtin",
+    "emulator": "rpcs3",
+    "code_name": "1920x1080 Resolution in 1080p Mode",
+    "category": "graphics",
+    "name": "1920x1080 Resolution",
+    "title": "Gran Turismo 6",
+    "serials": [
+      "BCES-01893"
+    ],
+    "hash": "PPU-638ef307e2b35d593f599efec0dc0c37059a984b",
+    "author": "Satan",
+    "author_url": "",
+    "updated": "",
+    "licence": "Not stated",
+    "homepage": "https://rpcs3.net/compatibility?patch&api=v1&v=1.2",
+    "notes": "Renders at 1920x1080 in 1080p mode. Enable it in RPCS3's Patch Manager.",
+    "verified": false,
+    "recommended": false
+  },
+  {
+    "id": "ps3-bces-01893-disable-motion-blur",
+    "console": "ps3",
+    "kind": "builtin",
+    "emulator": "rpcs3",
+    "code_name": "Disable Motion Blur",
+    "category": "graphics",
+    "name": "Disable Motion Blur",
+    "title": "Gran Turismo 6",
+    "serials": [
+      "BCES-01893"
+    ],
+    "hash": "PPU-638ef307e2b35d593f599efec0dc0c37059a984b",
+    "author": "illusion",
+    "author_url": "",
+    "updated": "",
+    "licence": "Not stated",
+    "homepage": "https://rpcs3.net/compatibility?patch&api=v1&v=1.2",
+    "notes": "Turns off the motion blur effect. Enable it in RPCS3's Patch Manager.",
+    "verified": false,
+    "recommended": false
+  }
+]

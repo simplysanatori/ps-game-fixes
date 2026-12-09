@@ -1,0 +1,94 @@
+[
+  {
+    "id": "ps1-scus-94455-widescreen",
+    "console": "ps1",
+    "kind": "gameshark",
+    "category": "widescreen",
+    "name": "Widescreen 16:9",
+    "title": "Gran Turismo 2",
+    "serials": [
+      "SCUS-94455"
+    ],
+    "author": "DuckStation cheat database",
+    "author_url": "https://github.com/stenzek/duckstation",
+    "licence": "GPL-3.0 (DuckStation, April 2024)",
+    "homepage": "https://github.com/stenzek/duckstation/blob/5060c0fc31c6fee2a839f59909fd75bb86b2d53f/data/resources/chtdb.txt",
+    "updated": "2024-04-16",
+    "notes": "DuckStation cheat database code, copied as listed. Set the display to 16:9 as well (settings entry).",
+    "verified": false,
+    "recommended": false,
+    "lines": [
+      "8005D598 0000",
+      "80057010 0000",
+      "00000000 FFFF",
+      "8005D598 0000",
+      "80057010 0000",
+      "00000000 FFFF",
+      "00000000 FFFF",
+      "00000000 FFFF",
+      "00000000 FFFF",
+      "00000000 FFFF",
+      "00000000 FFFF",
+      "00000000 FFFF"
+    ],
+    "aspect": "16:9"
+  },
+  {
+    "id": "ps1-scus-94455-fps-60",
+    "console": "ps1",
+    "kind": "gameshark",
+    "category": "framerate",
+    "name": "60 FPS",
+    "title": "Gran Turismo 2",
+    "serials": [
+      "SCUS-94455"
+    ],
+    "author": "DuckStation cheat database",
+    "author_url": "https://github.com/stenzek/duckstation",
+    "licence": "GPL-3.0 (DuckStation, April 2024)",
+    "homepage": "https://github.com/stenzek/duckstation/blob/5060c0fc31c6fee2a839f59909fd75bb86b2d53f/data/resources/chtdb.txt",
+    "updated": "2024-04-16",
+    "notes": "DuckStation cheat database code, copied as listed. The source label also says it re-enables tire smoke and the rear view mirror.",
+    "verified": false,
+    "recommended": false,
+    "lines": [
+      "E01D5634 0002",
+      "301D5634 0001",
+      "00000000 FFFF"
+    ]
+  },
+  {
+    "id": "ps1-scus-94455-gte-widescreen",
+    "console": "ps1",
+    "kind": "settings",
+    "category": "widescreen",
+    "name": "Widescreen Hack",
+    "title": "Gran Turismo 2",
+    "serials": [
+      "SCUS-94455"
+    ],
+    "author": "DuckStation",
+    "author_url": "https://github.com/stenzek/duckstation",
+    "licence": "Not stated",
+    "homepage": "https://github.com/stenzek/duckstation",
+    "updated": "2024-08-31",
+    "notes": "DuckStation GTE widescreen hack with the 16:9 display. The GameDB does not turn the hack off for this game; the source does not say how it looks.",
+    "verified": false,
+    "recommended": false,
+    "aspect": "16:9",
+    "settings": [
+      {
+        "emulator": "duckstation",
+        "section": "GPU",
+        "key": "WidescreenHack",
+        "value": "true"
+      },
+      {
+        "emulator": "duckstation",
+        "section": "Display",
+        "key": "AspectRatio",
+        "value": "16:9"
+      }
+    ]
+  }
+]

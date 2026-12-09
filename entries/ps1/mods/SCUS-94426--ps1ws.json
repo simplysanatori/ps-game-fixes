@@ -1,0 +1,87 @@
+[
+  {
+    "id": "ps1-scus-94426-widescreen",
+    "console": "ps1",
+    "kind": "gameshark",
+    "category": "widescreen",
+    "name": "Widescreen 16:9",
+    "title": "CTR - Crash Team Racing",
+    "serials": [
+      "SCUS-94426"
+    ],
+    "author": "DuckStation cheat database",
+    "author_url": "https://github.com/stenzek/duckstation",
+    "licence": "GPL-3.0 (DuckStation, April 2024)",
+    "homepage": "https://github.com/stenzek/duckstation/blob/5060c0fc31c6fee2a839f59909fd75bb86b2d53f/data/resources/chtdb.txt",
+    "updated": "2024-04-16",
+    "notes": "DuckStation cheat database code, copied as listed. Set the display to 16:9 as well (settings entry).",
+    "verified": false,
+    "recommended": false,
+    "lines": [
+      "800230C6 000E",
+      "8006C2F8 0C00"
+    ],
+    "aspect": "16:9"
+  },
+  {
+    "id": "ps1-scus-94426-widescreen-alt",
+    "console": "ps1",
+    "kind": "gameshark",
+    "category": "widescreen",
+    "name": "Widescreen 16:9 (alt)",
+    "title": "CTR - Crash Team Racing",
+    "serials": [
+      "SCUS-94426"
+    ],
+    "author": "DuckStation cheat database",
+    "author_url": "https://github.com/stenzek/duckstation",
+    "licence": "GPL-3.0 (DuckStation, April 2024)",
+    "homepage": "https://github.com/stenzek/duckstation/blob/5060c0fc31c6fee2a839f59909fd75bb86b2d53f/data/resources/chtdb.txt",
+    "updated": "2024-04-16",
+    "notes": "DuckStation cheat database code, copied as listed. Alternative to the plain Widescreen code.",
+    "verified": false,
+    "recommended": false,
+    "lines": [
+      "8006C2F8 0C00",
+      "8006C2EE 3000",
+      "800230C6 000E",
+      "D00B077E AFA2",
+      "800B0778 00C0"
+    ],
+    "aspect": "16:9"
+  },
+  {
+    "id": "ps1-scus-94426-gte-widescreen",
+    "console": "ps1",
+    "kind": "settings",
+    "category": "widescreen",
+    "name": "Widescreen Hack",
+    "title": "CTR - Crash Team Racing",
+    "serials": [
+      "SCUS-94426"
+    ],
+    "author": "DuckStation",
+    "author_url": "https://github.com/stenzek/duckstation",
+    "licence": "Not stated",
+    "homepage": "https://github.com/stenzek/duckstation",
+    "updated": "2024-08-31",
+    "notes": "DuckStation GTE widescreen hack with the 16:9 display. The GameDB does not turn the hack off for this game; the source does not say how it looks.",
+    "verified": false,
+    "recommended": false,
+    "aspect": "16:9",
+    "settings": [
+      {
+        "emulator": "duckstation",
+        "section": "GPU",
+        "key": "WidescreenHack",
+        "value": "true"
+      },
+      {
+        "emulator": "duckstation",
+        "section": "Display",
+        "key": "AspectRatio",
+        "value": "16:9"
+      }
+    ]
+  }
+]

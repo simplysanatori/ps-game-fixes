@@ -1,0 +1,24 @@
+[
+  {
+    "id": "ps3-blus-30443-unlock-fps",
+    "console": "ps3",
+    "kind": "builtin",
+    "emulator": "rpcs3",
+    "code_name": "Unlock FPS",
+    "category": "framerate",
+    "name": "Unlock FPS",
+    "title": "Demon's Souls",
+    "serials": [
+      "BLUS-30443"
+    ],
+    "hash": "PPU-83681f6110d33442329073b72b8dc88a2f677172",
+    "author": "Whatcookie, Gibbed",
+    "author_url": "",
+    "updated": "",
+    "licence": "Not stated",
+    "homepage": "https://rpcs3.net/compatibility?patch&api=v1&v=1.2",
+    "notes": "Removes the frame rate limit; the author rewrote the timing code for higher frame rates. Enable it in RPCS3's Patch Manager.",
+    "verified": false,
+    "recommended": false
+  }
+]

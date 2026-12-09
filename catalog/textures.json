@@ -1,0 +1,59 @@
+{
+ "schema": 1,
+ "packs": [
+  {
+   "id": "ps2-slus-20554-hd-font-hud",
+   "console": "ps2",
+   "name": "HD Font and HUD",
+   "title": "Metal Gear Solid 2: Substance",
+   "serials": [
+    "SLUS-20554"
+   ],
+   "author": "NathanHigley",
+   "author_url": "https://github.com/NathanHigley",
+   "licence": "Not stated",
+   "homepage": "https://github.com/NathanHigley/MGS2-HD-UI",
+   "updated": "2024-04-29",
+   "notes": "Interface and menu textures ported from the Bluepoint HD Collection, in BC7 DDS. World, character and FX textures are not replaced, so it is partial. Drop the extracted folder into PCSX2/textures. Use Internal Resolution 2x for best results.",
+   "verified": false,
+   "recommended": false,
+   "emulator": "pcsx2",
+   "source": {
+    "type": "github_release",
+    "repo": "NathanHigley/MGS2-HD-UI",
+    "tag": "2.2",
+    "asset_pattern": "MGS2-HD-UI.zip"
+   },
+   "size": 14808012,
+   "format": "zip",
+   "layout": "single",
+   "textures": [
+    "dds"
+   ]
+  },
+  {
+   "id": "ps2-slus-21207-hd-ui-remastered",
+   "console": "ps2",
+   "name": "HD UI Remastered Pack",
+   "title": "Dragon Quest VIII - Journey of the Cursed King (USA)",
+   "serials": [
+    "SLUS-21207"
+   ],
+   "author": "ItsJustScuf and 1vierock",
+   "author_url": "https://www.youtube.com/channel/UCx87N_vSusUR2TGEo8p1B3A",
+   "licence": "Not stated",
+   "homepage": "https://www.youtube.com/watch?v=0dY7F9G9898",
+   "updated": "2025",
+   "notes": "New UI, character portraits, fonts and textures; Blue, Gold and original UI options. USA disc only. The author asks for Blending Accuracy Minimum and leaving Precache Textures off. Size about 1.8 GB (Drive); texture format and folder layout not checked yet.",
+   "verified": false,
+   "recommended": false,
+   "emulator": "pcsx2",
+   "source": {
+    "type": "gdrive",
+    "file_id": "1TXpk2FzNIeatKlcd_CuJ4OyLjjqSjZd7"
+   },
+   "format": "zip",
+   "layout": "single"
+  }
+ ]
+}

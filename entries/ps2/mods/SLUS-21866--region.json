@@ -1,0 +1,22 @@
+[
+  {
+    "id": "ps2-slus-21866-progressive-scan",
+    "console": "ps2",
+    "name": "Progressive Scan",
+    "title": "Guitar Hero - Smash Hits",
+    "serials": ["SLUS-21866"],
+    "crc": ["42FBE2A6"],
+    "kind": "pnach",
+    "category": "region",
+    "lines": [
+      "patch=1,EE,00448A04,extended,00000001"
+    ],
+    "author": "Mahoneyt944",
+    "licence": "Not stated",
+    "homepage": "https://github.com/PCSX2/pcsx2_patches/blob/main/patches/SLUS-21866_42FBE2A6.pnach",
+    "updated": "2026-03",
+    "notes": "Sets the video output mode to progressive scan at start. The pnach file's CRC is 42FBE2A6.",
+    "verified": false,
+    "recommended": false
+  }
+]

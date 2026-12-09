@@ -1,0 +1,50 @@
+[
+  {
+    "id": "ps3-npea-00363-unlock-fps",
+    "console": "ps3",
+    "kind": "builtin",
+    "emulator": "rpcs3",
+    "code_name": "Unlock FPS",
+    "category": "framerate",
+    "name": "Unlock FPS",
+    "title": "Uncharted: Drake's Fortune",
+    "serials": [
+      "NPEA-00363",
+      "NPUA-80697",
+      "NPHA-80193"
+    ],
+    "hash": "PPU-3488cb6c2a7178978b5044b09c7c7ef8397440c0",
+    "author": "FlexBy",
+    "author_url": "",
+    "updated": "",
+    "licence": "Not stated",
+    "homepage": "https://rpcs3.net/compatibility?patch&api=v1&v=1.2",
+    "notes": "Removes the frame rate limit so the game can run above 30 FPS. Enable it in RPCS3's Patch Manager.",
+    "verified": false,
+    "recommended": false
+  },
+  {
+    "id": "ps3-npea-00363-disable-motion-blur",
+    "console": "ps3",
+    "kind": "builtin",
+    "emulator": "rpcs3",
+    "code_name": "Disable Motion Blur",
+    "category": "graphics",
+    "name": "Disable Motion Blur",
+    "title": "Uncharted: Drake's Fortune",
+    "serials": [
+      "NPEA-00363",
+      "NPUA-80697",
+      "NPHA-80193"
+    ],
+    "hash": "PPU-3488cb6c2a7178978b5044b09c7c7ef8397440c0",
+    "author": "illusion",
+    "author_url": "",
+    "updated": "",
+    "licence": "Not stated",
+    "homepage": "https://rpcs3.net/compatibility?patch&api=v1&v=1.2",
+    "notes": "Turns off the motion blur effect. Enable it in RPCS3's Patch Manager.",
+    "verified": false,
+    "recommended": false
+  }
+]

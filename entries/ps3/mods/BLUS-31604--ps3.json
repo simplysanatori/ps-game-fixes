@@ -1,0 +1,48 @@
+[
+  {
+    "id": "ps3-blus-31604-60-fps",
+    "console": "ps3",
+    "kind": "builtin",
+    "emulator": "rpcs3",
+    "code_name": "60 FPS",
+    "category": "framerate",
+    "name": "60 FPS",
+    "title": "Persona 5",
+    "serials": [
+      "BLUS-31604",
+      "NPUB-31848"
+    ],
+    "hash": "PPU-e72e715d646a94770d1902364bc66fe33b1b6606",
+    "author": "TGEnigma, rexis",
+    "author_url": "",
+    "updated": "",
+    "licence": "Not stated",
+    "homepage": "https://rpcs3.net/compatibility?patch&api=v1&v=1.2",
+    "notes": "Runs the game at 60 FPS. Enable it in RPCS3's Patch Manager.",
+    "verified": false,
+    "recommended": false
+  },
+  {
+    "id": "ps3-blus-31604-disable-blur-filter",
+    "console": "ps3",
+    "kind": "builtin",
+    "emulator": "rpcs3",
+    "code_name": "Disable Blur Filter",
+    "category": "graphics",
+    "name": "Disable Blur Filter",
+    "title": "Persona 5",
+    "serials": [
+      "BLUS-31604",
+      "NPUB-31848"
+    ],
+    "hash": "PPU-e72e715d646a94770d1902364bc66fe33b1b6606",
+    "author": "TGEnigma, ruipin, kd-11",
+    "author_url": "",
+    "updated": "",
+    "licence": "Not stated",
+    "homepage": "https://rpcs3.net/compatibility?patch&api=v1&v=1.2",
+    "notes": "Turns off the blur filter. Enable it in RPCS3's Patch Manager.",
+    "verified": false,
+    "recommended": false
+  }
+]

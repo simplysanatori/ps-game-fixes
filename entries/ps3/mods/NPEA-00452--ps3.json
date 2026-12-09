@@ -1,0 +1,24 @@
+[
+  {
+    "id": "ps3-npea-00452-1280x704-resolution",
+    "console": "ps3",
+    "kind": "builtin",
+    "emulator": "rpcs3",
+    "code_name": "1280x704 Resolution",
+    "category": "graphics",
+    "name": "1280x704 Resolution",
+    "title": "Ratchet & Clank Future: Tools of Destruction",
+    "serials": [
+      "NPEA-00452"
+    ],
+    "hash": "PPU-ec77eaf73a4f55d1c4ece532c3be6db0011e49ca",
+    "author": "Margen67, Rib",
+    "author_url": "",
+    "updated": "",
+    "licence": "Not stated",
+    "homepage": "https://rpcs3.net/compatibility?patch&api=v1&v=1.2",
+    "notes": "Changes the render resolution to 1280x704. Enable it in RPCS3's Patch Manager.",
+    "verified": false,
+    "recommended": false
+  }
+]

@@ -1,0 +1,22 @@
+[
+  {
+    "id": "ps2-slus-21059-480p",
+    "console": "ps2",
+    "name": "480p Mode",
+    "title": "Tekken 5",
+    "serials": ["SLUS-21059"],
+    "crc": ["652050D2"],
+    "kind": "pnach",
+    "category": "region",
+    "lines": [
+      "patch=1,EE,003EF450,extended,01"
+    ],
+    "author": "PeterDelta",
+    "licence": "Not stated",
+    "homepage": "https://github.com/PCSX2/pcsx2_patches/blob/main/patches/SLUS-21059_652050D2.pnach",
+    "updated": "2024-12",
+    "notes": "Runs the game in SDTV 480p mode from the start. The pnach file's CRC is 652050D2; its 16:9 section is separate and not included here.",
+    "verified": false,
+    "recommended": false
+  }
+]

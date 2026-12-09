@@ -1,0 +1,24 @@
+[
+  {
+    "id": "ps3-npua-80083-disable-depth-of-field",
+    "console": "ps3",
+    "kind": "builtin",
+    "emulator": "rpcs3",
+    "code_name": "Disable Depth of Field",
+    "category": "graphics",
+    "name": "Disable Depth of Field",
+    "title": "Flower",
+    "serials": [
+      "NPUA-80083"
+    ],
+    "hash": "PPU-06350bbceb71c1a7962cf3558a8c82184b5b1819",
+    "author": "Alexis",
+    "author_url": "",
+    "updated": "",
+    "licence": "Not stated",
+    "homepage": "https://rpcs3.net/compatibility?patch&api=v1&v=1.2",
+    "notes": "Turns off the depth of field effect. Enable it in RPCS3's Patch Manager.",
+    "verified": false,
+    "recommended": false
+  }
+]

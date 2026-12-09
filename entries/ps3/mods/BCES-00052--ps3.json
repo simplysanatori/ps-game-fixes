@@ -1,0 +1,24 @@
+[
+  {
+    "id": "ps3-bces-00052-unlock-fps",
+    "console": "ps3",
+    "kind": "builtin",
+    "emulator": "rpcs3",
+    "code_name": "Unlock FPS",
+    "category": "framerate",
+    "name": "Unlock FPS",
+    "title": "Ratchet & Clank Future: Tools of Destruction",
+    "serials": [
+      "BCES-00052"
+    ],
+    "hash": "PPU-c4e26433d1eed9166eb0c67b6f66b2268f3704e2",
+    "author": "illusion",
+    "author_url": "",
+    "updated": "",
+    "licence": "Not stated",
+    "homepage": "https://rpcs3.net/compatibility?patch&api=v1&v=1.2",
+    "notes": "Removes the frame rate limit so the game can run above 30 FPS. Enable it in RPCS3's Patch Manager.",
+    "verified": false,
+    "recommended": false
+  }
+]

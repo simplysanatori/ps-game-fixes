@@ -1,0 +1,13 @@
+{
+  "id": "ps1-libretro-cheats",
+  "console": "ps1",
+  "name": "libretro Sony - PlayStation cheats",
+  "author": "libretro",
+  "licence": "CC-BY-SA-4.0",
+  "homepage": "https://github.com/libretro/libretro-database",
+  "updated": "2026-12-08",
+  "source": {"type": "github_repo_path", "repo": "libretro/libretro-database", "ref": "master", "path": "cht/Sony - PlayStation/"},
+  "format": "libretro_cht",
+  "games": 1000,
+  "notes": "One .cht file per release, named by title and region. The GitHub listing is capped at 1000 files, so the real count is higher and not verified. Region tags are in the file names. Code syntax not checked here."
+}

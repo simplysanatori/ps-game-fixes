@@ -1,0 +1,23 @@
+[
+  {
+    "id": "psp-ulus10391-hd-retexture",
+    "console": "psp",
+    "name": "HD Textures 4x",
+    "title": "Monster Hunter Freedom Unite",
+    "serials": ["ULUS-10391"],
+    "author": "three5media",
+    "author_url": "https://github.com/three5media",
+    "licence": "Not stated",
+    "homepage": "https://github.com/three5media/mfhu-hd-retexture",
+    "updated": "2021-07",
+    "notes": "PNG retexture of the US disc, upscaled 4x (8x for armour, weapons, characters and monsters). Copy the ULUS10391 folder into PSP/TEXTURES and enable Replace textures; about 1.1 GB.",
+    "verified": false,
+    "recommended": false,
+    "format": "zip",
+    "layout": "single",
+    "textures": ["png"],
+    "scale": "4x",
+    "size": 1252735620,
+    "source": {"type": "github_repo_path", "repo": "three5media/mfhu-hd-retexture", "ref": "main", "path": "ULUS10391/"}
+  }
+]

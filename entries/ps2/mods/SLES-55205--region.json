@@ -1,0 +1,22 @@
+[
+  {
+    "id": "ps2-sles-55205-progressive-scan",
+    "console": "ps2",
+    "name": "Progressive Scan",
+    "title": "Crash - Mind Over Mutant",
+    "serials": ["SLES-55205"],
+    "crc": ["0F89A154"],
+    "kind": "pnach",
+    "category": "region",
+    "lines": [
+      "patch=1,EE,20715330,byte,1 //00000000 //Progressive Scan\\60 FPS from the beginning"
+    ],
+    "author": "CRASHARKI",
+    "licence": "Not stated",
+    "homepage": "https://github.com/PCSX2/pcsx2_patches/blob/main/patches/SLES-55205_0F89A154.pnach",
+    "updated": "2024-11",
+    "notes": "Runs the PAL disc with progressive scan from the start, which the source says also gives 60 FPS. The source also has a separate 50/60 FPS section, not included here. The pnach file's CRC is 0F89A154.",
+    "verified": false,
+    "recommended": false
+  }
+]

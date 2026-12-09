@@ -1,0 +1,29 @@
+[
+  {
+    "id": "ps3-npea-00318-extended-fov",
+    "console": "ps3",
+    "kind": "builtin",
+    "emulator": "rpcs3",
+    "code_name": "Extended FOV",
+    "category": "graphics",
+    "name": "Extended FOV",
+    "title": "inFamous 2",
+    "serials": [
+      "NPEA-00318",
+      "NPUA-80638",
+      "BCUS-98125",
+      "BCES-01143",
+      "BCES-01144",
+      "BCES-01229"
+    ],
+    "hash": "PPU-41a7d047c573c78c0307506c9d1b52d15a66e4f5",
+    "author": "illusion",
+    "author_url": "",
+    "updated": "",
+    "licence": "Not stated",
+    "homepage": "https://rpcs3.net/compatibility?patch&api=v1&v=1.2",
+    "notes": "Widens the field of view. Enable it in RPCS3's Patch Manager.",
+    "verified": false,
+    "recommended": false
+  }
+]

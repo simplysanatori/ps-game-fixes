@@ -1,0 +1,27 @@
+[
+  {
+    "id": "ps3-bces-01175-unlock-fps",
+    "console": "ps3",
+    "kind": "builtin",
+    "emulator": "rpcs3",
+    "code_name": "Unlock FPS",
+    "category": "framerate",
+    "name": "Unlock FPS",
+    "title": "Uncharted 3: Drake's Deception",
+    "serials": [
+      "BCES-01175",
+      "BCES-01176",
+      "BCES-01692",
+      "BCUS-98233"
+    ],
+    "hash": "PPU-49c96996b6f3c0b32422375978c41e0c7ed95183",
+    "author": "superepic31",
+    "author_url": "",
+    "updated": "",
+    "licence": "Not stated",
+    "homepage": "https://rpcs3.net/compatibility?patch&api=v1&v=1.2",
+    "notes": "Removes the frame rate limit so the game can run above 30 FPS. Enable it in RPCS3's Patch Manager.",
+    "verified": false,
+    "recommended": false
+  }
+]

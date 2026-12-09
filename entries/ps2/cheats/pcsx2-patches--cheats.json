@@ -1,0 +1,13 @@
+{
+  "id": "ps2-pcsx2-patches",
+  "console": "ps2",
+  "name": "PCSX2 patches repository",
+  "author": "PCSX2 team",
+  "licence": "Not stated",
+  "homepage": "https://github.com/PCSX2/pcsx2_patches",
+  "updated": "2026-11-29",
+  "source": {"type": "github_repo_path", "repo": "PCSX2/pcsx2_patches", "ref": "main", "path": "patches/"},
+  "format": "pcsx2_pnach",
+  "games": 1000,
+  "notes": "Patches shipped with PCSX2 builds, named by CRC or by serial_CRC (e.g. PAPX-90203_55CE5111.pnach). The README says the repo does not create or fix patches and points to the original authors. The listing is capped at 1000 files, so the real count is higher and not verified. Line syntax not checked here. No LICENSE file in the repo."
+}

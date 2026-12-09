@@ -1,0 +1,22 @@
+[
+  {
+    "id": "psp-ulus10336-ai-upscale",
+    "console": "psp",
+    "name": "HD Textures",
+    "title": "Crisis Core: Final Fantasy VII",
+    "serials": ["ULUS-10336"],
+    "author": "eqprog",
+    "author_url": "https://github.com/eqprog",
+    "licence": "Not stated",
+    "homepage": "https://github.com/eqprog/FF7CCUP",
+    "updated": "2022-01",
+    "notes": "Upscaled PNG textures for the US disc, about 3.3 GB. Clone or unzip into the TEXTURES/ULUS10336 folder and enable Replace textures; the optional mods folder is copied in by hand.",
+    "verified": false,
+    "recommended": false,
+    "format": "zip",
+    "layout": "single",
+    "textures": ["png"],
+    "size": 3276317766,
+    "source": {"type": "github_repo_path", "repo": "eqprog/FF7CCUP", "ref": "master", "path": ""}
+  }
+]

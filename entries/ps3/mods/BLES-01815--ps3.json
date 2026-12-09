@@ -1,0 +1,25 @@
+[
+  {
+    "id": "ps3-bles-01815-60-fps",
+    "console": "ps3",
+    "kind": "builtin",
+    "emulator": "rpcs3",
+    "code_name": "60 FPS",
+    "category": "framerate",
+    "name": "60 FPS",
+    "title": "Tales of Xillia",
+    "serials": [
+      "BLES-01815",
+      "NPEB-01310"
+    ],
+    "hash": "PPU-62b0f370c487523166efb0d4b4a24e627acc3488",
+    "author": "Aphelion, illusion",
+    "author_url": "",
+    "updated": "",
+    "licence": "Not stated",
+    "homepage": "https://rpcs3.net/compatibility?patch&api=v1&v=1.2",
+    "notes": "Runs the game at 60 FPS. Enable it in RPCS3's Patch Manager.",
+    "verified": false,
+    "recommended": false
+  }
+]

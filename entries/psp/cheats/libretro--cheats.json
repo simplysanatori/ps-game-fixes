@@ -1,0 +1,13 @@
+{
+  "id": "psp-libretro-cheats",
+  "console": "psp",
+  "name": "libretro Sony - PlayStation Portable cheats",
+  "author": "libretro",
+  "licence": "CC-BY-SA-4.0",
+  "homepage": "https://github.com/libretro/libretro-database",
+  "updated": "2026-12-08",
+  "source": {"type": "github_repo_path", "repo": "libretro/libretro-database", "ref": "master", "path": "cht/Sony - PlayStation Portable/"},
+  "format": "libretro_cht",
+  "games": 1000,
+  "notes": "One .cht file per release. The GitHub listing is capped at 1000 files, so the real count is higher and not verified. Codes are libretro cht form. Not checked for code type."
+}

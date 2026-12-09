@@ -1,0 +1,24 @@
+[
+  {
+    "id": "ps3-bces-00569-unlock-fps",
+    "console": "ps3",
+    "kind": "builtin",
+    "emulator": "rpcs3",
+    "code_name": "Unlock FPS",
+    "category": "framerate",
+    "name": "Unlock FPS",
+    "title": "Gran Turismo 5",
+    "serials": [
+      "BCES-00569"
+    ],
+    "hash": "PPU-5eb226d8430cf943cca1344fcf0c76db15aaaeb7",
+    "author": "illusion",
+    "author_url": "",
+    "updated": "",
+    "licence": "Not stated",
+    "homepage": "https://rpcs3.net/compatibility?patch&api=v1&v=1.2",
+    "notes": "Removes the frame rate limit so the game can run above 30 FPS. Enable it in RPCS3's Patch Manager.",
+    "verified": false,
+    "recommended": false
+  }
+]

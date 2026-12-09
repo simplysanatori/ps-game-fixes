@@ -1,0 +1,24 @@
+[
+  {
+    "id": "ps3-npua-80645-aspect-ratio",
+    "console": "ps3",
+    "kind": "builtin",
+    "emulator": "rpcs3",
+    "code_name": "R&C 3: Aspect Ratio",
+    "category": "widescreen",
+    "name": "Aspect Ratio",
+    "title": "Ratchet & Clank 3",
+    "serials": [
+      "NPUA-80645"
+    ],
+    "hash": "PPU-835dc9b413a3f538ddb52f24382b93e3fad5164d",
+    "author": "Juhn, Victoria",
+    "author_url": "",
+    "updated": "",
+    "licence": "Not stated",
+    "homepage": "https://rpcs3.net/compatibility?patch&api=v1&v=1.2",
+    "notes": "Changes the picture aspect ratio. Enable it in RPCS3's Patch Manager.",
+    "verified": false,
+    "recommended": false
+  }
+]

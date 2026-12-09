@@ -1,0 +1,48 @@
+[
+  {
+    "id": "ps3-bces-01007-extended-fov",
+    "console": "ps3",
+    "kind": "builtin",
+    "emulator": "rpcs3",
+    "code_name": "Extended FOV",
+    "category": "graphics",
+    "name": "Extended FOV",
+    "title": "Killzone 3",
+    "serials": [
+      "BCES-01007",
+      "BCUS-98234"
+    ],
+    "hash": "PPU-4836b8e74c47919f50b030ee6b47d96bc7305387",
+    "author": "illusion",
+    "author_url": "",
+    "updated": "",
+    "licence": "Not stated",
+    "homepage": "https://rpcs3.net/compatibility?patch&api=v1&v=1.2",
+    "notes": "Widens the field of view. Enable it in RPCS3's Patch Manager.",
+    "verified": false,
+    "recommended": false
+  },
+  {
+    "id": "ps3-bces-01007-disable-mlaa",
+    "console": "ps3",
+    "kind": "builtin",
+    "emulator": "rpcs3",
+    "code_name": "Disable MLAA (Post-processing on SPU)",
+    "category": "graphics",
+    "name": "Disable MLAA",
+    "title": "Killzone 3",
+    "serials": [
+      "BCES-01007",
+      "BCUS-98234"
+    ],
+    "hash": "PPU-4836b8e74c47919f50b030ee6b47d96bc7305387",
+    "author": "illusion",
+    "author_url": "",
+    "updated": "",
+    "licence": "Not stated",
+    "homepage": "https://rpcs3.net/compatibility?patch&api=v1&v=1.2",
+    "notes": "Turns off the MLAA anti-aliasing post-processing on SPU. Enable it in RPCS3's Patch Manager.",
+    "verified": false,
+    "recommended": false
+  }
+]

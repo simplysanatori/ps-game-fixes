@@ -1,0 +1,116 @@
+[
+  {
+    "id": "ps2-sles54464-60-fps",
+    "console": "ps2",
+    "name": "60 FPS",
+    "title": "Global Defence Force (PAL)",
+    "serials": [
+      "SLES-54464"
+    ],
+    "crc": "DD35AC9F",
+    "kind": "pnach",
+    "lines": [
+      "patch=0,EE,0012c034,word,24060002",
+      "patch=0,EE,0012b07c,word,3c010003",
+      "patch=0,EE,0012b0b4,word,34222000",
+      "patch=0,EE,0012b0c8,word,64020280",
+      "patch=1,EE,001109b4,word,2e610002"
+    ],
+    "category": "framerate",
+    "author": "heavyjam",
+    "author_url": "https://github.com/heavyjam-code",
+    "licence": "Not stated",
+    "homepage": "https://github.com/heavyjam-code/pcsx2-cheats-n-patches",
+    "updated": "2026-11-28",
+    "notes": "Runs at 60 fps by switching to NTSC 60 Hz output and letting the frame rate climb back after slow frames. The source says holding 60 fps in missions needs EE overclock. Do not tick with NTSC Mode.",
+    "verified": false,
+    "recommended": false
+  },
+  {
+    "id": "ps2-sles54464-ntsc-mode",
+    "console": "ps2",
+    "name": "NTSC Mode",
+    "title": "Global Defence Force (PAL)",
+    "serials": [
+      "SLES-54464"
+    ],
+    "crc": "DD35AC9F",
+    "kind": "pnach",
+    "lines": [
+      "patch=0,EE,0012c034,word,24060002",
+      "patch=0,EE,0012b07c,word,3c010003",
+      "patch=0,EE,0012b0b4,word,34222000",
+      "patch=0,EE,0012b0c8,word,64020280"
+    ],
+    "category": "region",
+    "author": "heavyjam",
+    "author_url": "https://github.com/heavyjam-code",
+    "licence": "Not stated",
+    "homepage": "https://github.com/heavyjam-code/pcsx2-cheats-n-patches",
+    "updated": "2026-11-28",
+    "notes": "NTSC 60 Hz output with stock frame pacing, for a steady 30 fps instead of uncapped. Do not tick with 60 FPS.",
+    "verified": false,
+    "recommended": false
+  },
+  {
+    "id": "ps2-sles54464-remove-blur",
+    "console": "ps2",
+    "name": "Remove Blur",
+    "title": "Global Defence Force (PAL)",
+    "serials": [
+      "SLES-54464"
+    ],
+    "crc": "DD35AC9F",
+    "kind": "pnach",
+    "lines": [
+      "patch=1,EE,0012eae0,word,03e00008",
+      "patch=1,EE,0012eae4,word,00000000",
+      "patch=1,EE,0012fd80,word,24070280",
+      "patch=1,EE,0012fdb8,word,3c056800",
+      "patch=1,EE,0012fde8,word,316901ff",
+      "patch=1,EE,0012fe30,word,00097140",
+      "patch=1,EE,0012fe38,word,00000000",
+      "patch=1,EE,0012fe5c,word,34850005",
+      "patch=1,EE,0012fef4,word,a7b2016c",
+      "patch=1,EE,0012fef8,word,a7b1016e",
+      "patch=1,EE,0012fe00,word,24130000"
+    ],
+    "category": "graphics",
+    "author": "heavyjam",
+    "author_url": "https://github.com/heavyjam-code",
+    "licence": "Not stated",
+    "homepage": "https://github.com/heavyjam-code/pcsx2-cheats-n-patches",
+    "updated": "2026-11-28",
+    "notes": "Removes the depth-of-field and haze softening. The source says to turn off Align to Native in the game's manual hardware fixes.",
+    "verified": false,
+    "recommended": false
+  },
+  {
+    "id": "ps2-sles54464-no-interlacing",
+    "console": "ps2",
+    "name": "No-Interlacing",
+    "title": "Global Defence Force (PAL)",
+    "serials": [
+      "SLES-54464"
+    ],
+    "crc": "DD35AC9F",
+    "kind": "pnach",
+    "lines": [
+      "patch=0,EE,0012c030,word,24050000",
+      "patch=0,EE,0012c03c,word,24070001",
+      "patch=0,EE,0012c034,word,24060002",
+      "patch=0,EE,0012b07c,word,3c010001",
+      "patch=0,EE,0012b0b4,word,34229000",
+      "patch=0,EE,0012b0c8,word,64020280"
+    ],
+    "category": "graphics",
+    "author": "heavyjam",
+    "author_url": "https://github.com/heavyjam-code",
+    "licence": "Not stated",
+    "homepage": "https://github.com/heavyjam-code/pcsx2-cheats-n-patches",
+    "updated": "2026-11-28",
+    "notes": "Outputs a progressive 448-line frame. The source also sets gsinterlacemode=1, which is not carried in lines.",
+    "verified": false,
+    "recommended": false
+  }
+]

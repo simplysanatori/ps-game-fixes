@@ -1,0 +1,48 @@
+[
+  {
+    "id": "ps3-bcus-98229-true-widescreen",
+    "console": "ps3",
+    "kind": "builtin",
+    "emulator": "rpcs3",
+    "code_name": "True widescreen",
+    "category": "widescreen",
+    "name": "True Widescreen",
+    "title": "God of War: HD",
+    "serials": [
+      "BCUS-98229",
+      "NPUA-80490"
+    ],
+    "hash": "PPU-a991fd08acbc0262bfc4cca1a60619d758620565",
+    "author": "Garasuhato",
+    "author_url": "",
+    "updated": "",
+    "licence": "Not stated",
+    "homepage": "https://rpcs3.net/compatibility?patch&api=v1&v=1.2",
+    "notes": "Makes the game render in true widescreen. Enable it in RPCS3's Patch Manager.",
+    "verified": false,
+    "recommended": false
+  },
+  {
+    "id": "ps3-bcus-98229-true-widescreen-05408b",
+    "console": "ps3",
+    "kind": "builtin",
+    "emulator": "rpcs3",
+    "code_name": "True widescreen",
+    "category": "widescreen",
+    "name": "True Widescreen",
+    "title": "God of War: II HD",
+    "serials": [
+      "BCUS-98229",
+      "NPUA-80491"
+    ],
+    "hash": "PPU-05408beac1c24af97899a302f13c2692dbf73bd2",
+    "author": "Garasuhato",
+    "author_url": "",
+    "updated": "",
+    "licence": "Not stated",
+    "homepage": "https://rpcs3.net/compatibility?patch&api=v1&v=1.2",
+    "notes": "Makes the game render in true widescreen. Enable it in RPCS3's Patch Manager.",
+    "verified": false,
+    "recommended": false
+  }
+]

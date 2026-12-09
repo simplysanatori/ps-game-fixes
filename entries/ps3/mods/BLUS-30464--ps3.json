@@ -1,0 +1,50 @@
+[
+  {
+    "id": "ps3-blus-30464-60-fps",
+    "console": "ps3",
+    "kind": "builtin",
+    "emulator": "rpcs3",
+    "code_name": "60 FPS",
+    "category": "framerate",
+    "name": "60 FPS",
+    "title": "Skate 3",
+    "serials": [
+      "BLUS-30464",
+      "BLES-00760",
+      "BLJM-60296"
+    ],
+    "hash": "PPU-376469bd27d45a617b6d086894c07e4a00f86fde",
+    "author": "illusion",
+    "author_url": "",
+    "updated": "",
+    "licence": "Not stated",
+    "homepage": "https://rpcs3.net/compatibility?patch&api=v1&v=1.2",
+    "notes": "Runs the game at 60 FPS. Enable it in RPCS3's Patch Manager.",
+    "verified": false,
+    "recommended": false
+  },
+  {
+    "id": "ps3-blus-30464-no-blur",
+    "console": "ps3",
+    "kind": "builtin",
+    "emulator": "rpcs3",
+    "code_name": "No Blur",
+    "category": "graphics",
+    "name": "No Blur",
+    "title": "Skate 3",
+    "serials": [
+      "BLUS-30464",
+      "BLES-00760",
+      "BLJM-60296"
+    ],
+    "hash": "PPU-376469bd27d45a617b6d086894c07e4a00f86fde",
+    "author": "tuukkas",
+    "author_url": "",
+    "updated": "",
+    "licence": "Not stated",
+    "homepage": "https://rpcs3.net/compatibility?patch&api=v1&v=1.2",
+    "notes": "Turns off the blur effect. Enable it in RPCS3's Patch Manager.",
+    "verified": false,
+    "recommended": false
+  }
+]

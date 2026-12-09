@@ -1,0 +1,23 @@
+[
+  {
+    "id": "ps2-slus-20554-hd-font-hud",
+    "console": "ps2",
+    "name": "HD Font and HUD",
+    "title": "Metal Gear Solid 2: Substance",
+    "serials": ["SLUS-20554"],
+    "author": "NathanHigley",
+    "author_url": "https://github.com/NathanHigley",
+    "licence": "Not stated",
+    "homepage": "https://github.com/NathanHigley/MGS2-HD-UI",
+    "updated": "2024-04-29",
+    "notes": "Interface and menu textures ported from the Bluepoint HD Collection, in BC7 DDS. World, character and FX textures are not replaced, so it is partial. Drop the extracted folder into PCSX2/textures. Use Internal Resolution 2x for best results.",
+    "verified": false,
+    "recommended": false,
+    "emulator": "pcsx2",
+    "source": {"type": "github_release", "repo": "NathanHigley/MGS2-HD-UI", "tag": "2.2", "asset_pattern": "MGS2-HD-UI.zip"},
+    "size": 14808012,
+    "format": "zip",
+    "layout": "single",
+    "textures": ["dds"]
+  }
+]

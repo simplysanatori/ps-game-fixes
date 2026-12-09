@@ -1,0 +1,31 @@
+[
+  {
+    "id": "ps3-bces-01741-disable-motion-blur",
+    "console": "ps3",
+    "kind": "builtin",
+    "emulator": "rpcs3",
+    "code_name": "Disable Motion Blur",
+    "category": "graphics",
+    "name": "Disable Motion Blur",
+    "title": "God of War: Ascension",
+    "serials": [
+      "BCES-01741",
+      "BCES-01742",
+      "BCUS-98232",
+      "BCAS-25016",
+      "BCJS-37008",
+      "NPEA-00445",
+      "NPUA-80918",
+      "NPHA-80258"
+    ],
+    "hash": "PPU-3a0b43e4a5f4bfea64f53612ee7c5d990f88129c",
+    "author": "ZEROx",
+    "author_url": "",
+    "updated": "",
+    "licence": "Not stated",
+    "homepage": "https://rpcs3.net/compatibility?patch&api=v1&v=1.2",
+    "notes": "Turns off the motion blur effect. Enable it in RPCS3's Patch Manager.",
+    "verified": false,
+    "recommended": false
+  }
+]

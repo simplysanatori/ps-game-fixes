@@ -1,0 +1,66 @@
+[
+  {
+    "id": "ps1-slus-01324-widescreen",
+    "console": "ps1",
+    "kind": "gameshark",
+    "category": "widescreen",
+    "name": "Widescreen 16:9",
+    "title": "Breath of Fire IV",
+    "serials": [
+      "SLUS-01324"
+    ],
+    "author": "DuckStation cheat database",
+    "author_url": "https://github.com/stenzek/duckstation",
+    "licence": "GPL-3.0 (DuckStation, April 2024)",
+    "homepage": "https://github.com/stenzek/duckstation/blob/5060c0fc31c6fee2a839f59909fd75bb86b2d53f/data/resources/chtdb.txt",
+    "updated": "2024-04-16",
+    "notes": "DuckStation cheat database code, copied as listed. Set the display to 16:9 as well (settings entry).",
+    "verified": false,
+    "recommended": false,
+    "lines": [
+      "8016AE1C 0C00",
+      "8016AE1E 240A",
+      "8016AE24 1000",
+      "8016AE26 240A",
+      "8016AE94 0C00",
+      "8016AE96 240A",
+      "8016AE9C 1000",
+      "8016AE9E 240A"
+    ],
+    "aspect": "16:9"
+  },
+  {
+    "id": "ps1-slus-01324-gte-widescreen",
+    "console": "ps1",
+    "kind": "settings",
+    "category": "widescreen",
+    "name": "Widescreen Hack",
+    "title": "Breath of Fire IV",
+    "serials": [
+      "SLUS-01324"
+    ],
+    "author": "DuckStation",
+    "author_url": "https://github.com/stenzek/duckstation",
+    "licence": "Not stated",
+    "homepage": "https://github.com/stenzek/duckstation",
+    "updated": "2024-08-31",
+    "notes": "DuckStation GTE widescreen hack with the 16:9 display. The GameDB does not turn the hack off for this game; the source does not say how it looks.",
+    "verified": false,
+    "recommended": false,
+    "aspect": "16:9",
+    "settings": [
+      {
+        "emulator": "duckstation",
+        "section": "GPU",
+        "key": "WidescreenHack",
+        "value": "true"
+      },
+      {
+        "emulator": "duckstation",
+        "section": "Display",
+        "key": "AspectRatio",
+        "value": "16:9"
+      }
+    ]
+  }
+]

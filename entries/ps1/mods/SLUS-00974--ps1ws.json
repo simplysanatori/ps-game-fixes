@@ -1,0 +1,89 @@
+[
+  {
+    "id": "ps1-slus-00974-widescreen",
+    "console": "ps1",
+    "kind": "gameshark",
+    "category": "widescreen",
+    "name": "Widescreen 16:9",
+    "title": "Medal of Honor",
+    "serials": [
+      "SLUS-00974"
+    ],
+    "author": "DuckStation cheat database",
+    "author_url": "https://github.com/stenzek/duckstation",
+    "licence": "GPL-3.0 (DuckStation, April 2024)",
+    "homepage": "https://github.com/stenzek/duckstation/blob/5060c0fc31c6fee2a839f59909fd75bb86b2d53f/data/resources/chtdb.txt",
+    "updated": "2024-04-16",
+    "notes": "DuckStation cheat database code, copied as listed. Set the display to 16:9 as well (settings entry).",
+    "verified": false,
+    "recommended": false,
+    "lines": [
+      "80048FEC B892",
+      "80048FEE 0C00",
+      "80048FF0 0000",
+      "80048FF2 0000",
+      "8004900C B892",
+      "8004900E 0C00",
+      "80049010 0000",
+      "80049012 0000",
+      "8002E248 000C",
+      "8002E24A 2403",
+      "8002E24C 0018",
+      "8002E24E 0043",
+      "8002E250 1012",
+      "8002E254 10C3",
+      "8002E256 0002",
+      "8002E258 0008",
+      "8002E25A 03E0",
+      "8007E1F4 B898",
+      "8007E1F6 0800",
+      "8002E264 0009",
+      "8002E266 240C",
+      "8002E268 2900",
+      "8002E26A 0005",
+      "8002E26C 001A",
+      "8002E26E 00AC",
+      "8002E270 2812",
+      "8002E274 F87F",
+      "8002E276 0801",
+      "8002E278 2180",
+      "8002E27A 0004",
+      "8007B590 0A00"
+    ],
+    "aspect": "16:9"
+  },
+  {
+    "id": "ps1-slus-00974-gte-widescreen",
+    "console": "ps1",
+    "kind": "settings",
+    "category": "widescreen",
+    "name": "Widescreen Hack",
+    "title": "Medal of Honor",
+    "serials": [
+      "SLUS-00974"
+    ],
+    "author": "DuckStation",
+    "author_url": "https://github.com/stenzek/duckstation",
+    "licence": "Not stated",
+    "homepage": "https://github.com/stenzek/duckstation",
+    "updated": "2024-08-31",
+    "notes": "DuckStation GTE widescreen hack with the 16:9 display. The GameDB does not turn the hack off for this game; the source does not say how it looks.",
+    "verified": false,
+    "recommended": false,
+    "aspect": "16:9",
+    "settings": [
+      {
+        "emulator": "duckstation",
+        "section": "GPU",
+        "key": "WidescreenHack",
+        "value": "true"
+      },
+      {
+        "emulator": "duckstation",
+        "section": "Display",
+        "key": "AspectRatio",
+        "value": "16:9"
+      }
+    ]
+  }
+]

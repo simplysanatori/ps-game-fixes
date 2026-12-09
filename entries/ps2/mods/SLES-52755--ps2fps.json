@@ -1,0 +1,29 @@
+[
+  {
+    "id": "ps2-sles52755-60-fps",
+    "console": "ps2",
+    "name": "60 FPS",
+    "title": "Blood Will Tell - Tezuka Osamu's Dororo (PAL)",
+    "serials": [
+      "SLES-52755"
+    ],
+    "crc": "D781869F",
+    "kind": "pnach",
+    "lines": [
+      "patch=0,EE,001b40ec,word,0080182d",
+      "patch=0,EE,003d91ec,word,24030001",
+      "patch=0,EE,002790cc,word,00000000",
+      "patch=0,EE,002790ec,word,af96fc38",
+      "patch=0,EE,002790f0,word,00000000"
+    ],
+    "category": "framerate",
+    "author": "heavyjam",
+    "author_url": "https://github.com/heavyjam-code",
+    "licence": "Not stated",
+    "homepage": "https://github.com/heavyjam-code/pcsx2-cheats-n-patches",
+    "updated": "2026-11-28",
+    "notes": "Runs at 60 fps on the game's 60 Hz TV setting (50 fps on 50 Hz). Pick 60 Hz at the TV setting screen.",
+    "verified": false,
+    "recommended": false
+  }
+]

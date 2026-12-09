@@ -1,0 +1,46 @@
+[
+  {
+    "id": "ps3-blus-30109-unlock-fps",
+    "console": "ps3",
+    "kind": "builtin",
+    "emulator": "rpcs3",
+    "code_name": "Unlock FPS",
+    "category": "framerate",
+    "name": "Unlock FPS",
+    "title": "Metal Gear Solid 4: Guns of the Patriots",
+    "serials": [
+      "BLUS-30109"
+    ],
+    "hash": "PPU-33e09a0bd8fa2a3b28780a3feeb7b0e018bae381",
+    "author": "TriggerHappy",
+    "author_url": "",
+    "updated": "",
+    "licence": "Not stated",
+    "homepage": "https://rpcs3.net/compatibility?patch&api=v1&v=1.2",
+    "notes": "Removes the frame rate limit so the game can run above 30 FPS. Enable it in RPCS3's Patch Manager.",
+    "verified": false,
+    "recommended": false
+  },
+  {
+    "id": "ps3-blus-30109-21-9-aspect-ratio",
+    "console": "ps3",
+    "kind": "builtin",
+    "emulator": "rpcs3",
+    "code_name": "21:9 Aspect Ratio",
+    "category": "widescreen",
+    "name": "21:9 Aspect Ratio",
+    "title": "Metal Gear Solid 4: Guns of the Patriots",
+    "serials": [
+      "BLUS-30109"
+    ],
+    "hash": "PPU-33e09a0bd8fa2a3b28780a3feeb7b0e018bae381",
+    "author": "TriggerHappy",
+    "author_url": "",
+    "updated": "",
+    "licence": "Not stated",
+    "homepage": "https://rpcs3.net/compatibility?patch&api=v1&v=1.2",
+    "notes": "Ultrawide 21:9 picture; the author lists a separate cutscene variant. Enable it in RPCS3's Patch Manager.",
+    "verified": false,
+    "recommended": false
+  }
+]

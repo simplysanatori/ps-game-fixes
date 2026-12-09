@@ -1,0 +1,27 @@
+[
+  {
+    "id": "ps3-bcas-20066-extended-fov",
+    "console": "ps3",
+    "kind": "builtin",
+    "emulator": "rpcs3",
+    "code_name": "Extended FOV",
+    "category": "graphics",
+    "name": "Extended FOV",
+    "title": "Killzone 2",
+    "serials": [
+      "BCAS-20066",
+      "BCES-00081",
+      "BCUS-98116",
+      "BCJS-30032"
+    ],
+    "hash": "PPU-3a4e272eff128f7fa40bf722961a0c6de81bfc5a",
+    "author": "illusion",
+    "author_url": "",
+    "updated": "",
+    "licence": "Not stated",
+    "homepage": "https://rpcs3.net/compatibility?patch&api=v1&v=1.2",
+    "notes": "Widens the field of view. Enable it in RPCS3's Patch Manager.",
+    "verified": false,
+    "recommended": false
+  }
+]

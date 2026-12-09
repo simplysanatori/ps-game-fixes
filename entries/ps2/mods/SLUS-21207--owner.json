@@ -1,0 +1,26 @@
+[
+  {
+    "id": "ps2-slus-21207-60fps",
+    "console": "ps2",
+    "kind": "pnach",
+    "category": "framerate",
+    "name": "60 FPS",
+    "title": "Dragon Quest VIII - Journey of the Cursed King (USA)",
+    "serials": ["SLUS-21207"],
+    "crc": ["F4715852"],
+    "author": "Not stated (posted by Old Sport; first shared in the PCSX2 forum thread 60 fps codes)",
+    "author_url": "https://forums.pcsx2.net/Thread-60-fps-codes",
+    "licence": "Not stated",
+    "homepage": "https://www.youtube.com/watch?v=9XxstQ3RG-Y",
+    "updated": "2017-02",
+    "notes": "Runs the game at 60 FPS with its animation, running and travel speed set back to normal. Some players report parts running too fast; the forum thread has other running-speed values.",
+    "verified": false,
+    "recommended": false,
+    "lines": [
+      "patch=1,EE,203E4B20,extended,00000001",
+      "patch=1,EE,2016E2D4,extended,3C023F00",
+      "patch=1,EE,201DE148,extended,3C023F00",
+      "patch=1,EE,202FB1C4,extended,3C023F40"
+    ]
+  }
+]

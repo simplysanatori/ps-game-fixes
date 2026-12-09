@@ -1,0 +1,25 @@
+[
+  {
+    "id": "ps3-bles-01807-60-fps",
+    "console": "ps3",
+    "kind": "builtin",
+    "emulator": "rpcs3",
+    "code_name": "60 FPS",
+    "category": "framerate",
+    "name": "60 FPS",
+    "title": "Grand Theft Auto V (Grand Theft Auto 5)",
+    "serials": [
+      "BLES-01807",
+      "NPEB-01283"
+    ],
+    "hash": "PPU-70a481398fc3e934446bc53c8e888d92cbcc62be",
+    "author": "illusion, Karen/あけみ (akemin_dayo)",
+    "author_url": "",
+    "updated": "",
+    "licence": "Not stated",
+    "homepage": "https://rpcs3.net/compatibility?patch&api=v1&v=1.2",
+    "notes": "Runs the game at 60 FPS. Enable it in RPCS3's Patch Manager.",
+    "verified": false,
+    "recommended": false
+  }
+]

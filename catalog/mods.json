@@ -1,0 +1,3199 @@
+{
+ "schema": 1,
+ "mods": [
+  {
+   "id": "ps1-sces-02380-widescreen",
+   "console": "ps1",
+   "kind": "gameshark",
+   "category": "widescreen",
+   "name": "Widescreen 16:9",
+   "title": "Gran Turismo 2",
+   "serials": [
+    "SCES-02380"
+   ],
+   "author": "DuckStation cheat database",
+   "author_url": "https://github.com/stenzek/duckstation",
+   "licence": "GPL-3.0 (DuckStation, April 2024)",
+   "homepage": "https://github.com/stenzek/duckstation/blob/5060c0fc31c6fee2a839f59909fd75bb86b2d53f/data/resources/chtdb.txt",
+   "updated": "2024-04-16",
+   "notes": "DuckStation cheat database code, copied as listed. Set the display to 16:9 as well (settings entry).",
+   "verified": false,
+   "recommended": false,
+   "lines": [
+    "8005D624 0000",
+    "80057090 0000",
+    "00000000 FFFF",
+    "8005D624 0000",
+    "80057090 0000",
+    "00000000 FFFF",
+    "00000000 FFFF",
+    "00000000 FFFF",
+    "00000000 FFFF",
+    "00000000 FFFF",
+    "00000000 FFFF",
+    "00000000 FFFF"
+   ],
+   "aspect": "16:9"
+  },
+  {
+   "id": "ps1-sces-02380-gte-widescreen",
+   "console": "ps1",
+   "kind": "settings",
+   "category": "widescreen",
+   "name": "Widescreen Hack",
+   "title": "Gran Turismo 2",
+   "serials": [
+    "SCES-02380"
+   ],
+   "author": "DuckStation",
+   "author_url": "https://github.com/stenzek/duckstation",
+   "licence": "Not stated",
+   "homepage": "https://github.com/stenzek/duckstation",
+   "updated": "2024-08-31",
+   "notes": "DuckStation GTE widescreen hack with the 16:9 display. The GameDB does not turn the hack off for this game; the source does not say how it looks.",
+   "verified": false,
+   "recommended": false,
+   "aspect": "16:9",
+   "settings": [
+    {
+     "emulator": "duckstation",
+     "section": "GPU",
+     "key": "WidescreenHack",
+     "value": "true"
+    },
+    {
+     "emulator": "duckstation",
+     "section": "Display",
+     "key": "AspectRatio",
+     "value": "16:9"
+    }
+   ]
+  },
+  {
+   "id": "ps1-scus-94154-widescreen",
+   "console": "ps1",
+   "kind": "gameshark",
+   "category": "widescreen",
+   "name": "Widescreen 16:9",
+   "title": "Crash Bandicoot 2 - Cortex Strikes Back",
+   "serials": [
+    "SCUS-94154"
+   ],
+   "author": "DuckStation cheat database",
+   "author_url": "https://github.com/stenzek/duckstation",
+   "licence": "GPL-3.0 (DuckStation, April 2024)",
+   "homepage": "https://github.com/stenzek/duckstation/blob/5060c0fc31c6fee2a839f59909fd75bb86b2d53f/data/resources/chtdb.txt",
+   "updated": "2024-04-16",
+   "notes": "DuckStation cheat database code, copied as listed. Set the display to 16:9 as well (settings entry).",
+   "verified": false,
+   "recommended": false,
+   "lines": [
+    "80017BFC 0C00",
+    "80017BFE 241B",
+    "80017C00 1000",
+    "80017C02 2402",
+    "80017C1E A67B"
+   ],
+   "aspect": "16:9"
+  },
+  {
+   "id": "ps1-scus-94154-gte-widescreen",
+   "console": "ps1",
+   "kind": "settings",
+   "category": "widescreen",
+   "name": "Widescreen Hack",
+   "title": "Crash Bandicoot 2 - Cortex Strikes Back",
+   "serials": [
+    "SCUS-94154"
+   ],
+   "author": "DuckStation",
+   "author_url": "https://github.com/stenzek/duckstation",
+   "licence": "Not stated",
+   "homepage": "https://github.com/stenzek/duckstation",
+   "updated": "2024-08-31",
+   "notes": "DuckStation GTE widescreen hack with the 16:9 display. The GameDB does not turn the hack off for this game; the source does not say how it looks.",
+   "verified": false,
+   "recommended": false,
+   "aspect": "16:9",
+   "settings": [
+    {
+     "emulator": "duckstation",
+     "section": "GPU",
+     "key": "WidescreenHack",
+     "value": "true"
+    },
+    {
+     "emulator": "duckstation",
+     "section": "Display",
+     "key": "AspectRatio",
+     "value": "16:9"
+    }
+   ]
+  },
+  {
+   "id": "ps1-scus-94228-widescreen",
+   "console": "ps1",
+   "kind": "gameshark",
+   "category": "widescreen",
+   "name": "Widescreen 16:9",
+   "title": "Spyro the Dragon",
+   "serials": [
+    "SCUS-94228"
+   ],
+   "author": "DuckStation cheat database",
+   "author_url": "https://github.com/stenzek/duckstation",
+   "licence": "GPL-3.0 (DuckStation, April 2024)",
+   "homepage": "https://github.com/stenzek/duckstation/blob/5060c0fc31c6fee2a839f59909fd75bb86b2d53f/data/resources/chtdb.txt",
+   "updated": "2024-04-16",
+   "notes": "DuckStation cheat database code, copied as listed. Set the display to 16:9 as well (settings entry).",
+   "verified": false,
+   "recommended": false,
+   "lines": [
+    "8001EDDE 241B",
+    "8001EDDC 0C00",
+    "80033C92 A7BB"
+   ],
+   "aspect": "16:9"
+  },
+  {
+   "id": "ps1-scus-94228-gte-widescreen",
+   "console": "ps1",
+   "kind": "settings",
+   "category": "widescreen",
+   "name": "Widescreen Hack",
+   "title": "Spyro the Dragon",
+   "serials": [
+    "SCUS-94228"
+   ],
+   "author": "DuckStation",
+   "author_url": "https://github.com/stenzek/duckstation",
+   "licence": "Not stated",
+   "homepage": "https://github.com/stenzek/duckstation",
+   "updated": "2024-08-31",
+   "notes": "DuckStation GTE widescreen hack with the 16:9 display. The GameDB does not turn the hack off for this game; the source does not say how it looks.",
+   "verified": false,
+   "recommended": false,
+   "aspect": "16:9",
+   "settings": [
+    {
+     "emulator": "duckstation",
+     "section": "GPU",
+     "key": "WidescreenHack",
+     "value": "true"
+    },
+    {
+     "emulator": "duckstation",
+     "section": "Display",
+     "key": "AspectRatio",
+     "value": "16:9"
+    }
+   ]
+  },
+  {
+   "id": "ps1-scus-94244-widescreen",
+   "console": "ps1",
+   "kind": "gameshark",
+   "category": "widescreen",
+   "name": "Widescreen 16:9",
+   "title": "Crash Bandicoot - Warped",
+   "serials": [
+    "SCUS-94244"
+   ],
+   "author": "DuckStation cheat database",
+   "author_url": "https://github.com/stenzek/duckstation",
+   "licence": "GPL-3.0 (DuckStation, April 2024)",
+   "homepage": "https://github.com/stenzek/duckstation/blob/5060c0fc31c6fee2a839f59909fd75bb86b2d53f/data/resources/chtdb.txt",
+   "updated": "2024-04-16",
+   "notes": "DuckStation cheat database code, copied as listed. Set the display to 16:9 as well (settings entry).",
+   "verified": false,
+   "recommended": false,
+   "lines": [
+    "80018A90 0C00",
+    "80018A92 2402",
+    "80018A94 1000",
+    "80018A96 2413",
+    "80018AB2 A633"
+   ],
+   "aspect": "16:9"
+  },
+  {
+   "id": "ps1-scus-94244-gte-widescreen",
+   "console": "ps1",
+   "kind": "settings",
+   "category": "widescreen",
+   "name": "Widescreen Hack",
+   "title": "Crash Bandicoot - Warped",
+   "serials": [
+    "SCUS-94244"
+   ],
+   "author": "DuckStation",
+   "author_url": "https://github.com/stenzek/duckstation",
+   "licence": "Not stated",
+   "homepage": "https://github.com/stenzek/duckstation",
+   "updated": "2024-08-31",
+   "notes": "DuckStation GTE widescreen hack with the 16:9 display. The GameDB does not turn the hack off for this game; the source does not say how it looks.",
+   "verified": false,
+   "recommended": false,
+   "aspect": "16:9",
+   "settings": [
+    {
+     "emulator": "duckstation",
+     "section": "GPU",
+     "key": "WidescreenHack",
+     "value": "true"
+    },
+    {
+     "emulator": "duckstation",
+     "section": "Display",
+     "key": "AspectRatio",
+     "value": "16:9"
+    }
+   ]
+  },
+  {
+   "id": "ps1-scus-94425-widescreen",
+   "console": "ps1",
+   "kind": "gameshark",
+   "category": "widescreen",
+   "name": "Widescreen 16:9",
+   "title": "Spyro 2 - Ripto's Rage!",
+   "serials": [
+    "SCUS-94425"
+   ],
+   "author": "DuckStation cheat database",
+   "author_url": "https://github.com/stenzek/duckstation",
+   "licence": "GPL-3.0 (DuckStation, April 2024)",
+   "homepage": "https://github.com/stenzek/duckstation/blob/5060c0fc31c6fee2a839f59909fd75bb86b2d53f/data/resources/chtdb.txt",
+   "updated": "2024-04-16",
+   "notes": "DuckStation cheat database code, copied as listed. Set the display to 16:9 as well (settings entry).",
+   "verified": false,
+   "recommended": false,
+   "lines": [
+    "8001C354 2081",
+    "8001C356 0800",
+    "80008204 0000",
+    "80008206 A5CD",
+    "80008208 8007",
+    "8000820A 3C04",
+    "8000820C A9F6",
+    "8000820E 8484",
+    "80008210 8001",
+    "80008212 2405",
+    "80008214 0002",
+    "80008216 14A4",
+    "80008218 0C00",
+    "8000821A 2405",
+    "8000821C 0000",
+    "8000821E A5C5",
+    "80008220 70D7",
+    "80008222 0800",
+    "80008224 000A",
+    "80008226 A5C2"
+   ],
+   "aspect": "16:9"
+  },
+  {
+   "id": "ps1-scus-94425-gte-widescreen",
+   "console": "ps1",
+   "kind": "settings",
+   "category": "widescreen",
+   "name": "Widescreen Hack",
+   "title": "Spyro 2 - Ripto's Rage!",
+   "serials": [
+    "SCUS-94425"
+   ],
+   "author": "DuckStation",
+   "author_url": "https://github.com/stenzek/duckstation",
+   "licence": "Not stated",
+   "homepage": "https://github.com/stenzek/duckstation",
+   "updated": "2024-08-31",
+   "notes": "DuckStation GTE widescreen hack with the 16:9 display. The GameDB does not turn the hack off for this game; the source does not say how it looks.",
+   "verified": false,
+   "recommended": false,
+   "aspect": "16:9",
+   "settings": [
+    {
+     "emulator": "duckstation",
+     "section": "GPU",
+     "key": "WidescreenHack",
+     "value": "true"
+    },
+    {
+     "emulator": "duckstation",
+     "section": "Display",
+     "key": "AspectRatio",
+     "value": "16:9"
+    }
+   ]
+  },
+  {
+   "id": "ps1-scus-94426-widescreen",
+   "console": "ps1",
+   "kind": "gameshark",
+   "category": "widescreen",
+   "name": "Widescreen 16:9",
+   "title": "CTR - Crash Team Racing",
+   "serials": [
+    "SCUS-94426"
+   ],
+   "author": "DuckStation cheat database",
+   "author_url": "https://github.com/stenzek/duckstation",
+   "licence": "GPL-3.0 (DuckStation, April 2024)",
+   "homepage": "https://github.com/stenzek/duckstation/blob/5060c0fc31c6fee2a839f59909fd75bb86b2d53f/data/resources/chtdb.txt",
+   "updated": "2024-04-16",
+   "notes": "DuckStation cheat database code, copied as listed. Set the display to 16:9 as well (settings entry).",
+   "verified": false,
+   "recommended": false,
+   "lines": [
+    "800230C6 000E",
+    "8006C2F8 0C00"
+   ],
+   "aspect": "16:9"
+  },
+  {
+   "id": "ps1-scus-94426-widescreen-alt",
+   "console": "ps1",
+   "kind": "gameshark",
+   "category": "widescreen",
+   "name": "Widescreen 16:9 (alt)",
+   "title": "CTR - Crash Team Racing",
+   "serials": [
+    "SCUS-94426"
+   ],
+   "author": "DuckStation cheat database",
+   "author_url": "https://github.com/stenzek/duckstation",
+   "licence": "GPL-3.0 (DuckStation, April 2024)",
+   "homepage": "https://github.com/stenzek/duckstation/blob/5060c0fc31c6fee2a839f59909fd75bb86b2d53f/data/resources/chtdb.txt",
+   "updated": "2024-04-16",
+   "notes": "DuckStation cheat database code, copied as listed. Alternative to the plain Widescreen code.",
+   "verified": false,
+   "recommended": false,
+   "lines": [
+    "8006C2F8 0C00",
+    "8006C2EE 3000",
+    "800230C6 000E",
+    "D00B077E AFA2",
+    "800B0778 00C0"
+   ],
+   "aspect": "16:9"
+  },
+  {
+   "id": "ps1-scus-94426-gte-widescreen",
+   "console": "ps1",
+   "kind": "settings",
+   "category": "widescreen",
+   "name": "Widescreen Hack",
+   "title": "CTR - Crash Team Racing",
+   "serials": [
+    "SCUS-94426"
+   ],
+   "author": "DuckStation",
+   "author_url": "https://github.com/stenzek/duckstation",
+   "licence": "Not stated",
+   "homepage": "https://github.com/stenzek/duckstation",
+   "updated": "2024-08-31",
+   "notes": "DuckStation GTE widescreen hack with the 16:9 display. The GameDB does not turn the hack off for this game; the source does not say how it looks.",
+   "verified": false,
+   "recommended": false,
+   "aspect": "16:9",
+   "settings": [
+    {
+     "emulator": "duckstation",
+     "section": "GPU",
+     "key": "WidescreenHack",
+     "value": "true"
+    },
+    {
+     "emulator": "duckstation",
+     "section": "Display",
+     "key": "AspectRatio",
+     "value": "16:9"
+    }
+   ]
+  },
+  {
+   "id": "ps1-scus-94455-widescreen",
+   "console": "ps1",
+   "kind": "gameshark",
+   "category": "widescreen",
+   "name": "Widescreen 16:9",
+   "title": "Gran Turismo 2",
+   "serials": [
+    "SCUS-94455"
+   ],
+   "author": "DuckStation cheat database",
+   "author_url": "https://github.com/stenzek/duckstation",
+   "licence": "GPL-3.0 (DuckStation, April 2024)",
+   "homepage": "https://github.com/stenzek/duckstation/blob/5060c0fc31c6fee2a839f59909fd75bb86b2d53f/data/resources/chtdb.txt",
+   "updated": "2024-04-16",
+   "notes": "DuckStation cheat database code, copied as listed. Set the display to 16:9 as well (settings entry).",
+   "verified": false,
+   "recommended": false,
+   "lines": [
+    "8005D598 0000",
+    "80057010 0000",
+    "00000000 FFFF",
+    "8005D598 0000",
+    "80057010 0000",
+    "00000000 FFFF",
+    "00000000 FFFF",
+    "00000000 FFFF",
+    "00000000 FFFF",
+    "00000000 FFFF",
+    "00000000 FFFF",
+    "00000000 FFFF"
+   ],
+   "aspect": "16:9"
+  },
+  {
+   "id": "ps1-scus-94455-fps-60",
+   "console": "ps1",
+   "kind": "gameshark",
+   "category": "framerate",
+   "name": "60 FPS",
+   "title": "Gran Turismo 2",
+   "serials": [
+    "SCUS-94455"
+   ],
+   "author": "DuckStation cheat database",
+   "author_url": "https://github.com/stenzek/duckstation",
+   "licence": "GPL-3.0 (DuckStation, April 2024)",
+   "homepage": "https://github.com/stenzek/duckstation/blob/5060c0fc31c6fee2a839f59909fd75bb86b2d53f/data/resources/chtdb.txt",
+   "updated": "2024-04-16",
+   "notes": "DuckStation cheat database code, copied as listed. The source label also says it re-enables tire smoke and the rear view mirror.",
+   "verified": false,
+   "recommended": false,
+   "lines": [
+    "E01D5634 0002",
+    "301D5634 0001",
+    "00000000 FFFF"
+   ]
+  },
+  {
+   "id": "ps1-scus-94455-gte-widescreen",
+   "console": "ps1",
+   "kind": "settings",
+   "category": "widescreen",
+   "name": "Widescreen Hack",
+   "title": "Gran Turismo 2",
+   "serials": [
+    "SCUS-94455"
+   ],
+   "author": "DuckStation",
+   "author_url": "https://github.com/stenzek/duckstation",
+   "licence": "Not stated",
+   "homepage": "https://github.com/stenzek/duckstation",
+   "updated": "2024-08-31",
+   "notes": "DuckStation GTE widescreen hack with the 16:9 display. The GameDB does not turn the hack off for this game; the source does not say how it looks.",
+   "verified": false,
+   "recommended": false,
+   "aspect": "16:9",
+   "settings": [
+    {
+     "emulator": "duckstation",
+     "section": "GPU",
+     "key": "WidescreenHack",
+     "value": "true"
+    },
+    {
+     "emulator": "duckstation",
+     "section": "Display",
+     "key": "AspectRatio",
+     "value": "16:9"
+    }
+   ]
+  },
+  {
+   "id": "ps1-scus-94467-widescreen",
+   "console": "ps1",
+   "kind": "gameshark",
+   "category": "widescreen",
+   "name": "Widescreen 16:9",
+   "title": "Spyro - Year of the Dragon",
+   "serials": [
+    "SCUS-94467"
+   ],
+   "author": "DuckStation cheat database",
+   "author_url": "https://github.com/stenzek/duckstation",
+   "licence": "GPL-3.0 (DuckStation, April 2024)",
+   "homepage": "https://github.com/stenzek/duckstation/blob/5060c0fc31c6fee2a839f59909fd75bb86b2d53f/data/resources/chtdb.txt",
+   "updated": "2024-04-16",
+   "notes": "DuckStation cheat database code, copied as listed. The source warns: do not play the Crash Bash demo with this code.",
+   "verified": false,
+   "recommended": false,
+   "lines": [
+    "8004F744 2081",
+    "8004F746 0800",
+    "80008204 0000",
+    "80008206 A5CD",
+    "80008208 8007",
+    "8000820A 3C04",
+    "8000820C 162A",
+    "8000820E 8484",
+    "80008210 8001",
+    "80008212 2405",
+    "80008214 0002",
+    "80008216 14A4",
+    "80008218 0C00",
+    "8000821A 2405",
+    "8000821C 0000",
+    "8000821E A5C5",
+    "80008220 3DD3",
+    "80008222 0801",
+    "80008224 000A",
+    "80008226 A5C2"
+   ],
+   "aspect": "16:9"
+  },
+  {
+   "id": "ps1-scus-94467-gte-widescreen",
+   "console": "ps1",
+   "kind": "settings",
+   "category": "widescreen",
+   "name": "Widescreen Hack",
+   "title": "Spyro - Year of the Dragon",
+   "serials": [
+    "SCUS-94467"
+   ],
+   "author": "DuckStation",
+   "author_url": "https://github.com/stenzek/duckstation",
+   "licence": "Not stated",
+   "homepage": "https://github.com/stenzek/duckstation",
+   "updated": "2024-08-31",
+   "notes": "DuckStation GTE widescreen hack with the 16:9 display. The GameDB does not turn the hack off for this game; the source does not say how it looks.",
+   "verified": false,
+   "recommended": false,
+   "aspect": "16:9",
+   "settings": [
+    {
+     "emulator": "duckstation",
+     "section": "GPU",
+     "key": "WidescreenHack",
+     "value": "true"
+    },
+    {
+     "emulator": "duckstation",
+     "section": "Display",
+     "key": "AspectRatio",
+     "value": "16:9"
+    }
+   ]
+  },
+  {
+   "id": "ps1-scus-94467-anti-mod-chip",
+   "console": "ps1",
+   "name": "Anti-Mod Chip Bypass",
+   "title": "Spyro - Year of the Dragon",
+   "serials": [
+    "SCUS-94467"
+   ],
+   "kind": "gameshark",
+   "category": "region",
+   "lines": [
+    "D007B11C 023A",
+    "8007B11E 1000",
+    "D007B094 000A",
+    "8007B096 1000"
+   ],
+   "author": "Not stated",
+   "licence": "CC-BY-SA-4.0",
+   "homepage": "https://github.com/libretro/libretro-database/blob/master/cht/Sony%20-%20PlayStation/Spyro%20-%20Year%20of%20the%20Dragon%20(USA)%20(Rev%201)%20(GameShark).cht",
+   "updated": "2026-11",
+   "notes": "Code from the libretro-database cheat file for the Rev 1 disc, listed there as Anti-Mod Chip Code; the file's + joins are split into GameShark pairs. Not tested on other revisions.",
+   "verified": false,
+   "recommended": false
+  },
+  {
+   "id": "ps1-scus-94467-sorceress-anti-piracy",
+   "console": "ps1",
+   "name": "Sorceress Anti-Piracy Disable",
+   "title": "Spyro - Year of the Dragon",
+   "serials": [
+    "SCUS-94467"
+   ],
+   "kind": "gameshark",
+   "category": "region",
+   "lines": [
+    "D0079D70 1025",
+    "80079D74 E7A5",
+    "D0079D70 1025",
+    "80079D76 0801"
+   ],
+   "author": "Not stated",
+   "licence": "CC-BY-SA-4.0",
+   "homepage": "https://github.com/libretro/libretro-database/blob/master/cht/Sony%20-%20PlayStation/Spyro%20-%20Year%20of%20the%20Dragon%20(USA)%20(Rev%201)%20(GameShark).cht",
+   "updated": "2026-11",
+   "notes": "Code from the same libretro-database Rev 1 cheat file, listed as Sorceress Anti-Piracy Disable Code. The file's + joins are split into GameShark pairs. Not tested here.",
+   "verified": false,
+   "recommended": false
+  },
+  {
+   "id": "ps1-scus-94900-widescreen",
+   "console": "ps1",
+   "kind": "gameshark",
+   "category": "widescreen",
+   "name": "Widescreen 16:9",
+   "title": "Crash Bandicoot",
+   "serials": [
+    "SCUS-94900"
+   ],
+   "author": "DuckStation cheat database",
+   "author_url": "https://github.com/stenzek/duckstation",
+   "licence": "GPL-3.0 (DuckStation, April 2024)",
+   "homepage": "https://github.com/stenzek/duckstation/blob/5060c0fc31c6fee2a839f59909fd75bb86b2d53f/data/resources/chtdb.txt",
+   "updated": "2024-04-16",
+   "notes": "DuckStation cheat database code, copied as listed. Set the display to 16:9 as well (settings entry).",
+   "verified": false,
+   "recommended": false,
+   "lines": [
+    "80017A4C 0C00",
+    "80017A4E 2402",
+    "80017A8E A433"
+   ],
+   "aspect": "16:9"
+  },
+  {
+   "id": "ps1-scus-94900-gte-widescreen",
+   "console": "ps1",
+   "kind": "settings",
+   "category": "widescreen",
+   "name": "Widescreen Hack",
+   "title": "Crash Bandicoot",
+   "serials": [
+    "SCUS-94900"
+   ],
+   "author": "DuckStation",
+   "author_url": "https://github.com/stenzek/duckstation",
+   "licence": "Not stated",
+   "homepage": "https://github.com/stenzek/duckstation",
+   "updated": "2024-08-31",
+   "notes": "DuckStation GTE widescreen hack with the 16:9 display. The GameDB does not turn the hack off for this game; the source does not say how it looks.",
+   "verified": false,
+   "recommended": false,
+   "aspect": "16:9",
+   "settings": [
+    {
+     "emulator": "duckstation",
+     "section": "GPU",
+     "key": "WidescreenHack",
+     "value": "true"
+    },
+    {
+     "emulator": "duckstation",
+     "section": "Display",
+     "key": "AspectRatio",
+     "value": "16:9"
+    }
+   ]
+  },
+  {
+   "id": "ps1-slus-00422-widescreen",
+   "console": "ps1",
+   "kind": "gameshark",
+   "category": "widescreen",
+   "name": "Widescreen 16:9",
+   "title": "Breath of Fire III",
+   "serials": [
+    "SLUS-00422"
+   ],
+   "author": "DuckStation cheat database",
+   "author_url": "https://github.com/stenzek/duckstation",
+   "licence": "GPL-3.0 (DuckStation, April 2024)",
+   "homepage": "https://github.com/stenzek/duckstation/blob/5060c0fc31c6fee2a839f59909fd75bb86b2d53f/data/resources/chtdb.txt",
+   "updated": "2024-04-16",
+   "notes": "DuckStation cheat database code, copied as listed. Set the display to 16:9 as well (settings entry).",
+   "verified": false,
+   "recommended": false,
+   "lines": [
+    "80179888 0C00",
+    "8017988A 2409"
+   ],
+   "aspect": "16:9"
+  },
+  {
+   "id": "ps1-slus-00422-gte-widescreen",
+   "console": "ps1",
+   "kind": "settings",
+   "category": "widescreen",
+   "name": "Widescreen Hack",
+   "title": "Breath of Fire III",
+   "serials": [
+    "SLUS-00422"
+   ],
+   "author": "DuckStation",
+   "author_url": "https://github.com/stenzek/duckstation",
+   "licence": "Not stated",
+   "homepage": "https://github.com/stenzek/duckstation",
+   "updated": "2024-08-31",
+   "notes": "DuckStation GTE widescreen hack with the 16:9 display. The GameDB does not turn the hack off for this game; the source does not say how it looks.",
+   "verified": false,
+   "recommended": false,
+   "aspect": "16:9",
+   "settings": [
+    {
+     "emulator": "duckstation",
+     "section": "GPU",
+     "key": "WidescreenHack",
+     "value": "true"
+    },
+    {
+     "emulator": "duckstation",
+     "section": "Display",
+     "key": "AspectRatio",
+     "value": "16:9"
+    }
+   ]
+  },
+  {
+   "id": "ps1-slus-00594-widescreen",
+   "console": "ps1",
+   "kind": "gameshark",
+   "category": "widescreen",
+   "name": "Widescreen 16:9",
+   "title": "Metal Gear Solid",
+   "serials": [
+    "SLUS-00594",
+    "SLUS-00776"
+   ],
+   "author": "DuckStation cheat database",
+   "author_url": "https://github.com/stenzek/duckstation",
+   "licence": "GPL-3.0 (DuckStation, April 2024)",
+   "homepage": "https://github.com/stenzek/duckstation/blob/5060c0fc31c6fee2a839f59909fd75bb86b2d53f/data/resources/chtdb.txt",
+   "updated": "2024-04-16",
+   "notes": "DuckStation cheat database code, copied as listed. Set the display to 16:9 as well (settings entry).",
+   "verified": false,
+   "recommended": false,
+   "lines": [
+    "8001F6E0 4415",
+    "8001F6E2 0800",
+    "80011054 0000",
+    "80011056 84A2",
+    "80011058 0000",
+    "8001105A 0000",
+    "8001105C D883",
+    "8001105E 0002",
+    "80011060 1043",
+    "80011062 0002",
+    "80011064 1021",
+    "80011066 005B",
+    "80011068 0000",
+    "8001106A A4A2",
+    "8001106C 0004",
+    "8001106E 84A2",
+    "80011070 0000",
+    "80011072 0000",
+    "80011074 D883",
+    "80011076 0002",
+    "80011078 1043",
+    "8001107A 0002",
+    "8001107C 1021",
+    "8001107E 005B",
+    "80011080 0008",
+    "80011082 03E0",
+    "80011084 0004",
+    "80011086 A4A2"
+   ],
+   "aspect": "16:9"
+  },
+  {
+   "id": "ps1-slus-00594-gte-widescreen",
+   "console": "ps1",
+   "kind": "settings",
+   "category": "widescreen",
+   "name": "Widescreen Hack",
+   "title": "Metal Gear Solid",
+   "serials": [
+    "SLUS-00594",
+    "SLUS-00776"
+   ],
+   "author": "DuckStation",
+   "author_url": "https://github.com/stenzek/duckstation",
+   "licence": "Not stated",
+   "homepage": "https://github.com/stenzek/duckstation",
+   "updated": "2024-08-31",
+   "notes": "DuckStation GTE widescreen hack with the 16:9 display. The GameDB does not turn the hack off for this game; the source does not say how it looks.",
+   "verified": false,
+   "recommended": false,
+   "aspect": "16:9",
+   "settings": [
+    {
+     "emulator": "duckstation",
+     "section": "GPU",
+     "key": "WidescreenHack",
+     "value": "true"
+    },
+    {
+     "emulator": "duckstation",
+     "section": "Display",
+     "key": "AspectRatio",
+     "value": "16:9"
+    }
+   ]
+  },
+  {
+   "id": "ps1-slus-00603-widescreen",
+   "console": "ps1",
+   "kind": "gameshark",
+   "category": "widescreen",
+   "name": "Widescreen 16:9",
+   "title": "Mega Man Legends",
+   "serials": [
+    "SLUS-00603"
+   ],
+   "author": "DuckStation cheat database",
+   "author_url": "https://github.com/stenzek/duckstation",
+   "licence": "GPL-3.0 (DuckStation, April 2024)",
+   "homepage": "https://github.com/stenzek/duckstation/blob/5060c0fc31c6fee2a839f59909fd75bb86b2d53f/data/resources/chtdb.txt",
+   "updated": "2024-04-16",
+   "notes": "DuckStation cheat database code, copied as listed. Set the display to 16:9 as well (settings entry).",
+   "verified": false,
+   "recommended": false,
+   "lines": [
+    "80038058 2082",
+    "8003805A 0800",
+    "80008208 00C0",
+    "8000820A 8485",
+    "8000820C 0000",
+    "8000820E 0000",
+    "80008210 D883",
+    "80008212 0005",
+    "80008214 2843",
+    "80008216 0005",
+    "80008218 2821",
+    "8000821A 00BB",
+    "8000821C 00C0",
+    "8000821E A485",
+    "80008220 00CC",
+    "80008222 8485",
+    "80008224 0000",
+    "80008226 0000",
+    "80008228 D883",
+    "8000822A 0005",
+    "8000822C 2843",
+    "8000822E 0005",
+    "80008230 2821",
+    "80008232 00BB",
+    "80008234 00CC",
+    "80008236 A485",
+    "80008238 00C0",
+    "8000823A 2484",
+    "8000823C E018",
+    "8000823E 0800",
+    "80008240 1F80",
+    "80008242 3C05"
+   ],
+   "aspect": "16:9"
+  },
+  {
+   "id": "ps1-slus-00603-gte-widescreen",
+   "console": "ps1",
+   "kind": "settings",
+   "category": "widescreen",
+   "name": "Widescreen Hack",
+   "title": "Mega Man Legends",
+   "serials": [
+    "SLUS-00603"
+   ],
+   "author": "DuckStation",
+   "author_url": "https://github.com/stenzek/duckstation",
+   "licence": "Not stated",
+   "homepage": "https://github.com/stenzek/duckstation",
+   "updated": "2024-08-31",
+   "notes": "DuckStation GTE widescreen hack with the 16:9 display. The GameDB does not turn the hack off for this game; the source does not say how it looks.",
+   "verified": false,
+   "recommended": false,
+   "aspect": "16:9",
+   "settings": [
+    {
+     "emulator": "duckstation",
+     "section": "GPU",
+     "key": "WidescreenHack",
+     "value": "true"
+    },
+    {
+     "emulator": "duckstation",
+     "section": "Display",
+     "key": "AspectRatio",
+     "value": "16:9"
+    }
+   ]
+  },
+  {
+   "id": "ps1-slus-00860-widescreen-vert",
+   "console": "ps1",
+   "kind": "gameshark",
+   "category": "widescreen",
+   "name": "Widescreen 16:9 (Vert-)",
+   "title": "Tony Hawk's Pro Skater",
+   "serials": [
+    "SLUS-00860"
+   ],
+   "author": "DuckStation cheat database",
+   "author_url": "https://github.com/stenzek/duckstation",
+   "licence": "GPL-3.0 (DuckStation, April 2024)",
+   "homepage": "https://github.com/stenzek/duckstation/blob/5060c0fc31c6fee2a839f59909fd75bb86b2d53f/data/resources/chtdb.txt",
+   "updated": "2024-04-16",
+   "notes": "DuckStation cheat database code. The source label is \"Vert-\"; check the picture on the Frame before using it.",
+   "verified": false,
+   "recommended": false,
+   "lines": [
+    "800D2194 1333"
+   ],
+   "aspect": "16:9"
+  },
+  {
+   "id": "ps1-slus-00860-gte-widescreen",
+   "console": "ps1",
+   "kind": "settings",
+   "category": "widescreen",
+   "name": "Widescreen Hack",
+   "title": "Tony Hawk's Pro Skater",
+   "serials": [
+    "SLUS-00860"
+   ],
+   "author": "DuckStation",
+   "author_url": "https://github.com/stenzek/duckstation",
+   "licence": "Not stated",
+   "homepage": "https://github.com/stenzek/duckstation",
+   "updated": "2024-08-31",
+   "notes": "DuckStation GTE widescreen hack with the 16:9 display. The GameDB does not turn the hack off for this game; the source does not say how it looks.",
+   "verified": false,
+   "recommended": false,
+   "aspect": "16:9",
+   "settings": [
+    {
+     "emulator": "duckstation",
+     "section": "GPU",
+     "key": "WidescreenHack",
+     "value": "true"
+    },
+    {
+     "emulator": "duckstation",
+     "section": "Display",
+     "key": "AspectRatio",
+     "value": "16:9"
+    }
+   ]
+  },
+  {
+   "id": "ps1-slus-00974-widescreen",
+   "console": "ps1",
+   "kind": "gameshark",
+   "category": "widescreen",
+   "name": "Widescreen 16:9",
+   "title": "Medal of Honor",
+   "serials": [
+    "SLUS-00974"
+   ],
+   "author": "DuckStation cheat database",
+   "author_url": "https://github.com/stenzek/duckstation",
+   "licence": "GPL-3.0 (DuckStation, April 2024)",
+   "homepage": "https://github.com/stenzek/duckstation/blob/5060c0fc31c6fee2a839f59909fd75bb86b2d53f/data/resources/chtdb.txt",
+   "updated": "2024-04-16",
+   "notes": "DuckStation cheat database code, copied as listed. Set the display to 16:9 as well (settings entry).",
+   "verified": false,
+   "recommended": false,
+   "lines": [
+    "80048FEC B892",
+    "80048FEE 0C00",
+    "80048FF0 0000",
+    "80048FF2 0000",
+    "8004900C B892",
+    "8004900E 0C00",
+    "80049010 0000",
+    "80049012 0000",
+    "8002E248 000C",
+    "8002E24A 2403",
+    "8002E24C 0018",
+    "8002E24E 0043",
+    "8002E250 1012",
+    "8002E254 10C3",
+    "8002E256 0002",
+    "8002E258 0008",
+    "8002E25A 03E0",
+    "8007E1F4 B898",
+    "8007E1F6 0800",
+    "8002E264 0009",
+    "8002E266 240C",
+    "8002E268 2900",
+    "8002E26A 0005",
+    "8002E26C 001A",
+    "8002E26E 00AC",
+    "8002E270 2812",
+    "8002E274 F87F",
+    "8002E276 0801",
+    "8002E278 2180",
+    "8002E27A 0004",
+    "8007B590 0A00"
+   ],
+   "aspect": "16:9"
+  },
+  {
+   "id": "ps1-slus-00974-gte-widescreen",
+   "console": "ps1",
+   "kind": "settings",
+   "category": "widescreen",
+   "name": "Widescreen Hack",
+   "title": "Medal of Honor",
+   "serials": [
+    "SLUS-00974"
+   ],
+   "author": "DuckStation",
+   "author_url": "https://github.com/stenzek/duckstation",
+   "licence": "Not stated",
+   "homepage": "https://github.com/stenzek/duckstation",
+   "updated": "2024-08-31",
+   "notes": "DuckStation GTE widescreen hack with the 16:9 display. The GameDB does not turn the hack off for this game; the source does not say how it looks.",
+   "verified": false,
+   "recommended": false,
+   "aspect": "16:9",
+   "settings": [
+    {
+     "emulator": "duckstation",
+     "section": "GPU",
+     "key": "WidescreenHack",
+     "value": "true"
+    },
+    {
+     "emulator": "duckstation",
+     "section": "Display",
+     "key": "AspectRatio",
+     "value": "16:9"
+    }
+   ]
+  },
+  {
+   "id": "ps1-slus-01040-widescreen",
+   "console": "ps1",
+   "kind": "gameshark",
+   "category": "widescreen",
+   "name": "Widescreen 16:9",
+   "title": "Vagrant Story",
+   "serials": [
+    "SLUS-01040"
+   ],
+   "author": "DuckStation cheat database",
+   "author_url": "https://github.com/stenzek/duckstation",
+   "licence": "GPL-3.0 (DuckStation, April 2024)",
+   "homepage": "https://github.com/stenzek/duckstation/blob/5060c0fc31c6fee2a839f59909fd75bb86b2d53f/data/resources/chtdb.txt",
+   "updated": "2024-04-16",
+   "notes": "DuckStation cheat database code, copied as listed. Set the display to 16:9 as well (settings entry).",
+   "verified": false,
+   "recommended": false,
+   "lines": [
+    "8007AE6C 0D80",
+    "800AED50 12F5"
+   ],
+   "aspect": "16:9"
+  },
+  {
+   "id": "ps1-slus-01040-gte-widescreen",
+   "console": "ps1",
+   "kind": "settings",
+   "category": "widescreen",
+   "name": "Widescreen Hack",
+   "title": "Vagrant Story",
+   "serials": [
+    "SLUS-01040"
+   ],
+   "author": "DuckStation",
+   "author_url": "https://github.com/stenzek/duckstation",
+   "licence": "Not stated",
+   "homepage": "https://github.com/stenzek/duckstation",
+   "updated": "2024-08-31",
+   "notes": "DuckStation GTE widescreen hack with the 16:9 display. The GameDB does not turn the hack off for this game; the source does not say how it looks.",
+   "verified": false,
+   "recommended": false,
+   "aspect": "16:9",
+   "settings": [
+    {
+     "emulator": "duckstation",
+     "section": "GPU",
+     "key": "WidescreenHack",
+     "value": "true"
+    },
+    {
+     "emulator": "duckstation",
+     "section": "Display",
+     "key": "AspectRatio",
+     "value": "16:9"
+    }
+   ]
+  },
+  {
+   "id": "ps1-slus-01066-widescreen-vert",
+   "console": "ps1",
+   "kind": "gameshark",
+   "category": "widescreen",
+   "name": "Widescreen 16:9 (Vert-)",
+   "title": "Tony Hawk's Pro Skater 2",
+   "serials": [
+    "SLUS-01066"
+   ],
+   "author": "DuckStation cheat database",
+   "author_url": "https://github.com/stenzek/duckstation",
+   "licence": "GPL-3.0 (DuckStation, April 2024)",
+   "homepage": "https://github.com/stenzek/duckstation/blob/5060c0fc31c6fee2a839f59909fd75bb86b2d53f/data/resources/chtdb.txt",
+   "updated": "2024-04-16",
+   "notes": "DuckStation cheat database code. The source label is \"Vert-\"; check the picture on the Frame before using it.",
+   "verified": false,
+   "recommended": false,
+   "lines": [
+    "800D8640 1333"
+   ],
+   "aspect": "16:9"
+  },
+  {
+   "id": "ps1-slus-01066-gte-widescreen",
+   "console": "ps1",
+   "kind": "settings",
+   "category": "widescreen",
+   "name": "Widescreen Hack",
+   "title": "Tony Hawk's Pro Skater 2",
+   "serials": [
+    "SLUS-01066"
+   ],
+   "author": "DuckStation",
+   "author_url": "https://github.com/stenzek/duckstation",
+   "licence": "Not stated",
+   "homepage": "https://github.com/stenzek/duckstation",
+   "updated": "2024-08-31",
+   "notes": "DuckStation GTE widescreen hack with the 16:9 display. The GameDB does not turn the hack off for this game; the source does not say how it looks.",
+   "verified": false,
+   "recommended": false,
+   "aspect": "16:9",
+   "settings": [
+    {
+     "emulator": "duckstation",
+     "section": "GPU",
+     "key": "WidescreenHack",
+     "value": "true"
+    },
+    {
+     "emulator": "duckstation",
+     "section": "Display",
+     "key": "AspectRatio",
+     "value": "16:9"
+    }
+   ]
+  },
+  {
+   "id": "ps1-slus-01270-widescreen",
+   "console": "ps1",
+   "kind": "gameshark",
+   "category": "widescreen",
+   "name": "Widescreen 16:9",
+   "title": "Medal of Honor - Underground",
+   "serials": [
+    "SLUS-01270"
+   ],
+   "author": "DuckStation cheat database",
+   "author_url": "https://github.com/stenzek/duckstation",
+   "licence": "GPL-3.0 (DuckStation, April 2024)",
+   "homepage": "https://github.com/stenzek/duckstation/blob/5060c0fc31c6fee2a839f59909fd75bb86b2d53f/data/resources/chtdb.txt",
+   "updated": "2024-04-16",
+   "notes": "DuckStation cheat database code, copied as listed. Set the display to 16:9 as well (settings entry).",
+   "verified": false,
+   "recommended": false,
+   "lines": [
+    "8004C3BC BE32",
+    "8004C3BE 0C00",
+    "8004C3C0 0000",
+    "8004C3C2 0000",
+    "8004C3DC BE32",
+    "8004C3DE 0C00",
+    "8004C3E0 0000",
+    "8004C3E2 0000",
+    "3002F8C8 000C",
+    "8002F8CA 2403",
+    "3002F8CC 0018",
+    "3002F8CE 0043",
+    "8002F8D0 1012",
+    "8002F8D4 10C3",
+    "3002F8D6 0002",
+    "3002F8D8 0008",
+    "8002F8DA 03E0",
+    "8008D9DC BE39",
+    "8008D9DE 0800",
+    "3002F8E4 0009",
+    "8002F8E6 240C",
+    "8002F8E8 2900",
+    "3002F8EA 0005",
+    "3002F8EC 001A",
+    "3002F8EE 00AC",
+    "8002F8F0 2812",
+    "8002F8F4 3679",
+    "8002F8F6 0802",
+    "8002F8F8 2180",
+    "3002F8FA 0004",
+    "8008A820 0A00"
+   ],
+   "aspect": "16:9"
+  },
+  {
+   "id": "ps1-slus-01270-gte-widescreen",
+   "console": "ps1",
+   "kind": "settings",
+   "category": "widescreen",
+   "name": "Widescreen Hack",
+   "title": "Medal of Honor - Underground",
+   "serials": [
+    "SLUS-01270"
+   ],
+   "author": "DuckStation",
+   "author_url": "https://github.com/stenzek/duckstation",
+   "licence": "Not stated",
+   "homepage": "https://github.com/stenzek/duckstation",
+   "updated": "2024-08-31",
+   "notes": "DuckStation GTE widescreen hack with the 16:9 display. The GameDB does not turn the hack off for this game; the source does not say how it looks.",
+   "verified": false,
+   "recommended": false,
+   "aspect": "16:9",
+   "settings": [
+    {
+     "emulator": "duckstation",
+     "section": "GPU",
+     "key": "WidescreenHack",
+     "value": "true"
+    },
+    {
+     "emulator": "duckstation",
+     "section": "Display",
+     "key": "AspectRatio",
+     "value": "16:9"
+    }
+   ]
+  },
+  {
+   "id": "ps1-slus-01324-widescreen",
+   "console": "ps1",
+   "kind": "gameshark",
+   "category": "widescreen",
+   "name": "Widescreen 16:9",
+   "title": "Breath of Fire IV",
+   "serials": [
+    "SLUS-01324"
+   ],
+   "author": "DuckStation cheat database",
+   "author_url": "https://github.com/stenzek/duckstation",
+   "licence": "GPL-3.0 (DuckStation, April 2024)",
+   "homepage": "https://github.com/stenzek/duckstation/blob/5060c0fc31c6fee2a839f59909fd75bb86b2d53f/data/resources/chtdb.txt",
+   "updated": "2024-04-16",
+   "notes": "DuckStation cheat database code, copied as listed. Set the display to 16:9 as well (settings entry).",
+   "verified": false,
+   "recommended": false,
+   "lines": [
+    "8016AE1C 0C00",
+    "8016AE1E 240A",
+    "8016AE24 1000",
+    "8016AE26 240A",
+    "8016AE94 0C00",
+    "8016AE96 240A",
+    "8016AE9C 1000",
+    "8016AE9E 240A"
+   ],
+   "aspect": "16:9"
+  },
+  {
+   "id": "ps1-slus-01324-gte-widescreen",
+   "console": "ps1",
+   "kind": "settings",
+   "category": "widescreen",
+   "name": "Widescreen Hack",
+   "title": "Breath of Fire IV",
+   "serials": [
+    "SLUS-01324"
+   ],
+   "author": "DuckStation",
+   "author_url": "https://github.com/stenzek/duckstation",
+   "licence": "Not stated",
+   "homepage": "https://github.com/stenzek/duckstation",
+   "updated": "2024-08-31",
+   "notes": "DuckStation GTE widescreen hack with the 16:9 display. The GameDB does not turn the hack off for this game; the source does not say how it looks.",
+   "verified": false,
+   "recommended": false,
+   "aspect": "16:9",
+   "settings": [
+    {
+     "emulator": "duckstation",
+     "section": "GPU",
+     "key": "WidescreenHack",
+     "value": "true"
+    },
+    {
+     "emulator": "duckstation",
+     "section": "Display",
+     "key": "AspectRatio",
+     "value": "16:9"
+    }
+   ]
+  },
+  {
+   "id": "ps2-sles52755-60-fps",
+   "console": "ps2",
+   "name": "60 FPS",
+   "title": "Blood Will Tell - Tezuka Osamu's Dororo (PAL)",
+   "serials": [
+    "SLES-52755"
+   ],
+   "crc": "D781869F",
+   "kind": "pnach",
+   "lines": [
+    "patch=0,EE,001b40ec,word,0080182d",
+    "patch=0,EE,003d91ec,word,24030001",
+    "patch=0,EE,002790cc,word,00000000",
+    "patch=0,EE,002790ec,word,af96fc38",
+    "patch=0,EE,002790f0,word,00000000"
+   ],
+   "category": "framerate",
+   "author": "heavyjam",
+   "author_url": "https://github.com/heavyjam-code",
+   "licence": "Not stated",
+   "homepage": "https://github.com/heavyjam-code/pcsx2-cheats-n-patches",
+   "updated": "2026-11-28",
+   "notes": "Runs at 60 fps on the game's 60 Hz TV setting (50 fps on 50 Hz). Pick 60 Hz at the TV setting screen.",
+   "verified": false,
+   "recommended": false
+  },
+  {
+   "id": "ps2-sles53768-60-fps",
+   "console": "ps2",
+   "name": "60 FPS",
+   "title": "The Sword of Etheria (PAL)",
+   "serials": [
+    "SLES-53768"
+   ],
+   "crc": "88E95888",
+   "kind": "pnach",
+   "lines": [
+    "patch=1,EE,00511f2c,word,10000006"
+   ],
+   "category": "framerate",
+   "author": "heavyjam",
+   "author_url": "https://github.com/heavyjam-code",
+   "licence": "Not stated",
+   "homepage": "https://github.com/heavyjam-code/pcsx2-cheats-n-patches",
+   "updated": "2026-11-28",
+   "notes": "Runs at 60 fps in the NTSC (60 Hz) video mode and 50 fps in PAL (50 Hz).",
+   "verified": false,
+   "recommended": false
+  },
+  {
+   "id": "ps2-sles53768-no-motion-blur",
+   "console": "ps2",
+   "name": "No Motion Blur",
+   "title": "The Sword of Etheria (PAL)",
+   "serials": [
+    "SLES-53768"
+   ],
+   "crc": "88E95888",
+   "kind": "pnach",
+   "lines": [
+    "patch=1,EE,006ffc78,word,dc44d110",
+    "patch=1,EE,006ffc84,word,dc44d280",
+    "patch=1,EE,007003ac,word,dc44d110",
+    "patch=1,EE,007003b4,word,dc44d280",
+    "patch=1,EE,00591e6c,word,2403005c"
+   ],
+   "category": "graphics",
+   "author": "heavyjam",
+   "author_url": "https://github.com/heavyjam-code",
+   "licence": "Not stated",
+   "homepage": "https://github.com/heavyjam-code/pcsx2-cheats-n-patches",
+   "updated": "2026-11-28",
+   "notes": "Stops the previous frame being blended into each new one, which removes the motion trail. Pairs with the 60 FPS section.",
+   "verified": false,
+   "recommended": false
+  },
+  {
+   "id": "ps2-sles54464-60-fps",
+   "console": "ps2",
+   "name": "60 FPS",
+   "title": "Global Defence Force (PAL)",
+   "serials": [
+    "SLES-54464"
+   ],
+   "crc": "DD35AC9F",
+   "kind": "pnach",
+   "lines": [
+    "patch=0,EE,0012c034,word,24060002",
+    "patch=0,EE,0012b07c,word,3c010003",
+    "patch=0,EE,0012b0b4,word,34222000",
+    "patch=0,EE,0012b0c8,word,64020280",
+    "patch=1,EE,001109b4,word,2e610002"
+   ],
+   "category": "framerate",
+   "author": "heavyjam",
+   "author_url": "https://github.com/heavyjam-code",
+   "licence": "Not stated",
+   "homepage": "https://github.com/heavyjam-code/pcsx2-cheats-n-patches",
+   "updated": "2026-11-28",
+   "notes": "Runs at 60 fps by switching to NTSC 60 Hz output and letting the frame rate climb back after slow frames. The source says holding 60 fps in missions needs EE overclock. Do not tick with NTSC Mode.",
+   "verified": false,
+   "recommended": false
+  },
+  {
+   "id": "ps2-sles54464-ntsc-mode",
+   "console": "ps2",
+   "name": "NTSC Mode",
+   "title": "Global Defence Force (PAL)",
+   "serials": [
+    "SLES-54464"
+   ],
+   "crc": "DD35AC9F",
+   "kind": "pnach",
+   "lines": [
+    "patch=0,EE,0012c034,word,24060002",
+    "patch=0,EE,0012b07c,word,3c010003",
+    "patch=0,EE,0012b0b4,word,34222000",
+    "patch=0,EE,0012b0c8,word,64020280"
+   ],
+   "category": "region",
+   "author": "heavyjam",
+   "author_url": "https://github.com/heavyjam-code",
+   "licence": "Not stated",
+   "homepage": "https://github.com/heavyjam-code/pcsx2-cheats-n-patches",
+   "updated": "2026-11-28",
+   "notes": "NTSC 60 Hz output with stock frame pacing, for a steady 30 fps instead of uncapped. Do not tick with 60 FPS.",
+   "verified": false,
+   "recommended": false
+  },
+  {
+   "id": "ps2-sles54464-remove-blur",
+   "console": "ps2",
+   "name": "Remove Blur",
+   "title": "Global Defence Force (PAL)",
+   "serials": [
+    "SLES-54464"
+   ],
+   "crc": "DD35AC9F",
+   "kind": "pnach",
+   "lines": [
+    "patch=1,EE,0012eae0,word,03e00008",
+    "patch=1,EE,0012eae4,word,00000000",
+    "patch=1,EE,0012fd80,word,24070280",
+    "patch=1,EE,0012fdb8,word,3c056800",
+    "patch=1,EE,0012fde8,word,316901ff",
+    "patch=1,EE,0012fe30,word,00097140",
+    "patch=1,EE,0012fe38,word,00000000",
+    "patch=1,EE,0012fe5c,word,34850005",
+    "patch=1,EE,0012fef4,word,a7b2016c",
+    "patch=1,EE,0012fef8,word,a7b1016e",
+    "patch=1,EE,0012fe00,word,24130000"
+   ],
+   "category": "graphics",
+   "author": "heavyjam",
+   "author_url": "https://github.com/heavyjam-code",
+   "licence": "Not stated",
+   "homepage": "https://github.com/heavyjam-code/pcsx2-cheats-n-patches",
+   "updated": "2026-11-28",
+   "notes": "Removes the depth-of-field and haze softening. The source says to turn off Align to Native in the game's manual hardware fixes.",
+   "verified": false,
+   "recommended": false
+  },
+  {
+   "id": "ps2-sles54464-no-interlacing",
+   "console": "ps2",
+   "name": "No-Interlacing",
+   "title": "Global Defence Force (PAL)",
+   "serials": [
+    "SLES-54464"
+   ],
+   "crc": "DD35AC9F",
+   "kind": "pnach",
+   "lines": [
+    "patch=0,EE,0012c030,word,24050000",
+    "patch=0,EE,0012c03c,word,24070001",
+    "patch=0,EE,0012c034,word,24060002",
+    "patch=0,EE,0012b07c,word,3c010001",
+    "patch=0,EE,0012b0b4,word,34229000",
+    "patch=0,EE,0012b0c8,word,64020280"
+   ],
+   "category": "graphics",
+   "author": "heavyjam",
+   "author_url": "https://github.com/heavyjam-code",
+   "licence": "Not stated",
+   "homepage": "https://github.com/heavyjam-code/pcsx2-cheats-n-patches",
+   "updated": "2026-11-28",
+   "notes": "Outputs a progressive 448-line frame. The source also sets gsinterlacemode=1, which is not carried in lines.",
+   "verified": false,
+   "recommended": false
+  },
+  {
+   "id": "ps2-sles-55205-progressive-scan",
+   "console": "ps2",
+   "name": "Progressive Scan",
+   "title": "Crash - Mind Over Mutant",
+   "serials": [
+    "SLES-55205"
+   ],
+   "crc": [
+    "0F89A154"
+   ],
+   "kind": "pnach",
+   "category": "region",
+   "lines": [
+    "patch=1,EE,20715330,byte,1 //00000000 //Progressive Scan\\60 FPS from the beginning"
+   ],
+   "author": "CRASHARKI",
+   "licence": "Not stated",
+   "homepage": "https://github.com/PCSX2/pcsx2_patches/blob/main/patches/SLES-55205_0F89A154.pnach",
+   "updated": "2024-11",
+   "notes": "Runs the PAL disc with progressive scan from the start, which the source says also gives 60 FPS. The source also has a separate 50/60 FPS section, not included here. The pnach file's CRC is 0F89A154.",
+   "verified": false,
+   "recommended": false
+  },
+  {
+   "id": "ps2-slus-20624-480p",
+   "console": "ps2",
+   "name": "480p Mode",
+   "title": "The Simpsons - Hit & Run",
+   "serials": [
+    "SLUS-20624"
+   ],
+   "crc": [
+    "FC99EC8C"
+   ],
+   "kind": "pnach",
+   "category": "region",
+   "lines": [
+    "patch=1,EE,0064F2D0,word,00000001"
+   ],
+   "author": "PeterDelta",
+   "licence": "Not stated",
+   "homepage": "https://github.com/PCSX2/pcsx2_patches/blob/main/patches/SLUS-20624_FC99EC8C.pnach",
+   "updated": "2026-07",
+   "notes": "Runs the game in SDTV 480p mode from the start. The pnach file's CRC is FC99EC8C; its 16:9 patch is a separate section and is not included here.",
+   "verified": false,
+   "recommended": false
+  },
+  {
+   "id": "ps2-slus20893-60-fps",
+   "console": "ps2",
+   "name": "60 FPS",
+   "title": "Way of the Samurai 2 (NTSC-U) (Undub)",
+   "serials": [
+    "SLUS-20893"
+   ],
+   "crc": "158FA006",
+   "kind": "pnach",
+   "lines": [
+    "patch=0,EE,001e1c34,word,240b0001",
+    "patch=0,EE,001312fc,word,24070000",
+    "patch=0,EE,002eda00,word,0000003c",
+    "patch=0,EE,00137738,word,3c023f00",
+    "patch=0,EE,001cb328,word,3c023e27",
+    "patch=0,EE,001cb32c,word,3442ef9e",
+    "patch=0,EE,001cb344,word,3c023e3a",
+    "patch=0,EE,001cb348,word,34429876",
+    "patch=0,EE,001cb358,word,3c023e04",
+    "patch=0,EE,001cb35c,word,34427b9c",
+    "patch=0,EE,001cc0b8,word,3c023dd1",
+    "patch=0,EE,001cc0bc,word,3442eb85",
+    "patch=0,EE,001cc0cc,word,3c023b23",
+    "patch=0,EE,001cba98,word,3c023a83",
+    "patch=0,EE,001cc074,word,3c023da0",
+    "patch=0,EE,001cc088,word,3c023a88",
+    "patch=0,EE,001cc090,word,3442a2cb",
+    "patch=0,EE,001c99ec,word,3c023c00",
+    "patch=0,EE,001c9a0c,word,3c033c69",
+    "patch=0,EE,001c9ab4,word,3c02bc00",
+    "patch=0,EE,001c9ad4,word,3c033c69",
+    "patch=0,EE,001c9b48,word,3c033c00",
+    "patch=0,EE,001c9bbc,word,3c033d69",
+    "patch=0,EE,001c9c40,word,3c023c69",
+    "patch=0,EE,001cec6c,word,3c024080",
+    "patch=0,EE,00158378,word,3c033a83",
+    "patch=0,EE,0023f838,word,3c023d4c",
+    "patch=0,EE,0023f8b4,word,3c023ba3",
+    "patch=0,EE,0023f8c0,word,3c023a83",
+    "patch=0,EE,0023f904,word,3c023d4c",
+    "patch=0,EE,0023f920,word,3c023a03",
+    "patch=0,EE,002412a8,word,3c023d4c",
+    "patch=0,EE,002414b8,word,3c023d4c",
+    "patch=0,EE,00241514,word,3c023b23",
+    "patch=0,EE,00241688,word,3c023d4c",
+    "patch=0,EE,0024173c,word,3c023851",
+    "patch=0,EE,00241748,word,3c023a83",
+    "patch=0,EE,00241aa8,word,3c023d4c",
+    "patch=0,EE,00241b5c,word,3c023a03",
+    "patch=0,EE,00241b68,word,3c023a83",
+    "patch=0,EE,00241dbc,word,3c023ba3"
+   ],
+   "category": "framerate",
+   "author": "heavyjam",
+   "author_url": "https://github.com/heavyjam-code",
+   "licence": "Not stated",
+   "homepage": "https://github.com/heavyjam-code/pcsx2-cheats-n-patches",
+   "updated": "2026-11-28",
+   "notes": "Presents every field for 60 fps, with the engine re-timed so game speed stays the same, per the author. The source file's description covers more than the lines field carries; read it before use.",
+   "verified": false,
+   "recommended": false
+  },
+  {
+   "id": "ps2-slus20980-60-fps",
+   "console": "ps2",
+   "name": "60 FPS",
+   "title": "Ys - The Ark of Napishtim (NTSC-U)",
+   "serials": [
+    "SLUS-20980"
+   ],
+   "crc": "EF9E43EF",
+   "kind": "pnach",
+   "lines": [
+    "patch=0,EE,00217624,word,2403003c"
+   ],
+   "category": "framerate",
+   "author": "heavyjam",
+   "author_url": "https://github.com/heavyjam-code",
+   "licence": "Not stated",
+   "homepage": "https://github.com/heavyjam-code/pcsx2-cheats-n-patches",
+   "updated": "2026-11-28",
+   "notes": "Presents a frame every field, 30 to 60 fps. The author says game speed is unchanged. Source sets no gsinterlacemode line for this section.",
+   "verified": false,
+   "recommended": false
+  },
+  {
+   "id": "ps2-slus20980-no-interlacing",
+   "console": "ps2",
+   "name": "No-Interlacing",
+   "title": "Ys - The Ark of Napishtim (NTSC-U)",
+   "serials": [
+    "SLUS-20980"
+   ],
+   "crc": "EF9E43EF",
+   "kind": "pnach",
+   "lines": [
+    "patch=1,EE,0021f0f0,word,24030002",
+    "patch=1,EE,0010066c,word,24420019",
+    "patch=1,EE,00100600,word,24020002"
+   ],
+   "category": "graphics",
+   "author": "heavyjam",
+   "author_url": "https://github.com/heavyjam-code",
+   "licence": "Not stated",
+   "homepage": "https://github.com/heavyjam-code/pcsx2-cheats-n-patches",
+   "updated": "2026-11-28",
+   "notes": "Outputs a progressive frame instead of an interlaced one. The source also sets gsinterlacemode=1, which is not carried in lines.",
+   "verified": false,
+   "recommended": false
+  },
+  {
+   "id": "ps2-slus-21059-480p",
+   "console": "ps2",
+   "name": "480p Mode",
+   "title": "Tekken 5",
+   "serials": [
+    "SLUS-21059"
+   ],
+   "crc": [
+    "652050D2"
+   ],
+   "kind": "pnach",
+   "category": "region",
+   "lines": [
+    "patch=1,EE,003EF450,extended,01"
+   ],
+   "author": "PeterDelta",
+   "licence": "Not stated",
+   "homepage": "https://github.com/PCSX2/pcsx2_patches/blob/main/patches/SLUS-21059_652050D2.pnach",
+   "updated": "2024-12",
+   "notes": "Runs the game in SDTV 480p mode from the start. The pnach file's CRC is 652050D2; its 16:9 section is separate and not included here.",
+   "verified": false,
+   "recommended": false
+  },
+  {
+   "id": "ps2-slus-21207-60fps",
+   "console": "ps2",
+   "kind": "pnach",
+   "category": "framerate",
+   "name": "60 FPS",
+   "title": "Dragon Quest VIII - Journey of the Cursed King (USA)",
+   "serials": [
+    "SLUS-21207"
+   ],
+   "crc": [
+    "F4715852"
+   ],
+   "author": "Not stated (posted by Old Sport; first shared in the PCSX2 forum thread 60 fps codes)",
+   "author_url": "https://forums.pcsx2.net/Thread-60-fps-codes",
+   "licence": "Not stated",
+   "homepage": "https://www.youtube.com/watch?v=9XxstQ3RG-Y",
+   "updated": "2017-02",
+   "notes": "Runs the game at 60 FPS with its animation, running and travel speed set back to normal. Some players report parts running too fast; the forum thread has other running-speed values.",
+   "verified": false,
+   "recommended": false,
+   "lines": [
+    "patch=1,EE,203E4B20,extended,00000001",
+    "patch=1,EE,2016E2D4,extended,3C023F00",
+    "patch=1,EE,201DE148,extended,3C023F00",
+    "patch=1,EE,202FB1C4,extended,3C023F40"
+   ]
+  },
+  {
+   "id": "ps2-slus21207-no-interlacing",
+   "console": "ps2",
+   "name": "No-Interlacing",
+   "title": "Dragon Quest VIII - Journey of the Cursed King (NTSC-U)",
+   "serials": [
+    "SLUS-21207"
+   ],
+   "crc": "F4715852",
+   "kind": "pnach",
+   "lines": [
+    "patch=0,EE,003B5C58,word,001467AC",
+    "patch=0,EE,003B5C5C,word,001467C4",
+    "patch=0,EE,003B5C60,word,001467DC",
+    "patch=0,EE,001A0DD4,word,00000000"
+   ],
+   "category": "graphics",
+   "author": "heavyjam",
+   "author_url": "https://github.com/heavyjam-code",
+   "licence": "Not stated",
+   "homepage": "https://github.com/heavyjam-code/pcsx2-cheats-n-patches",
+   "updated": "2026-11-28",
+   "notes": "Outputs progressive 480p instead of interlaced 480i. The source also sets gsinterlacemode=1, which is not carried in lines.",
+   "verified": false,
+   "recommended": false
+  },
+  {
+   "id": "ps2-slus21262-no-interlacing",
+   "console": "ps2",
+   "name": "No-Interlacing",
+   "title": "Radiata Stories (NTSC-U)",
+   "serials": [
+    "SLUS-21262"
+   ],
+   "crc": "47B9B2FD",
+   "kind": "pnach",
+   "lines": [
+    "patch=1,EE,0019E9C4,byte,00000001"
+   ],
+   "category": "graphics",
+   "author": "heavyjam",
+   "author_url": "https://github.com/heavyjam-code",
+   "licence": "Not stated",
+   "homepage": "https://github.com/heavyjam-code/pcsx2-cheats-n-patches",
+   "updated": "2026-11-28",
+   "notes": "Outputs progressive 480p by setting the flag the game's own progressive screen option writes. The source also sets gsinterlacemode=1, which is not carried in lines.",
+   "verified": false,
+   "recommended": false
+  },
+  {
+   "id": "ps2-slus21344-60-fps",
+   "console": "ps2",
+   "name": "60 FPS",
+   "title": "Steambot Chronicles (USA)",
+   "serials": [
+    "SLUS-21344"
+   ],
+   "crc": "9F391882",
+   "kind": "pnach",
+   "lines": [
+    "patch=1,EE,005BC89C,word,00000001",
+    "patch=1,EE,0022B68C,word,3C0341F0",
+    "patch=1,EE,004186E4,word,3D0F5C29",
+    "patch=1,EE,004186E8,word,3DA3D70A",
+    "patch=1,EE,004186F4,word,3D0F5C29",
+    "patch=1,EE,004186F8,word,3D4CCCCE",
+    "patch=1,EE,00418704,word,3BAC0832",
+    "patch=1,EE,00418708,word,3C449BA6",
+    "patch=1,EE,001118A4,word,28830078",
+    "patch=1,EE,001118C0,word,24040078",
+    "patch=1,EE,001DD970,word,2841012D",
+    "patch=1,EE,001DDA18,word,24020258",
+    "patch=1,EE,001DDA1C,word,2463FED4",
+    "patch=1,EE,001DED84,word,3C023D0F",
+    "patch=1,EE,001DEDEC,word,3C023DA3",
+    "patch=1,EE,0021E7AC,word,3C023DCC",
+    "patch=1,EE,0021E814,word,3C023DCC",
+    "patch=1,EE,0021E8AC,word,3C023E4C",
+    "patch=1,EE,0021E914,word,3C023E4C",
+    "patch=1,EE,0021E9AC,word,3C033DCC",
+    "patch=1,EE,0021EA04,word,3C033E4C",
+    "patch=1,EE,0021E7B4,word,3C034178",
+    "patch=1,EE,0021E818,word,3C034178",
+    "patch=1,EE,0021E8B4,word,3C034178",
+    "patch=1,EE,0021E918,word,3C034178",
+    "patch=1,EE,0021E9B4,word,3C024178",
+    "patch=1,EE,0021EA0C,word,3C024178",
+    "patch=1,EE,0021E7BC,word,3C0241FC",
+    "patch=1,EE,0021E860,word,3C0241FC",
+    "patch=1,EE,0021E8BC,word,3C0241FC",
+    "patch=1,EE,0021E960,word,3C0241FC",
+    "patch=1,EE,0021EEB8,word,3C0341FC",
+    "patch=1,EE,0013B854,word,3C033DBB",
+    "patch=1,EE,0013B858,word,3463CFC6",
+    "patch=1,EE,0013B838,word,3C033E09",
+    "patch=1,EE,0013B8F4,word,3C043DBB",
+    "patch=1,EE,0013B8FC,word,3488CFC6"
+   ],
+   "category": "framerate",
+   "author": "heavyjam",
+   "author_url": "https://github.com/heavyjam-code",
+   "licence": "Not stated",
+   "homepage": "https://github.com/heavyjam-code/pcsx2-cheats-n-patches",
+   "updated": "2026-11-28",
+   "notes": "Experimental 60 fps with speed corrections for on-foot, vehicle and clock timing. The source lists parts left unverified, and says to restart and reload from the memory card after toggling.",
+   "verified": false,
+   "recommended": false
+  },
+  {
+   "id": "ps2-slus-21447-progressive-scan",
+   "console": "ps2",
+   "name": "Progressive Scan",
+   "title": "Guitar Hero II",
+   "serials": [
+    "SLUS-21447"
+   ],
+   "crc": [
+    "2A6C845B"
+   ],
+   "kind": "pnach",
+   "category": "region",
+   "lines": [
+    "patch=1,EE,0046D02C,extended,00000001"
+   ],
+   "author": "Mahoneyt944",
+   "licence": "Not stated",
+   "homepage": "https://github.com/PCSX2/pcsx2_patches/blob/main/patches/SLUS-21447_2A6C845B.pnach",
+   "updated": "2026-03",
+   "notes": "Switches the output to progressive scan (480p) when the game starts. The pnach file's CRC is 2A6C845B.",
+   "verified": false,
+   "recommended": false
+  },
+  {
+   "id": "ps2-slus-21672-progressive-scan",
+   "console": "ps2",
+   "name": "Progressive Scan",
+   "title": "Guitar Hero III - Legends of Rock",
+   "serials": [
+    "SLUS-21672"
+   ],
+   "crc": [
+    "A46E2D44"
+   ],
+   "kind": "pnach",
+   "category": "region",
+   "lines": [
+    "patch=1,EE,00368770,extended,00000001"
+   ],
+   "author": "Mahoneyt944",
+   "licence": "Not stated",
+   "homepage": "https://github.com/PCSX2/pcsx2_patches/blob/main/patches/SLUS-21672_A46E2D44.pnach",
+   "updated": "2026-03",
+   "notes": "Sets the video output mode to progressive scan at start. The pnach file's CRC is A46E2D44.",
+   "verified": false,
+   "recommended": false
+  },
+  {
+   "id": "ps2-slus-21866-progressive-scan",
+   "console": "ps2",
+   "name": "Progressive Scan",
+   "title": "Guitar Hero - Smash Hits",
+   "serials": [
+    "SLUS-21866"
+   ],
+   "crc": [
+    "42FBE2A6"
+   ],
+   "kind": "pnach",
+   "category": "region",
+   "lines": [
+    "patch=1,EE,00448A04,extended,00000001"
+   ],
+   "author": "Mahoneyt944",
+   "licence": "Not stated",
+   "homepage": "https://github.com/PCSX2/pcsx2_patches/blob/main/patches/SLUS-21866_42FBE2A6.pnach",
+   "updated": "2026-03",
+   "notes": "Sets the video output mode to progressive scan at start. The pnach file's CRC is 42FBE2A6.",
+   "verified": false,
+   "recommended": false
+  },
+  {
+   "id": "ps3-bcas-20066-extended-fov",
+   "console": "ps3",
+   "kind": "builtin",
+   "emulator": "rpcs3",
+   "code_name": "Extended FOV",
+   "category": "graphics",
+   "name": "Extended FOV",
+   "title": "Killzone 2",
+   "serials": [
+    "BCAS-20066",
+    "BCES-00081",
+    "BCUS-98116",
+    "BCJS-30032"
+   ],
+   "hash": "PPU-3a4e272eff128f7fa40bf722961a0c6de81bfc5a",
+   "author": "illusion",
+   "author_url": "",
+   "updated": "",
+   "licence": "Not stated",
+   "homepage": "https://rpcs3.net/compatibility?patch&api=v1&v=1.2",
+   "notes": "Widens the field of view. Enable it in RPCS3's Patch Manager.",
+   "verified": false,
+   "recommended": false
+  },
+  {
+   "id": "ps3-bces-00052-unlock-fps",
+   "console": "ps3",
+   "kind": "builtin",
+   "emulator": "rpcs3",
+   "code_name": "Unlock FPS",
+   "category": "framerate",
+   "name": "Unlock FPS",
+   "title": "Ratchet & Clank Future: Tools of Destruction",
+   "serials": [
+    "BCES-00052"
+   ],
+   "hash": "PPU-c4e26433d1eed9166eb0c67b6f66b2268f3704e2",
+   "author": "illusion",
+   "author_url": "",
+   "updated": "",
+   "licence": "Not stated",
+   "homepage": "https://rpcs3.net/compatibility?patch&api=v1&v=1.2",
+   "notes": "Removes the frame rate limit so the game can run above 30 FPS. Enable it in RPCS3's Patch Manager.",
+   "verified": false,
+   "recommended": false
+  },
+  {
+   "id": "ps3-bces-00510-disable-motion-blur",
+   "console": "ps3",
+   "kind": "builtin",
+   "emulator": "rpcs3",
+   "code_name": "Disable Motion Blur",
+   "category": "graphics",
+   "name": "Disable Motion Blur",
+   "title": "God of War 3 (God of War III)",
+   "serials": [
+    "BCES-00510",
+    "BCES-00799",
+    "BCUS-98111",
+    "BCJS-37001",
+    "BCAS-25003",
+    "BCKS-15003"
+   ],
+   "hash": "PPU-19724fde16a5b111b7b4d2a065f5dccaf8e01962",
+   "author": "ZEROx",
+   "author_url": "",
+   "updated": "",
+   "licence": "Not stated",
+   "homepage": "https://rpcs3.net/compatibility?patch&api=v1&v=1.2",
+   "notes": "Turns off the motion blur effect. Enable it in RPCS3's Patch Manager.",
+   "verified": false,
+   "recommended": false
+  },
+  {
+   "id": "ps3-bces-00510-disable-depth-of-field",
+   "console": "ps3",
+   "kind": "builtin",
+   "emulator": "rpcs3",
+   "code_name": "Disable Depth of Field",
+   "category": "graphics",
+   "name": "Disable Depth of Field",
+   "title": "God of War 3 (God of War III)",
+   "serials": [
+    "BCES-00510",
+    "BCES-00799",
+    "BCUS-98111",
+    "BCJS-37001",
+    "BCAS-25003",
+    "BCKS-15003"
+   ],
+   "hash": "PPU-19724fde16a5b111b7b4d2a065f5dccaf8e01962",
+   "author": "ZEROx",
+   "author_url": "",
+   "updated": "",
+   "licence": "Not stated",
+   "homepage": "https://rpcs3.net/compatibility?patch&api=v1&v=1.2",
+   "notes": "Turns off the depth of field effect. Enable it in RPCS3's Patch Manager.",
+   "verified": false,
+   "recommended": false
+  },
+  {
+   "id": "ps3-bces-00511-unlock-fps",
+   "console": "ps3",
+   "kind": "builtin",
+   "emulator": "rpcs3",
+   "code_name": "Unlock FPS",
+   "category": "framerate",
+   "name": "Unlock FPS",
+   "title": "Ratchet & Clank Future: A Crack in Time",
+   "serials": [
+    "BCES-00511",
+    "BCES-00748"
+   ],
+   "hash": "PPU-d4c05d9af92fcedd667375d06ae698fdb51557db",
+   "author": "illusion, FlexBy",
+   "author_url": "",
+   "updated": "",
+   "licence": "Not stated",
+   "homepage": "https://rpcs3.net/compatibility?patch&api=v1&v=1.2",
+   "notes": "Removes the frame rate limit so the game can run above 30 FPS. Enable it in RPCS3's Patch Manager.",
+   "verified": false,
+   "recommended": false
+  },
+  {
+   "id": "ps3-bces-00511-1280x720-resolution",
+   "console": "ps3",
+   "kind": "builtin",
+   "emulator": "rpcs3",
+   "code_name": "1280x720 Resolution",
+   "category": "graphics",
+   "name": "1280x720 Resolution",
+   "title": "Ratchet & Clank Future: A Crack in Time",
+   "serials": [
+    "BCES-00511",
+    "BCES-00748"
+   ],
+   "hash": "PPU-d4c05d9af92fcedd667375d06ae698fdb51557db",
+   "author": "Margen67, FlexBy",
+   "author_url": "",
+   "updated": "",
+   "licence": "Not stated",
+   "homepage": "https://rpcs3.net/compatibility?patch&api=v1&v=1.2",
+   "notes": "Changes the render resolution to 1280x720. Enable it in RPCS3's Patch Manager.",
+   "verified": false,
+   "recommended": false
+  },
+  {
+   "id": "ps3-bces-00569-unlock-fps",
+   "console": "ps3",
+   "kind": "builtin",
+   "emulator": "rpcs3",
+   "code_name": "Unlock FPS",
+   "category": "framerate",
+   "name": "Unlock FPS",
+   "title": "Gran Turismo 5",
+   "serials": [
+    "BCES-00569"
+   ],
+   "hash": "PPU-5eb226d8430cf943cca1344fcf0c76db15aaaeb7",
+   "author": "illusion",
+   "author_url": "",
+   "updated": "",
+   "licence": "Not stated",
+   "homepage": "https://rpcs3.net/compatibility?patch&api=v1&v=1.2",
+   "notes": "Removes the frame rate limit so the game can run above 30 FPS. Enable it in RPCS3's Patch Manager.",
+   "verified": false,
+   "recommended": false
+  },
+  {
+   "id": "ps3-bces-01007-extended-fov",
+   "console": "ps3",
+   "kind": "builtin",
+   "emulator": "rpcs3",
+   "code_name": "Extended FOV",
+   "category": "graphics",
+   "name": "Extended FOV",
+   "title": "Killzone 3",
+   "serials": [
+    "BCES-01007",
+    "BCUS-98234"
+   ],
+   "hash": "PPU-4836b8e74c47919f50b030ee6b47d96bc7305387",
+   "author": "illusion",
+   "author_url": "",
+   "updated": "",
+   "licence": "Not stated",
+   "homepage": "https://rpcs3.net/compatibility?patch&api=v1&v=1.2",
+   "notes": "Widens the field of view. Enable it in RPCS3's Patch Manager.",
+   "verified": false,
+   "recommended": false
+  },
+  {
+   "id": "ps3-bces-01007-disable-mlaa",
+   "console": "ps3",
+   "kind": "builtin",
+   "emulator": "rpcs3",
+   "code_name": "Disable MLAA (Post-processing on SPU)",
+   "category": "graphics",
+   "name": "Disable MLAA",
+   "title": "Killzone 3",
+   "serials": [
+    "BCES-01007",
+    "BCUS-98234"
+   ],
+   "hash": "PPU-4836b8e74c47919f50b030ee6b47d96bc7305387",
+   "author": "illusion",
+   "author_url": "",
+   "updated": "",
+   "licence": "Not stated",
+   "homepage": "https://rpcs3.net/compatibility?patch&api=v1&v=1.2",
+   "notes": "Turns off the MLAA anti-aliasing post-processing on SPU. Enable it in RPCS3's Patch Manager.",
+   "verified": false,
+   "recommended": false
+  },
+  {
+   "id": "ps3-bces-01175-unlock-fps",
+   "console": "ps3",
+   "kind": "builtin",
+   "emulator": "rpcs3",
+   "code_name": "Unlock FPS",
+   "category": "framerate",
+   "name": "Unlock FPS",
+   "title": "Uncharted 3: Drake's Deception",
+   "serials": [
+    "BCES-01175",
+    "BCES-01176",
+    "BCES-01692",
+    "BCUS-98233"
+   ],
+   "hash": "PPU-49c96996b6f3c0b32422375978c41e0c7ed95183",
+   "author": "superepic31",
+   "author_url": "",
+   "updated": "",
+   "licence": "Not stated",
+   "homepage": "https://rpcs3.net/compatibility?patch&api=v1&v=1.2",
+   "notes": "Removes the frame rate limit so the game can run above 30 FPS. Enable it in RPCS3's Patch Manager.",
+   "verified": false,
+   "recommended": false
+  },
+  {
+   "id": "ps3-bces-01584-unlock-fps",
+   "console": "ps3",
+   "kind": "builtin",
+   "emulator": "rpcs3",
+   "code_name": "Unlock FPS",
+   "category": "framerate",
+   "name": "Unlock FPS",
+   "title": "The Last of Us",
+   "serials": [
+    "BCES-01584",
+    "BCES-01585",
+    "BCUS-98174",
+    "BCJS-37010",
+    "BCAS-20270",
+    "NPEA-00435",
+    "NPUA-80960"
+   ],
+   "hash": "PPU-9df60dc1aa5005a0c80e9066e4951dc0471553e6",
+   "author": "illusion",
+   "author_url": "",
+   "updated": "",
+   "licence": "Not stated",
+   "homepage": "https://rpcs3.net/compatibility?patch&api=v1&v=1.2",
+   "notes": "Removes the frame rate limit so the game can run above 30 FPS. Enable it in RPCS3's Patch Manager.",
+   "verified": false,
+   "recommended": false
+  },
+  {
+   "id": "ps3-bces-01584-disable-motion-blur",
+   "console": "ps3",
+   "kind": "builtin",
+   "emulator": "rpcs3",
+   "code_name": "Disable Motion Blur",
+   "category": "graphics",
+   "name": "Disable Motion Blur",
+   "title": "The Last of Us",
+   "serials": [
+    "BCES-01584",
+    "BCES-01585",
+    "BCUS-98174",
+    "BCJS-37010",
+    "BCAS-20270",
+    "NPEA-00435",
+    "NPUA-80960"
+   ],
+   "hash": "PPU-9df60dc1aa5005a0c80e9066e4951dc0471553e6",
+   "author": "JohnHolmesII, ZEROx, illusion, Juhn",
+   "author_url": "",
+   "updated": "",
+   "licence": "Not stated",
+   "homepage": "https://rpcs3.net/compatibility?patch&api=v1&v=1.2",
+   "notes": "Turns off the motion blur effect. Enable it in RPCS3's Patch Manager.",
+   "verified": false,
+   "recommended": false
+  },
+  {
+   "id": "ps3-bces-01670-disable-motion-blur",
+   "console": "ps3",
+   "kind": "builtin",
+   "emulator": "rpcs3",
+   "code_name": "Disable Motion Blur",
+   "category": "graphics",
+   "name": "Disable Motion Blur",
+   "title": "Uncharted 3: Drake's Deception",
+   "serials": [
+    "BCES-01670",
+    "BCAS-25014"
+   ],
+   "hash": "PPU-664fb0e4a94c62c15a6474841c202fb2bf80ce16",
+   "author": "ZEROx",
+   "author_url": "",
+   "updated": "",
+   "licence": "Not stated",
+   "homepage": "https://rpcs3.net/compatibility?patch&api=v1&v=1.2",
+   "notes": "Turns off the motion blur effect. Enable it in RPCS3's Patch Manager.",
+   "verified": false,
+   "recommended": false
+  },
+  {
+   "id": "ps3-bces-01741-disable-motion-blur",
+   "console": "ps3",
+   "kind": "builtin",
+   "emulator": "rpcs3",
+   "code_name": "Disable Motion Blur",
+   "category": "graphics",
+   "name": "Disable Motion Blur",
+   "title": "God of War: Ascension",
+   "serials": [
+    "BCES-01741",
+    "BCES-01742",
+    "BCUS-98232",
+    "BCAS-25016",
+    "BCJS-37008",
+    "NPEA-00445",
+    "NPUA-80918",
+    "NPHA-80258"
+   ],
+   "hash": "PPU-3a0b43e4a5f4bfea64f53612ee7c5d990f88129c",
+   "author": "ZEROx",
+   "author_url": "",
+   "updated": "",
+   "licence": "Not stated",
+   "homepage": "https://rpcs3.net/compatibility?patch&api=v1&v=1.2",
+   "notes": "Turns off the motion blur effect. Enable it in RPCS3's Patch Manager.",
+   "verified": false,
+   "recommended": false
+  },
+  {
+   "id": "ps3-bces-01893-1920x1080-resolution",
+   "console": "ps3",
+   "kind": "builtin",
+   "emulator": "rpcs3",
+   "code_name": "1920x1080 Resolution in 1080p Mode",
+   "category": "graphics",
+   "name": "1920x1080 Resolution",
+   "title": "Gran Turismo 6",
+   "serials": [
+    "BCES-01893"
+   ],
+   "hash": "PPU-638ef307e2b35d593f599efec0dc0c37059a984b",
+   "author": "Satan",
+   "author_url": "",
+   "updated": "",
+   "licence": "Not stated",
+   "homepage": "https://rpcs3.net/compatibility?patch&api=v1&v=1.2",
+   "notes": "Renders at 1920x1080 in 1080p mode. Enable it in RPCS3's Patch Manager.",
+   "verified": false,
+   "recommended": false
+  },
+  {
+   "id": "ps3-bces-01893-disable-motion-blur",
+   "console": "ps3",
+   "kind": "builtin",
+   "emulator": "rpcs3",
+   "code_name": "Disable Motion Blur",
+   "category": "graphics",
+   "name": "Disable Motion Blur",
+   "title": "Gran Turismo 6",
+   "serials": [
+    "BCES-01893"
+   ],
+   "hash": "PPU-638ef307e2b35d593f599efec0dc0c37059a984b",
+   "author": "illusion",
+   "author_url": "",
+   "updated": "",
+   "licence": "Not stated",
+   "homepage": "https://rpcs3.net/compatibility?patch&api=v1&v=1.2",
+   "notes": "Turns off the motion blur effect. Enable it in RPCS3's Patch Manager.",
+   "verified": false,
+   "recommended": false
+  },
+  {
+   "id": "ps3-bcus-98107-60-fps-menus-and-multiplayer",
+   "console": "ps3",
+   "kind": "builtin",
+   "emulator": "rpcs3",
+   "code_name": "60 FPS (menus + multiplayer)",
+   "category": "framerate",
+   "name": "60 FPS (Menus and Multiplayer)",
+   "title": "Resistance: Fall of Man",
+   "serials": [
+    "BCUS-98107",
+    "BCES-00001",
+    "BCJS-30003",
+    "BCAS-20003"
+   ],
+   "hash": "PPU-cb404d48be1763eb75feb28752083ade05a92ab6",
+   "author": "Score",
+   "author_url": "",
+   "updated": "",
+   "licence": "Not stated",
+   "homepage": "https://rpcs3.net/compatibility?patch&api=v1&v=1.2",
+   "notes": "Runs the menus and multiplayer at 60 FPS. Enable it in RPCS3's Patch Manager.",
+   "verified": false,
+   "recommended": false
+  },
+  {
+   "id": "ps3-bcus-98107-unlock-fps",
+   "console": "ps3",
+   "kind": "builtin",
+   "emulator": "rpcs3",
+   "code_name": "Unlock FPS",
+   "category": "framerate",
+   "name": "Unlock FPS",
+   "title": "Resistance: Fall of Man (Updated)",
+   "serials": [
+    "BCUS-98107",
+    "BCES-00001",
+    "BCAS-20003"
+   ],
+   "hash": "PPU-a08a187d78dd68ebc15b4c6c34335ea55d8dc0f7",
+   "author": "Whatcookie, FlexBy",
+   "author_url": "",
+   "updated": "",
+   "licence": "Not stated",
+   "homepage": "https://rpcs3.net/compatibility?patch&api=v1&v=1.2",
+   "notes": "Removes the frame rate limit so the game can run above 30 FPS. Enable it in RPCS3's Patch Manager.",
+   "verified": false,
+   "recommended": false
+  },
+  {
+   "id": "ps3-bcus-98147-unlock-fps",
+   "console": "ps3",
+   "kind": "builtin",
+   "emulator": "rpcs3",
+   "code_name": "Unlock FPS",
+   "category": "framerate",
+   "name": "Unlock FPS",
+   "title": "Folklore",
+   "serials": [
+    "BCUS-98147"
+   ],
+   "hash": "PPU-9b16663fa1aa1dd62c2c6bfee4f333242dde4171",
+   "author": "Whatcookie",
+   "author_url": "",
+   "updated": "",
+   "licence": "Not stated",
+   "homepage": "https://rpcs3.net/compatibility?patch&api=v1&v=1.2",
+   "notes": "Removes the frame rate limit so the game can run above 30 FPS. Enable it in RPCS3's Patch Manager.",
+   "verified": false,
+   "recommended": false
+  },
+  {
+   "id": "ps3-bcus-98176-unlock-fps",
+   "console": "ps3",
+   "kind": "builtin",
+   "emulator": "rpcs3",
+   "code_name": "Unlock FPS",
+   "category": "framerate",
+   "name": "Unlock FPS",
+   "title": "Resistance 3",
+   "serials": [
+    "BCUS-98176"
+   ],
+   "hash": "PPU-4aa1887bfdd285e3026e6a97d65ed617ddcf4789",
+   "author": "Whatcookie, boma, digant73",
+   "author_url": "",
+   "updated": "",
+   "licence": "Not stated",
+   "homepage": "https://rpcs3.net/compatibility?patch&api=v1&v=1.2",
+   "notes": "Removes the frame rate limit so the game can run above 30 FPS. Enable it in RPCS3's Patch Manager.",
+   "verified": false,
+   "recommended": false
+  },
+  {
+   "id": "ps3-bcus-98176-disable-depth-of-field",
+   "console": "ps3",
+   "kind": "builtin",
+   "emulator": "rpcs3",
+   "code_name": "Disable Depth of Field",
+   "category": "graphics",
+   "name": "Disable Depth of Field",
+   "title": "Resistance 3",
+   "serials": [
+    "BCUS-98176"
+   ],
+   "hash": "PPU-4aa1887bfdd285e3026e6a97d65ed617ddcf4789",
+   "author": "digant73",
+   "author_url": "",
+   "updated": "",
+   "licence": "Not stated",
+   "homepage": "https://rpcs3.net/compatibility?patch&api=v1&v=1.2",
+   "notes": "Turns off the depth of field effect. Enable it in RPCS3's Patch Manager.",
+   "verified": false,
+   "recommended": false
+  },
+  {
+   "id": "ps3-bles-00229-unlock-fps",
+   "console": "ps3",
+   "kind": "builtin",
+   "emulator": "rpcs3",
+   "code_name": "Unlock FPS",
+   "category": "framerate",
+   "name": "Unlock FPS",
+   "title": "Grand Theft Auto IV (Grand Theft Auto 4)",
+   "serials": [
+    "BLES-00229",
+    "NPEB-00882"
+   ],
+   "hash": "PPU-a2c90aafce24744d5ac6da8ad009ce301458c8a7",
+   "author": "Zolika1351, illusion",
+   "author_url": "",
+   "updated": "",
+   "licence": "Not stated",
+   "homepage": "https://rpcs3.net/compatibility?patch&api=v1&v=1.2",
+   "notes": "Removes the frame rate limit so the game can run above 30 FPS. Enable it in RPCS3's Patch Manager.",
+   "verified": false,
+   "recommended": false
+  },
+  {
+   "id": "ps3-bles-00932-unlock-fps",
+   "console": "ps3",
+   "kind": "builtin",
+   "emulator": "rpcs3",
+   "code_name": "Unlock FPS",
+   "category": "framerate",
+   "name": "Unlock FPS",
+   "title": "Demon's Souls",
+   "serials": [
+    "BLES-00932"
+   ],
+   "hash": "PPU-5446a2645880eefa75f7e374abd6b7818511e2ef",
+   "author": "Whatcookie, Gibbed",
+   "author_url": "",
+   "updated": "",
+   "licence": "Not stated",
+   "homepage": "https://rpcs3.net/compatibility?patch&api=v1&v=1.2",
+   "notes": "Removes the frame rate limit; the author rewrote the timing code for higher frame rates. Enable it in RPCS3's Patch Manager.",
+   "verified": false,
+   "recommended": false
+  },
+  {
+   "id": "ps3-bles-00932-disable-motion-blur",
+   "console": "ps3",
+   "kind": "builtin",
+   "emulator": "rpcs3",
+   "code_name": "Disable Motion Blur",
+   "category": "graphics",
+   "name": "Disable Motion Blur",
+   "title": "Demon's Souls",
+   "serials": [
+    "BLES-00932"
+   ],
+   "hash": "PPU-5446a2645880eefa75f7e374abd6b7818511e2ef",
+   "author": "illusion",
+   "author_url": "",
+   "updated": "",
+   "licence": "Not stated",
+   "homepage": "https://rpcs3.net/compatibility?patch&api=v1&v=1.2",
+   "notes": "Turns off the motion blur effect. Enable it in RPCS3's Patch Manager.",
+   "verified": false,
+   "recommended": false
+  },
+  {
+   "id": "ps3-bles-01294-unlock-fps",
+   "console": "ps3",
+   "kind": "builtin",
+   "emulator": "rpcs3",
+   "code_name": "Unlock FPS",
+   "category": "framerate",
+   "name": "Unlock FPS",
+   "title": "Red Dead Redemption GOTY Edition",
+   "serials": [
+    "BLES-01294",
+    "BLUS-30758"
+   ],
+   "hash": "PPU-950f2a3e4ca3a76fbee60386f7e489fb39bb6710",
+   "author": "Whatcookie, illusion",
+   "author_url": "",
+   "updated": "",
+   "licence": "Not stated",
+   "homepage": "https://rpcs3.net/compatibility?patch&api=v1&v=1.2",
+   "notes": "Removes the frame rate limit so the game can run above 30 FPS. Enable it in RPCS3's Patch Manager.",
+   "verified": false,
+   "recommended": false
+  },
+  {
+   "id": "ps3-bles-01294-disable-motion-blur",
+   "console": "ps3",
+   "kind": "builtin",
+   "emulator": "rpcs3",
+   "code_name": "Disable Motion Blur",
+   "category": "graphics",
+   "name": "Disable Motion Blur",
+   "title": "Red Dead Redemption GOTY Edition",
+   "serials": [
+    "BLES-01294",
+    "BLUS-30758"
+   ],
+   "hash": "PPU-cb1117efb6af95a8ea5bdcc64b9704ea28c07399",
+   "author": "illusion",
+   "author_url": "",
+   "updated": "",
+   "licence": "Not stated",
+   "homepage": "https://rpcs3.net/compatibility?patch&api=v1&v=1.2",
+   "notes": "Turns off the motion blur effect. Enable it in RPCS3's Patch Manager.",
+   "verified": false,
+   "recommended": false
+  },
+  {
+   "id": "ps3-bles-01396-unlock-fps",
+   "console": "ps3",
+   "kind": "builtin",
+   "emulator": "rpcs3",
+   "code_name": "Unlock FPS",
+   "category": "framerate",
+   "name": "Unlock FPS",
+   "title": "Dark Souls",
+   "serials": [
+    "BLES-01396"
+   ],
+   "hash": "PPU-451f1a767110d8ac166c5de50b67e057120644f5",
+   "author": "Whatcookie, offset by Lilium",
+   "author_url": "",
+   "updated": "",
+   "licence": "Not stated",
+   "homepage": "https://rpcs3.net/compatibility?patch&api=v1&v=1.2",
+   "notes": "Removes the frame rate limit so the game can run above 30 FPS. Enable it in RPCS3's Patch Manager.",
+   "verified": false,
+   "recommended": false
+  },
+  {
+   "id": "ps3-bles-01765-unlock-fps",
+   "console": "ps3",
+   "kind": "builtin",
+   "emulator": "rpcs3",
+   "code_name": "Unlock FPS",
+   "category": "framerate",
+   "name": "Unlock FPS",
+   "title": "Dark Souls: Prepare to Die Edition",
+   "serials": [
+    "BLES-01765"
+   ],
+   "hash": "PPU-03679186107dbc5525c9527efdab0f4818d3a5b4",
+   "author": "Pappapatu",
+   "author_url": "",
+   "updated": "",
+   "licence": "Not stated",
+   "homepage": "https://rpcs3.net/compatibility?patch&api=v1&v=1.2",
+   "notes": "Removes the frame rate limit so the game can run above 30 FPS. Enable it in RPCS3's Patch Manager.",
+   "verified": false,
+   "recommended": false
+  },
+  {
+   "id": "ps3-bles-01807-60-fps",
+   "console": "ps3",
+   "kind": "builtin",
+   "emulator": "rpcs3",
+   "code_name": "60 FPS",
+   "category": "framerate",
+   "name": "60 FPS",
+   "title": "Grand Theft Auto V (Grand Theft Auto 5)",
+   "serials": [
+    "BLES-01807",
+    "NPEB-01283"
+   ],
+   "hash": "PPU-70a481398fc3e934446bc53c8e888d92cbcc62be",
+   "author": "illusion, Karen/あけみ (akemin_dayo)",
+   "author_url": "",
+   "updated": "",
+   "licence": "Not stated",
+   "homepage": "https://rpcs3.net/compatibility?patch&api=v1&v=1.2",
+   "notes": "Runs the game at 60 FPS. Enable it in RPCS3's Patch Manager.",
+   "verified": false,
+   "recommended": false
+  },
+  {
+   "id": "ps3-bles-01815-60-fps",
+   "console": "ps3",
+   "kind": "builtin",
+   "emulator": "rpcs3",
+   "code_name": "60 FPS",
+   "category": "framerate",
+   "name": "60 FPS",
+   "title": "Tales of Xillia",
+   "serials": [
+    "BLES-01815",
+    "NPEB-01310"
+   ],
+   "hash": "PPU-62b0f370c487523166efb0d4b4a24e627acc3488",
+   "author": "Aphelion, illusion",
+   "author_url": "",
+   "updated": "",
+   "licence": "Not stated",
+   "homepage": "https://rpcs3.net/compatibility?patch&api=v1&v=1.2",
+   "notes": "Runs the game at 60 FPS. Enable it in RPCS3's Patch Manager.",
+   "verified": false,
+   "recommended": false
+  },
+  {
+   "id": "ps3-bles-02247-60-fps",
+   "console": "ps3",
+   "kind": "builtin",
+   "emulator": "rpcs3",
+   "code_name": "60 FPS",
+   "category": "framerate",
+   "name": "60 FPS",
+   "title": "Persona 5",
+   "serials": [
+    "BLES-02247",
+    "NPEB-02436"
+   ],
+   "hash": "PPU-b8c34f774adb367761706a7f685d4f8d9d355426",
+   "author": "TGEnigma, rexis",
+   "author_url": "",
+   "updated": "",
+   "licence": "Not stated",
+   "homepage": "https://rpcs3.net/compatibility?patch&api=v1&v=1.2",
+   "notes": "Runs the game at 60 FPS. Enable it in RPCS3's Patch Manager.",
+   "verified": false,
+   "recommended": false
+  },
+  {
+   "id": "ps3-bljm-60132-60-fps",
+   "console": "ps3",
+   "kind": "builtin",
+   "emulator": "rpcs3",
+   "code_name": "60 FPS",
+   "category": "framerate",
+   "name": "60 FPS",
+   "title": "Yakuza 3",
+   "serials": [
+    "BLJM-60132"
+   ],
+   "hash": "PPU-ef855650c42efa8815599febd9fc8980a737287c",
+   "author": "FlexBy",
+   "author_url": "",
+   "updated": "",
+   "licence": "Not stated",
+   "homepage": "https://rpcs3.net/compatibility?patch&api=v1&v=1.2",
+   "notes": "Runs the game at 60 FPS. Enable it in RPCS3's Patch Manager.",
+   "verified": false,
+   "recommended": false
+  },
+  {
+   "id": "ps3-blus-30059-disable-motion-blur",
+   "console": "ps3",
+   "kind": "builtin",
+   "emulator": "rpcs3",
+   "code_name": "Disable Motion Blur",
+   "category": "graphics",
+   "name": "Disable Motion Blur",
+   "title": "Skate",
+   "serials": [
+    "BLUS-30059"
+   ],
+   "hash": "PPU-c00f2b02e71f7e9b04683958bda712d66af4be15",
+   "author": "tuukkas",
+   "author_url": "",
+   "updated": "",
+   "licence": "Not stated",
+   "homepage": "https://rpcs3.net/compatibility?patch&api=v1&v=1.2",
+   "notes": "Turns off the motion blur effect. Enable it in RPCS3's Patch Manager.",
+   "verified": false,
+   "recommended": false
+  },
+  {
+   "id": "ps3-blus-30061-full-60-fps",
+   "console": "ps3",
+   "kind": "builtin",
+   "emulator": "rpcs3",
+   "code_name": "Full 60FPS",
+   "category": "framerate",
+   "name": "Full 60 FPS",
+   "title": "Burnout Paradise",
+   "serials": [
+    "BLUS-30061"
+   ],
+   "hash": "PPU-c1701baaa053fa811968301a2749cbfb011c9930",
+   "author": "Alexis",
+   "author_url": "",
+   "updated": "",
+   "licence": "Not stated",
+   "homepage": "https://rpcs3.net/compatibility?patch&api=v1&v=1.2",
+   "notes": "Runs the game at 60 FPS. Enable it in RPCS3's Patch Manager.",
+   "verified": false,
+   "recommended": false
+  },
+  {
+   "id": "ps3-blus-30061-motion-blur-control",
+   "console": "ps3",
+   "kind": "builtin",
+   "emulator": "rpcs3",
+   "code_name": "Motion Blur Control",
+   "category": "graphics",
+   "name": "Motion Blur Control",
+   "title": "Burnout Paradise",
+   "serials": [
+    "BLUS-30061"
+   ],
+   "hash": "PPU-c1701baaa053fa811968301a2749cbfb011c9930",
+   "author": "Alexis",
+   "author_url": "",
+   "updated": "",
+   "licence": "Not stated",
+   "homepage": "https://rpcs3.net/compatibility?patch&api=v1&v=1.2",
+   "notes": "Adjusts the motion blur. Enable it in RPCS3's Patch Manager.",
+   "verified": false,
+   "recommended": false
+  },
+  {
+   "id": "ps3-blus-30109-unlock-fps",
+   "console": "ps3",
+   "kind": "builtin",
+   "emulator": "rpcs3",
+   "code_name": "Unlock FPS",
+   "category": "framerate",
+   "name": "Unlock FPS",
+   "title": "Metal Gear Solid 4: Guns of the Patriots",
+   "serials": [
+    "BLUS-30109"
+   ],
+   "hash": "PPU-33e09a0bd8fa2a3b28780a3feeb7b0e018bae381",
+   "author": "TriggerHappy",
+   "author_url": "",
+   "updated": "",
+   "licence": "Not stated",
+   "homepage": "https://rpcs3.net/compatibility?patch&api=v1&v=1.2",
+   "notes": "Removes the frame rate limit so the game can run above 30 FPS. Enable it in RPCS3's Patch Manager.",
+   "verified": false,
+   "recommended": false
+  },
+  {
+   "id": "ps3-blus-30117-60-fps",
+   "console": "ps3",
+   "kind": "builtin",
+   "emulator": "rpcs3",
+   "code_name": "60 FPS",
+   "category": "framerate",
+   "name": "60 FPS",
+   "title": "Dragon Ball Z: Burst Limit",
+   "serials": [
+    "BLUS-30117"
+   ],
+   "hash": "PPU-93aed31e80e0a91e11fdcff1b83d42c235bc3548",
+   "author": "illusion, ZEROx",
+   "author_url": "",
+   "updated": "",
+   "licence": "Not stated",
+   "homepage": "https://rpcs3.net/compatibility?patch&api=v1&v=1.2",
+   "notes": "Runs the game at 60 FPS. Enable it in RPCS3's Patch Manager.",
+   "verified": false,
+   "recommended": false
+  },
+  {
+   "id": "ps3-blus-30127-unlock-fps",
+   "console": "ps3",
+   "kind": "builtin",
+   "emulator": "rpcs3",
+   "code_name": "Unlock FPS",
+   "category": "framerate",
+   "name": "Unlock FPS",
+   "title": "Grand Theft Auto IV (Grand Theft Auto 4)",
+   "serials": [
+    "BLUS-30127",
+    "NPUB-30702",
+    "BLUS-30682"
+   ],
+   "hash": "PPU-d5041972c3464b734ed27f0b94b505a2a14471c8",
+   "author": "Zolika1351",
+   "author_url": "",
+   "updated": "",
+   "licence": "Not stated",
+   "homepage": "https://rpcs3.net/compatibility?patch&api=v1&v=1.2",
+   "notes": "Removes the frame rate limit so the game can run above 30 FPS. Enable it in RPCS3's Patch Manager.",
+   "verified": false,
+   "recommended": false
+  },
+  {
+   "id": "ps3-blus-30443-unlock-fps",
+   "console": "ps3",
+   "kind": "builtin",
+   "emulator": "rpcs3",
+   "code_name": "Unlock FPS",
+   "category": "framerate",
+   "name": "Unlock FPS",
+   "title": "Demon's Souls",
+   "serials": [
+    "BLUS-30443"
+   ],
+   "hash": "PPU-83681f6110d33442329073b72b8dc88a2f677172",
+   "author": "Whatcookie, Gibbed",
+   "author_url": "",
+   "updated": "",
+   "licence": "Not stated",
+   "homepage": "https://rpcs3.net/compatibility?patch&api=v1&v=1.2",
+   "notes": "Removes the frame rate limit; the author rewrote the timing code for higher frame rates. Enable it in RPCS3's Patch Manager.",
+   "verified": false,
+   "recommended": false
+  },
+  {
+   "id": "ps3-blus-30464-60-fps",
+   "console": "ps3",
+   "kind": "builtin",
+   "emulator": "rpcs3",
+   "code_name": "60 FPS",
+   "category": "framerate",
+   "name": "60 FPS",
+   "title": "Skate 3",
+   "serials": [
+    "BLUS-30464",
+    "BLES-00760",
+    "BLJM-60296"
+   ],
+   "hash": "PPU-376469bd27d45a617b6d086894c07e4a00f86fde",
+   "author": "illusion",
+   "author_url": "",
+   "updated": "",
+   "licence": "Not stated",
+   "homepage": "https://rpcs3.net/compatibility?patch&api=v1&v=1.2",
+   "notes": "Runs the game at 60 FPS. Enable it in RPCS3's Patch Manager.",
+   "verified": false,
+   "recommended": false
+  },
+  {
+   "id": "ps3-blus-30464-no-blur",
+   "console": "ps3",
+   "kind": "builtin",
+   "emulator": "rpcs3",
+   "code_name": "No Blur",
+   "category": "graphics",
+   "name": "No Blur",
+   "title": "Skate 3",
+   "serials": [
+    "BLUS-30464",
+    "BLES-00760",
+    "BLJM-60296"
+   ],
+   "hash": "PPU-376469bd27d45a617b6d086894c07e4a00f86fde",
+   "author": "tuukkas",
+   "author_url": "",
+   "updated": "",
+   "licence": "Not stated",
+   "homepage": "https://rpcs3.net/compatibility?patch&api=v1&v=1.2",
+   "notes": "Turns off the blur effect. Enable it in RPCS3's Patch Manager.",
+   "verified": false,
+   "recommended": false
+  },
+  {
+   "id": "ps3-blus-30721-unlock-fps",
+   "console": "ps3",
+   "kind": "builtin",
+   "emulator": "rpcs3",
+   "code_name": "Unlock FPS",
+   "category": "framerate",
+   "name": "Unlock FPS",
+   "title": "Asura's Wrath",
+   "serials": [
+    "BLUS-30721"
+   ],
+   "hash": "PPU-83096111daff850cc92b637aec1780c4079e1c58",
+   "author": "Whatcookie",
+   "author_url": "",
+   "updated": "",
+   "licence": "Not stated",
+   "homepage": "https://rpcs3.net/compatibility?patch&api=v1&v=1.2",
+   "notes": "Removes the frame rate limit so the game can run above 30 FPS. Enable it in RPCS3's Patch Manager.",
+   "verified": false,
+   "recommended": false
+  },
+  {
+   "id": "ps3-blus-30721-disable-motion-blur",
+   "console": "ps3",
+   "kind": "builtin",
+   "emulator": "rpcs3",
+   "code_name": "Disable Motion Blur",
+   "category": "graphics",
+   "name": "Disable Motion Blur",
+   "title": "Asura's Wrath",
+   "serials": [
+    "BLUS-30721"
+   ],
+   "hash": "PPU-83096111daff850cc92b637aec1780c4079e1c58",
+   "author": "boma",
+   "author_url": "",
+   "updated": "",
+   "licence": "Not stated",
+   "homepage": "https://rpcs3.net/compatibility?patch&api=v1&v=1.2",
+   "notes": "Turns off the motion blur effect. Enable it in RPCS3's Patch Manager.",
+   "verified": false,
+   "recommended": false
+  },
+  {
+   "id": "ps3-blus-30782-unlock-fps",
+   "console": "ps3",
+   "kind": "builtin",
+   "emulator": "rpcs3",
+   "code_name": "Unlock FPS",
+   "category": "framerate",
+   "name": "Unlock FPS",
+   "title": "Dark Souls",
+   "serials": [
+    "BLUS-30782"
+   ],
+   "hash": "PPU-3577a3e8efa233c68dedce81a3d0a63dab05dbed",
+   "author": "Whatcookie",
+   "author_url": "",
+   "updated": "",
+   "licence": "Not stated",
+   "homepage": "https://rpcs3.net/compatibility?patch&api=v1&v=1.2",
+   "notes": "Removes the frame rate limit so the game can run above 30 FPS. Enable it in RPCS3's Patch Manager.",
+   "verified": false,
+   "recommended": false
+  },
+  {
+   "id": "ps3-blus-30826-60-fps",
+   "console": "ps3",
+   "kind": "builtin",
+   "emulator": "rpcs3",
+   "code_name": "60 FPS",
+   "category": "framerate",
+   "name": "60 FPS",
+   "title": "Yakuza: Dead Souls",
+   "serials": [
+    "BLUS-30826"
+   ],
+   "hash": "PPU-4fae9ddfa13836977893e65b98e6b974d26976e8",
+   "author": "FlexBy",
+   "author_url": "",
+   "updated": "",
+   "licence": "Not stated",
+   "homepage": "https://rpcs3.net/compatibility?patch&api=v1&v=1.2",
+   "notes": "Runs the game at 60 FPS. Enable it in RPCS3's Patch Manager.",
+   "verified": false,
+   "recommended": false
+  },
+  {
+   "id": "ps3-blus-31156-60-fps",
+   "console": "ps3",
+   "kind": "builtin",
+   "emulator": "rpcs3",
+   "code_name": "60 FPS",
+   "category": "framerate",
+   "name": "60 FPS",
+   "title": "Grand Theft Auto V (Grand Theft Auto 5)",
+   "serials": [
+    "BLUS-31156",
+    "NPUB-31154"
+   ],
+   "hash": "PPU-33546066628b10ec09f08a3c29c15611f9e65493",
+   "author": "illusion, Karen/あけみ (akemin_dayo)",
+   "author_url": "",
+   "updated": "",
+   "licence": "Not stated",
+   "homepage": "https://rpcs3.net/compatibility?patch&api=v1&v=1.2",
+   "notes": "Runs the game at 60 FPS. Enable it in RPCS3's Patch Manager.",
+   "verified": false,
+   "recommended": false
+  },
+  {
+   "id": "ps3-blus-31604-60-fps",
+   "console": "ps3",
+   "kind": "builtin",
+   "emulator": "rpcs3",
+   "code_name": "60 FPS",
+   "category": "framerate",
+   "name": "60 FPS",
+   "title": "Persona 5",
+   "serials": [
+    "BLUS-31604",
+    "NPUB-31848"
+   ],
+   "hash": "PPU-e72e715d646a94770d1902364bc66fe33b1b6606",
+   "author": "TGEnigma, rexis",
+   "author_url": "",
+   "updated": "",
+   "licence": "Not stated",
+   "homepage": "https://rpcs3.net/compatibility?patch&api=v1&v=1.2",
+   "notes": "Runs the game at 60 FPS. Enable it in RPCS3's Patch Manager.",
+   "verified": false,
+   "recommended": false
+  },
+  {
+   "id": "ps3-blus-31604-disable-blur-filter",
+   "console": "ps3",
+   "kind": "builtin",
+   "emulator": "rpcs3",
+   "code_name": "Disable Blur Filter",
+   "category": "graphics",
+   "name": "Disable Blur Filter",
+   "title": "Persona 5",
+   "serials": [
+    "BLUS-31604",
+    "NPUB-31848"
+   ],
+   "hash": "PPU-e72e715d646a94770d1902364bc66fe33b1b6606",
+   "author": "TGEnigma, ruipin, kd-11",
+   "author_url": "",
+   "updated": "",
+   "licence": "Not stated",
+   "homepage": "https://rpcs3.net/compatibility?patch&api=v1&v=1.2",
+   "notes": "Turns off the blur filter. Enable it in RPCS3's Patch Manager.",
+   "verified": false,
+   "recommended": false
+  },
+  {
+   "id": "ps3-npea-00318-extended-fov",
+   "console": "ps3",
+   "kind": "builtin",
+   "emulator": "rpcs3",
+   "code_name": "Extended FOV",
+   "category": "graphics",
+   "name": "Extended FOV",
+   "title": "inFamous 2",
+   "serials": [
+    "NPEA-00318",
+    "NPUA-80638",
+    "BCUS-98125",
+    "BCES-01143",
+    "BCES-01144",
+    "BCES-01229"
+   ],
+   "hash": "PPU-41a7d047c573c78c0307506c9d1b52d15a66e4f5",
+   "author": "illusion",
+   "author_url": "",
+   "updated": "",
+   "licence": "Not stated",
+   "homepage": "https://rpcs3.net/compatibility?patch&api=v1&v=1.2",
+   "notes": "Widens the field of view. Enable it in RPCS3's Patch Manager.",
+   "verified": false,
+   "recommended": false
+  },
+  {
+   "id": "ps3-npea-00363-unlock-fps",
+   "console": "ps3",
+   "kind": "builtin",
+   "emulator": "rpcs3",
+   "code_name": "Unlock FPS",
+   "category": "framerate",
+   "name": "Unlock FPS",
+   "title": "Uncharted: Drake's Fortune",
+   "serials": [
+    "NPEA-00363",
+    "NPUA-80697",
+    "NPHA-80193"
+   ],
+   "hash": "PPU-3488cb6c2a7178978b5044b09c7c7ef8397440c0",
+   "author": "FlexBy",
+   "author_url": "",
+   "updated": "",
+   "licence": "Not stated",
+   "homepage": "https://rpcs3.net/compatibility?patch&api=v1&v=1.2",
+   "notes": "Removes the frame rate limit so the game can run above 30 FPS. Enable it in RPCS3's Patch Manager.",
+   "verified": false,
+   "recommended": false
+  },
+  {
+   "id": "ps3-npea-00363-disable-motion-blur",
+   "console": "ps3",
+   "kind": "builtin",
+   "emulator": "rpcs3",
+   "code_name": "Disable Motion Blur",
+   "category": "graphics",
+   "name": "Disable Motion Blur",
+   "title": "Uncharted: Drake's Fortune",
+   "serials": [
+    "NPEA-00363",
+    "NPUA-80697",
+    "NPHA-80193"
+   ],
+   "hash": "PPU-3488cb6c2a7178978b5044b09c7c7ef8397440c0",
+   "author": "illusion",
+   "author_url": "",
+   "updated": "",
+   "licence": "Not stated",
+   "homepage": "https://rpcs3.net/compatibility?patch&api=v1&v=1.2",
+   "notes": "Turns off the motion blur effect. Enable it in RPCS3's Patch Manager.",
+   "verified": false,
+   "recommended": false
+  },
+  {
+   "id": "ps3-npea-00364-unlock-fps",
+   "console": "ps3",
+   "kind": "builtin",
+   "emulator": "rpcs3",
+   "code_name": "Unlock FPS",
+   "category": "framerate",
+   "name": "Unlock FPS",
+   "title": "Uncharted 2: Among Thieves",
+   "serials": [
+    "NPEA-00364",
+    "NPEA-00365",
+    "NPUA-80698",
+    "NPHA-80194"
+   ],
+   "hash": "PPU-599461c6c88935ff0ed26ef20e649c8c38b7be9c",
+   "author": "ZEROx, illusion, LudicrouslyLiam",
+   "author_url": "",
+   "updated": "",
+   "licence": "Not stated",
+   "homepage": "https://rpcs3.net/compatibility?patch&api=v1&v=1.2",
+   "notes": "Removes the frame rate limit so the game can run above 30 FPS. Enable it in RPCS3's Patch Manager.",
+   "verified": false,
+   "recommended": false
+  },
+  {
+   "id": "ps3-npea-00364-disable-motion-blur",
+   "console": "ps3",
+   "kind": "builtin",
+   "emulator": "rpcs3",
+   "code_name": "Disable Motion Blur",
+   "category": "graphics",
+   "name": "Disable Motion Blur",
+   "title": "Uncharted 2: Among Thieves",
+   "serials": [
+    "NPEA-00364",
+    "NPEA-00365",
+    "NPUA-80698",
+    "NPHA-80194"
+   ],
+   "hash": "PPU-599461c6c88935ff0ed26ef20e649c8c38b7be9c",
+   "author": "ZEROx, illusion",
+   "author_url": "",
+   "updated": "",
+   "licence": "Not stated",
+   "homepage": "https://rpcs3.net/compatibility?patch&api=v1&v=1.2",
+   "notes": "Turns off the motion blur effect. Enable it in RPCS3's Patch Manager.",
+   "verified": false,
+   "recommended": false
+  },
+  {
+   "id": "ps3-npea-00452-1280x704-resolution",
+   "console": "ps3",
+   "kind": "builtin",
+   "emulator": "rpcs3",
+   "code_name": "1280x704 Resolution",
+   "category": "graphics",
+   "name": "1280x704 Resolution",
+   "title": "Ratchet & Clank Future: Tools of Destruction",
+   "serials": [
+    "NPEA-00452"
+   ],
+   "hash": "PPU-ec77eaf73a4f55d1c4ece532c3be6db0011e49ca",
+   "author": "Margen67, Rib",
+   "author_url": "",
+   "updated": "",
+   "licence": "Not stated",
+   "homepage": "https://rpcs3.net/compatibility?patch&api=v1&v=1.2",
+   "notes": "Changes the render resolution to 1280x704. Enable it in RPCS3's Patch Manager.",
+   "verified": false,
+   "recommended": false
+  },
+  {
+   "id": "ps3-npua-80083-disable-depth-of-field",
+   "console": "ps3",
+   "kind": "builtin",
+   "emulator": "rpcs3",
+   "code_name": "Disable Depth of Field",
+   "category": "graphics",
+   "name": "Disable Depth of Field",
+   "title": "Flower",
+   "serials": [
+    "NPUA-80083"
+   ],
+   "hash": "PPU-06350bbceb71c1a7962cf3558a8c82184b5b1819",
+   "author": "Alexis",
+   "author_url": "",
+   "updated": "",
+   "licence": "Not stated",
+   "homepage": "https://rpcs3.net/compatibility?patch&api=v1&v=1.2",
+   "notes": "Turns off the depth of field effect. Enable it in RPCS3's Patch Manager.",
+   "verified": false,
+   "recommended": false
+  }
+ ]
+}

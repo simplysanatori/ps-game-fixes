@@ -1,0 +1,90 @@
+[
+  {
+    "id": "ps1-slus-00603-widescreen",
+    "console": "ps1",
+    "kind": "gameshark",
+    "category": "widescreen",
+    "name": "Widescreen 16:9",
+    "title": "Mega Man Legends",
+    "serials": [
+      "SLUS-00603"
+    ],
+    "author": "DuckStation cheat database",
+    "author_url": "https://github.com/stenzek/duckstation",
+    "licence": "GPL-3.0 (DuckStation, April 2024)",
+    "homepage": "https://github.com/stenzek/duckstation/blob/5060c0fc31c6fee2a839f59909fd75bb86b2d53f/data/resources/chtdb.txt",
+    "updated": "2024-04-16",
+    "notes": "DuckStation cheat database code, copied as listed. Set the display to 16:9 as well (settings entry).",
+    "verified": false,
+    "recommended": false,
+    "lines": [
+      "80038058 2082",
+      "8003805A 0800",
+      "80008208 00C0",
+      "8000820A 8485",
+      "8000820C 0000",
+      "8000820E 0000",
+      "80008210 D883",
+      "80008212 0005",
+      "80008214 2843",
+      "80008216 0005",
+      "80008218 2821",
+      "8000821A 00BB",
+      "8000821C 00C0",
+      "8000821E A485",
+      "80008220 00CC",
+      "80008222 8485",
+      "80008224 0000",
+      "80008226 0000",
+      "80008228 D883",
+      "8000822A 0005",
+      "8000822C 2843",
+      "8000822E 0005",
+      "80008230 2821",
+      "80008232 00BB",
+      "80008234 00CC",
+      "80008236 A485",
+      "80008238 00C0",
+      "8000823A 2484",
+      "8000823C E018",
+      "8000823E 0800",
+      "80008240 1F80",
+      "80008242 3C05"
+    ],
+    "aspect": "16:9"
+  },
+  {
+    "id": "ps1-slus-00603-gte-widescreen",
+    "console": "ps1",
+    "kind": "settings",
+    "category": "widescreen",
+    "name": "Widescreen Hack",
+    "title": "Mega Man Legends",
+    "serials": [
+      "SLUS-00603"
+    ],
+    "author": "DuckStation",
+    "author_url": "https://github.com/stenzek/duckstation",
+    "licence": "Not stated",
+    "homepage": "https://github.com/stenzek/duckstation",
+    "updated": "2024-08-31",
+    "notes": "DuckStation GTE widescreen hack with the 16:9 display. The GameDB does not turn the hack off for this game; the source does not say how it looks.",
+    "verified": false,
+    "recommended": false,
+    "aspect": "16:9",
+    "settings": [
+      {
+        "emulator": "duckstation",
+        "section": "GPU",
+        "key": "WidescreenHack",
+        "value": "true"
+      },
+      {
+        "emulator": "duckstation",
+        "section": "Display",
+        "key": "AspectRatio",
+        "value": "16:9"
+      }
+    ]
+  }
+]

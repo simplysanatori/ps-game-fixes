@@ -1,0 +1,46 @@
+[
+  {
+    "id": "ps1-scus-94467-anti-mod-chip",
+    "console": "ps1",
+    "name": "Anti-Mod Chip Bypass",
+    "title": "Spyro - Year of the Dragon",
+    "serials": ["SCUS-94467"],
+    "kind": "gameshark",
+    "category": "region",
+    "lines": [
+      "D007B11C 023A",
+      "8007B11E 1000",
+      "D007B094 000A",
+      "8007B096 1000"
+    ],
+    "author": "Not stated",
+    "licence": "CC-BY-SA-4.0",
+    "homepage": "https://github.com/libretro/libretro-database/blob/master/cht/Sony%20-%20PlayStation/Spyro%20-%20Year%20of%20the%20Dragon%20(USA)%20(Rev%201)%20(GameShark).cht",
+    "updated": "2026-11",
+    "notes": "Code from the libretro-database cheat file for the Rev 1 disc, listed there as Anti-Mod Chip Code; the file's + joins are split into GameShark pairs. Not tested on other revisions.",
+    "verified": false,
+    "recommended": false
+  },
+  {
+    "id": "ps1-scus-94467-sorceress-anti-piracy",
+    "console": "ps1",
+    "name": "Sorceress Anti-Piracy Disable",
+    "title": "Spyro - Year of the Dragon",
+    "serials": ["SCUS-94467"],
+    "kind": "gameshark",
+    "category": "region",
+    "lines": [
+      "D0079D70 1025",
+      "80079D74 E7A5",
+      "D0079D70 1025",
+      "80079D76 0801"
+    ],
+    "author": "Not stated",
+    "licence": "CC-BY-SA-4.0",
+    "homepage": "https://github.com/libretro/libretro-database/blob/master/cht/Sony%20-%20PlayStation/Spyro%20-%20Year%20of%20the%20Dragon%20(USA)%20(Rev%201)%20(GameShark).cht",
+    "updated": "2026-11",
+    "notes": "Code from the same libretro-database Rev 1 cheat file, listed as Sorceress Anti-Piracy Disable Code. The file's + joins are split into GameShark pairs. Not tested here.",
+    "verified": false,
+    "recommended": false
+  }
+]

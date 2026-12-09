@@ -1,0 +1,24 @@
+[
+  {
+    "id": "ps3-blus-30117-60-fps",
+    "console": "ps3",
+    "kind": "builtin",
+    "emulator": "rpcs3",
+    "code_name": "60 FPS",
+    "category": "framerate",
+    "name": "60 FPS",
+    "title": "Dragon Ball Z: Burst Limit",
+    "serials": [
+      "BLUS-30117"
+    ],
+    "hash": "PPU-93aed31e80e0a91e11fdcff1b83d42c235bc3548",
+    "author": "illusion, ZEROx",
+    "author_url": "",
+    "updated": "",
+    "licence": "Not stated",
+    "homepage": "https://rpcs3.net/compatibility?patch&api=v1&v=1.2",
+    "notes": "Runs the game at 60 FPS. Enable it in RPCS3's Patch Manager.",
+    "verified": false,
+    "recommended": false
+  }
+]

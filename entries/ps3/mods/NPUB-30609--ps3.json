@@ -1,0 +1,24 @@
+[
+  {
+    "id": "ps3-npub-30609-aspect-ratio",
+    "console": "ps3",
+    "kind": "builtin",
+    "emulator": "rpcs3",
+    "code_name": "Aspect Ratio",
+    "category": "widescreen",
+    "name": "Aspect Ratio",
+    "title": "Metal Gear Solid 2: Sons of Liberty - HD Edition",
+    "serials": [
+      "NPUB-30609"
+    ],
+    "hash": "PPU-17ca4b1c4aee1da8b6c35b9ef9caf495410c838f",
+    "author": "Esppiral, FlexBy",
+    "author_url": "",
+    "updated": "",
+    "licence": "Not stated",
+    "homepage": "https://rpcs3.net/compatibility?patch&api=v1&v=1.2",
+    "notes": "Changes the picture aspect ratio. Enable it in RPCS3's Patch Manager.",
+    "verified": false,
+    "recommended": false
+  }
+]

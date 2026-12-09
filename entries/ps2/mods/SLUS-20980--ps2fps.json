@@ -1,0 +1,50 @@
+[
+  {
+    "id": "ps2-slus20980-60-fps",
+    "console": "ps2",
+    "name": "60 FPS",
+    "title": "Ys - The Ark of Napishtim (NTSC-U)",
+    "serials": [
+      "SLUS-20980"
+    ],
+    "crc": "EF9E43EF",
+    "kind": "pnach",
+    "lines": [
+      "patch=0,EE,00217624,word,2403003c"
+    ],
+    "category": "framerate",
+    "author": "heavyjam",
+    "author_url": "https://github.com/heavyjam-code",
+    "licence": "Not stated",
+    "homepage": "https://github.com/heavyjam-code/pcsx2-cheats-n-patches",
+    "updated": "2026-11-28",
+    "notes": "Presents a frame every field, 30 to 60 fps. The author says game speed is unchanged. Source sets no gsinterlacemode line for this section.",
+    "verified": false,
+    "recommended": false
+  },
+  {
+    "id": "ps2-slus20980-no-interlacing",
+    "console": "ps2",
+    "name": "No-Interlacing",
+    "title": "Ys - The Ark of Napishtim (NTSC-U)",
+    "serials": [
+      "SLUS-20980"
+    ],
+    "crc": "EF9E43EF",
+    "kind": "pnach",
+    "lines": [
+      "patch=1,EE,0021f0f0,word,24030002",
+      "patch=1,EE,0010066c,word,24420019",
+      "patch=1,EE,00100600,word,24020002"
+    ],
+    "category": "graphics",
+    "author": "heavyjam",
+    "author_url": "https://github.com/heavyjam-code",
+    "licence": "Not stated",
+    "homepage": "https://github.com/heavyjam-code/pcsx2-cheats-n-patches",
+    "updated": "2026-11-28",
+    "notes": "Outputs a progressive frame instead of an interlaced one. The source also sets gsinterlacemode=1, which is not carried in lines.",
+    "verified": false,
+    "recommended": false
+  }
+]

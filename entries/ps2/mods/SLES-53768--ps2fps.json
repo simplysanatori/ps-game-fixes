@@ -1,0 +1,52 @@
+[
+  {
+    "id": "ps2-sles53768-60-fps",
+    "console": "ps2",
+    "name": "60 FPS",
+    "title": "The Sword of Etheria (PAL)",
+    "serials": [
+      "SLES-53768"
+    ],
+    "crc": "88E95888",
+    "kind": "pnach",
+    "lines": [
+      "patch=1,EE,00511f2c,word,10000006"
+    ],
+    "category": "framerate",
+    "author": "heavyjam",
+    "author_url": "https://github.com/heavyjam-code",
+    "licence": "Not stated",
+    "homepage": "https://github.com/heavyjam-code/pcsx2-cheats-n-patches",
+    "updated": "2026-11-28",
+    "notes": "Runs at 60 fps in the NTSC (60 Hz) video mode and 50 fps in PAL (50 Hz).",
+    "verified": false,
+    "recommended": false
+  },
+  {
+    "id": "ps2-sles53768-no-motion-blur",
+    "console": "ps2",
+    "name": "No Motion Blur",
+    "title": "The Sword of Etheria (PAL)",
+    "serials": [
+      "SLES-53768"
+    ],
+    "crc": "88E95888",
+    "kind": "pnach",
+    "lines": [
+      "patch=1,EE,006ffc78,word,dc44d110",
+      "patch=1,EE,006ffc84,word,dc44d280",
+      "patch=1,EE,007003ac,word,dc44d110",
+      "patch=1,EE,007003b4,word,dc44d280",
+      "patch=1,EE,00591e6c,word,2403005c"
+    ],
+    "category": "graphics",
+    "author": "heavyjam",
+    "author_url": "https://github.com/heavyjam-code",
+    "licence": "Not stated",
+    "homepage": "https://github.com/heavyjam-code/pcsx2-cheats-n-patches",
+    "updated": "2026-11-28",
+    "notes": "Stops the previous frame being blended into each new one, which removes the motion trail. Pairs with the 60 FPS section.",
+    "verified": false,
+    "recommended": false
+  }
+]

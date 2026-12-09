@@ -1,0 +1,22 @@
+[
+  {
+    "id": "psp-uces01421-hd-textures",
+    "console": "psp",
+    "name": "HD Textures",
+    "title": "Patapon 3",
+    "serials": ["UCES-01421", "UCUS-98751", "NPJG-00122", "UCAS-40318"],
+    "author": "Lin-zl522",
+    "author_url": "https://github.com/Lin-zl522",
+    "licence": "Not stated",
+    "homepage": "https://github.com/Lin-zl522/Patapon-3-HD-Texture-Pack",
+    "updated": "2026-10",
+    "notes": "PNG textures with a textures.ini and hash-named files, built on WallSoGB's Patapon3Textures. Set Upscale Level to OFF and unzip into TEXTURES/<GAME_ID> for your region's serial.",
+    "verified": false,
+    "recommended": false,
+    "format": "zip",
+    "layout": "single",
+    "textures": ["png"],
+    "size": 858605316,
+    "source": {"type": "github_repo_path", "repo": "Lin-zl522/Patapon-3-HD-Texture-Pack", "ref": "main", "path": ""}
+  }
+]
