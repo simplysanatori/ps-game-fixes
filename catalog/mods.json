@@ -732,6 +732,28 @@
    }
   },
   {
+   "id": "ps1-slpm-86053-english",
+   "console": "ps1",
+   "kind": "disc_patch",
+   "category": "translation",
+   "name": "English Translation",
+   "title": "Tokimeki Memorial: Forever with You (Japan) (PlayStation the Best)",
+   "serials": [
+    "SLPM-86053"
+   ],
+   "author": "gothamor",
+   "author_url": "https://github.com/gothamor/tokimeki-memorial-english-patch",
+   "licence": "Not stated",
+   "homepage": "https://github.com/gothamor/tokimeki-memorial-english-patch",
+   "updated": "2026-12-05",
+   "notes": "Version 1.0. A patcher program (Python, or Windows, Linux and macOS apps), not a patch file. Only for the PlayStation the Best release as a two-track BIN/CUE; it checks the disc and stops on any other.",
+   "verified": false,
+   "recommended": false,
+   "source": {
+    "type": "link"
+   }
+  },
+  {
    "id": "ps1-slpm-87331-english",
    "console": "ps1",
    "kind": "disc_patch",

@@ -10,7 +10,7 @@ Good patches, fixes and texture packs keep getting lost. Forums go down, links d
 
 ## What is here
 
-- 148 entries in [catalog/mods.json](catalog/mods.json): 47 widescreen, 39 frame rate, 30 graphics, 22 fan translations, 9 region fixes, 1 gameplay
+- 149 entries in [catalog/mods.json](catalog/mods.json): 47 widescreen, 39 frame rate, 30 graphics, 23 fan translations, 9 region fixes, 1 gameplay
 - 21 texture packs in [catalog/textures.json](catalog/textures.json): 18 PS2, 3 PSP
 - 5 cheat collections in [catalog/cheats.json](catalog/cheats.json)
 - Our own fixes, one folder per game under `games/` (none yet)
