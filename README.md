@@ -6,7 +6,7 @@ The sister repository of [3DS Game Fixes](https://github.com/simplysanatori/3ds-
 
 ## Why this exists
 
-Good patches, fixes and texture packs keep getting lost. Forums go down, like Citra's, links die, and what's left is buried in Reddit threads from five to ten years ago. I got tired of hunting for them, so I keep them here in one place, each linked to whoever made it.
+Good patches, fixes and texture packs keep getting lost. Forums go down, links die, and what's left is buried in Reddit threads from five to ten years ago. I got tired of hunting for them, so I keep them here in one place, each linked to whoever made it.
 
 ## What is here
 
