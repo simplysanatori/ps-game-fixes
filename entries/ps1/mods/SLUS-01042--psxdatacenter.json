@@ -1,0 +1,46 @@
+[
+  {
+    "id": "ps1-slus-01042-psxdc-infinite-hp",
+    "console": "ps1",
+    "kind": "gameshark",
+    "category": "cheat",
+    "name": "Infinite HP",
+    "title": "Parasite Eve II (USA, Canada) (Disc 1)",
+    "serials": [
+      "SLUS-01042",
+      "SLUS-01055"
+    ],
+    "author": "PSX Datacenter",
+    "author_url": "https://psxdatacenter.com/",
+    "licence": "Not stated (the site: free to post elsewhere with credit)",
+    "homepage": "https://psxdatacenter.com/games/U/P/SLUS-01042.html",
+    "notes": "From the game's page on PSX Datacenter.",
+    "verified": false,
+    "recommended": false,
+    "lines": [
+      "80073BA0 03E7"
+    ]
+  },
+  {
+    "id": "ps1-slus-01042-psxdc-infinite-mp",
+    "console": "ps1",
+    "kind": "gameshark",
+    "category": "cheat",
+    "name": "Infinite MP",
+    "title": "Parasite Eve II (USA, Canada) (Disc 1)",
+    "serials": [
+      "SLUS-01042",
+      "SLUS-01055"
+    ],
+    "author": "PSX Datacenter",
+    "author_url": "https://psxdatacenter.com/",
+    "licence": "Not stated (the site: free to post elsewhere with credit)",
+    "homepage": "https://psxdatacenter.com/games/U/P/SLUS-01042.html",
+    "notes": "From the game's page on PSX Datacenter.",
+    "verified": false,
+    "recommended": false,
+    "lines": [
+      "80073BA4 03E7"
+    ]
+  }
+]

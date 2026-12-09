@@ -1,0 +1,31 @@
+[
+  {
+    "id": "ps1-slus-00879-psxdc-final-fantasy-vi-infinite-hp-all-positio",
+    "console": "ps1",
+    "kind": "gameshark",
+    "category": "cheat",
+    "name": "Final Fantasy VI: Infinite HP all positions in battle",
+    "title": "Final Fantasy Anthology - Final Fantasy V (USA)",
+    "serials": [
+      "SLUS-00879",
+      "SLUS-00900"
+    ],
+    "author": "PSX Datacenter",
+    "author_url": "https://psxdatacenter.com/",
+    "licence": "Not stated (the site: free to post elsewhere with credit)",
+    "homepage": "https://psxdatacenter.com/games/U/F/SLUS-00879.html",
+    "notes": "From the game's page on PSX Datacenter.",
+    "verified": false,
+    "recommended": false,
+    "lines": [
+      "D0170AF8 C700",
+      "80170AFC 0007",
+      "D0170AF8 C700",
+      "80170AFE 2E21",
+      "D0170AF8 C700",
+      "80170B04 004C",
+      "D0170AF8 C700",
+      "80170B06 1420"
+    ]
+  }
+]

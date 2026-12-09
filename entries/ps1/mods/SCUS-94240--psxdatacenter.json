@@ -1,0 +1,23 @@
+[
+  {
+    "id": "ps1-scus-94240-psxdc-invincibility",
+    "console": "ps1",
+    "kind": "gameshark",
+    "category": "cheat",
+    "name": "Invincibility",
+    "title": "Syphon Filter (USA)",
+    "serials": [
+      "SCUS-94240"
+    ],
+    "author": "PSX Datacenter",
+    "author_url": "https://psxdatacenter.com/",
+    "licence": "Not stated (the site: free to post elsewhere with credit)",
+    "homepage": "https://psxdatacenter.com/games/U/S/SCUS-94240.html",
+    "notes": "From the game's page on PSX Datacenter.",
+    "verified": false,
+    "recommended": false,
+    "lines": [
+      "7012322E 0000"
+    ]
+  }
+]

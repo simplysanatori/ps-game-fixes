@@ -1,0 +1,48 @@
+[
+  {
+    "id": "ps1-slus-01040-psxdc-infinite-hp",
+    "console": "ps1",
+    "kind": "gameshark",
+    "category": "cheat",
+    "name": "Infinite HP",
+    "title": "Vagrant Story (USA, Canada)",
+    "serials": [
+      "SLUS-01040",
+      "SLUS-90075"
+    ],
+    "author": "PSX Datacenter",
+    "author_url": "https://psxdatacenter.com/",
+    "licence": "Not stated (the site: free to post elsewhere with credit)",
+    "homepage": "https://psxdatacenter.com/games/U/V/SLUS-01040.html",
+    "notes": "From the game's page on PSX Datacenter.",
+    "verified": false,
+    "recommended": false,
+    "lines": [
+      "8011FA5A 03E7",
+      "8011FA58 03E7"
+    ]
+  },
+  {
+    "id": "ps1-slus-01040-psxdc-infinite-mp",
+    "console": "ps1",
+    "kind": "gameshark",
+    "category": "cheat",
+    "name": "Infinite MP",
+    "title": "Vagrant Story (USA, Canada)",
+    "serials": [
+      "SLUS-01040",
+      "SLUS-90075"
+    ],
+    "author": "PSX Datacenter",
+    "author_url": "https://psxdatacenter.com/",
+    "licence": "Not stated (the site: free to post elsewhere with credit)",
+    "homepage": "https://psxdatacenter.com/games/U/V/SLUS-01040.html",
+    "notes": "From the game's page on PSX Datacenter.",
+    "verified": false,
+    "recommended": false,
+    "lines": [
+      "8011FA5C 03E7",
+      "8011FA5E 03E7"
+    ]
+  }
+]

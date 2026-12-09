@@ -1,0 +1,218 @@
+[
+  {
+    "id": "ps1-slus-01251-psxdc-infinite-hp-in-battle-character-1",
+    "console": "ps1",
+    "kind": "gameshark",
+    "category": "cheat",
+    "name": "Infinite HP in battle Character 1",
+    "title": "Final Fantasy IX (USA, Canada) (Disc 1)",
+    "serials": [
+      "SLUS-01251",
+      "SLUS-01295",
+      "SLUS-01296",
+      "SLUS-01297"
+    ],
+    "author": "PSX Datacenter",
+    "author_url": "https://psxdatacenter.com/",
+    "licence": "Not stated (the site: free to post elsewhere with credit)",
+    "homepage": "https://psxdatacenter.com/games/U/F/SLUS-01251.html",
+    "notes": "From the game's page on PSX Datacenter.",
+    "verified": false,
+    "recommended": false,
+    "lines": [
+      "D01044B8 0100",
+      "80108F24 270F",
+      "D01044B8 0100",
+      "80098668 270F"
+    ]
+  },
+  {
+    "id": "ps1-slus-01251-psxdc-infinite-mp-in-battle-character-1",
+    "console": "ps1",
+    "kind": "gameshark",
+    "category": "cheat",
+    "name": "Infinite MP in battle Character 1",
+    "title": "Final Fantasy IX (USA, Canada) (Disc 1)",
+    "serials": [
+      "SLUS-01251",
+      "SLUS-01295",
+      "SLUS-01296",
+      "SLUS-01297"
+    ],
+    "author": "PSX Datacenter",
+    "author_url": "https://psxdatacenter.com/",
+    "licence": "Not stated (the site: free to post elsewhere with credit)",
+    "homepage": "https://psxdatacenter.com/games/U/F/SLUS-01251.html",
+    "notes": "From the game's page on PSX Datacenter.",
+    "verified": false,
+    "recommended": false,
+    "lines": [
+      "D01044B8 0100",
+      "80108F26 270F",
+      "D01044B8 0100",
+      "8009866E 270F"
+    ]
+  },
+  {
+    "id": "ps1-slus-01251-psxdc-infinite-hp-in-battle-character-2",
+    "console": "ps1",
+    "kind": "gameshark",
+    "category": "cheat",
+    "name": "Infinite HP in battle Character 2",
+    "title": "Final Fantasy IX (USA, Canada) (Disc 1)",
+    "serials": [
+      "SLUS-01251",
+      "SLUS-01295",
+      "SLUS-01296",
+      "SLUS-01297"
+    ],
+    "author": "PSX Datacenter",
+    "author_url": "https://psxdatacenter.com/",
+    "licence": "Not stated (the site: free to post elsewhere with credit)",
+    "homepage": "https://psxdatacenter.com/games/U/F/SLUS-01251.html",
+    "notes": "From the game's page on PSX Datacenter.",
+    "verified": false,
+    "recommended": false,
+    "lines": [
+      "D01044B8 0100",
+      "80108FF4 270F",
+      "D01044B8 0100",
+      "80098B10 270F"
+    ]
+  },
+  {
+    "id": "ps1-slus-01251-psxdc-infinite-mp-in-battle-character-2",
+    "console": "ps1",
+    "kind": "gameshark",
+    "category": "cheat",
+    "name": "Infinite MP in battle Character 2",
+    "title": "Final Fantasy IX (USA, Canada) (Disc 1)",
+    "serials": [
+      "SLUS-01251",
+      "SLUS-01295",
+      "SLUS-01296",
+      "SLUS-01297"
+    ],
+    "author": "PSX Datacenter",
+    "author_url": "https://psxdatacenter.com/",
+    "licence": "Not stated (the site: free to post elsewhere with credit)",
+    "homepage": "https://psxdatacenter.com/games/U/F/SLUS-01251.html",
+    "notes": "From the game's page on PSX Datacenter.",
+    "verified": false,
+    "recommended": false,
+    "lines": [
+      "D01044B8 0100",
+      "80108FF6 270F",
+      "D01044B8 0100",
+      "80098B16 270F"
+    ]
+  },
+  {
+    "id": "ps1-slus-01251-psxdc-infinite-hp-in-battle-character-3",
+    "console": "ps1",
+    "kind": "gameshark",
+    "category": "cheat",
+    "name": "Infinite HP in battle Character 3",
+    "title": "Final Fantasy IX (USA, Canada) (Disc 1)",
+    "serials": [
+      "SLUS-01251",
+      "SLUS-01295",
+      "SLUS-01296",
+      "SLUS-01297"
+    ],
+    "author": "PSX Datacenter",
+    "author_url": "https://psxdatacenter.com/",
+    "licence": "Not stated (the site: free to post elsewhere with credit)",
+    "homepage": "https://psxdatacenter.com/games/U/F/SLUS-01251.html",
+    "notes": "From the game's page on PSX Datacenter.",
+    "verified": false,
+    "recommended": false,
+    "lines": [
+      "D01044B8 0100",
+      "801090C4 270F",
+      "D01044B8 0100",
+      "80098FB8 270F"
+    ]
+  },
+  {
+    "id": "ps1-slus-01251-psxdc-infinite-mp-in-battle-character-3",
+    "console": "ps1",
+    "kind": "gameshark",
+    "category": "cheat",
+    "name": "Infinite MP in battle Character 3",
+    "title": "Final Fantasy IX (USA, Canada) (Disc 1)",
+    "serials": [
+      "SLUS-01251",
+      "SLUS-01295",
+      "SLUS-01296",
+      "SLUS-01297"
+    ],
+    "author": "PSX Datacenter",
+    "author_url": "https://psxdatacenter.com/",
+    "licence": "Not stated (the site: free to post elsewhere with credit)",
+    "homepage": "https://psxdatacenter.com/games/U/F/SLUS-01251.html",
+    "notes": "From the game's page on PSX Datacenter.",
+    "verified": false,
+    "recommended": false,
+    "lines": [
+      "D01044B8 0100",
+      "801090C6 270F",
+      "D01044B8 0100",
+      "80098FBE 270F"
+    ]
+  },
+  {
+    "id": "ps1-slus-01251-psxdc-infinite-hp-in-battle-character-4",
+    "console": "ps1",
+    "kind": "gameshark",
+    "category": "cheat",
+    "name": "Infinite HP in battle Character 4",
+    "title": "Final Fantasy IX (USA, Canada) (Disc 1)",
+    "serials": [
+      "SLUS-01251",
+      "SLUS-01295",
+      "SLUS-01296",
+      "SLUS-01297"
+    ],
+    "author": "PSX Datacenter",
+    "author_url": "https://psxdatacenter.com/",
+    "licence": "Not stated (the site: free to post elsewhere with credit)",
+    "homepage": "https://psxdatacenter.com/games/U/F/SLUS-01251.html",
+    "notes": "From the game's page on PSX Datacenter.",
+    "verified": false,
+    "recommended": false,
+    "lines": [
+      "D01044B8 0100",
+      "80109194 270F",
+      "D01044B8 0100",
+      "80099460 270F"
+    ]
+  },
+  {
+    "id": "ps1-slus-01251-psxdc-infinite-mp-in-battle-character-4",
+    "console": "ps1",
+    "kind": "gameshark",
+    "category": "cheat",
+    "name": "Infinite MP in battle Character 4",
+    "title": "Final Fantasy IX (USA, Canada) (Disc 1)",
+    "serials": [
+      "SLUS-01251",
+      "SLUS-01295",
+      "SLUS-01296",
+      "SLUS-01297"
+    ],
+    "author": "PSX Datacenter",
+    "author_url": "https://psxdatacenter.com/",
+    "licence": "Not stated (the site: free to post elsewhere with credit)",
+    "homepage": "https://psxdatacenter.com/games/U/F/SLUS-01251.html",
+    "notes": "From the game's page on PSX Datacenter.",
+    "verified": false,
+    "recommended": false,
+    "lines": [
+      "D01044B8 0100",
+      "80109196 270F",
+      "D01044B8 0100",
+      "80099466 270F"
+    ]
+  }
+]

@@ -1,0 +1,49 @@
+[
+  {
+    "id": "ps1-scus-94455-psxdc-simulation-disc-a-ton-of-cash",
+    "console": "ps1",
+    "kind": "gameshark",
+    "category": "cheat",
+    "name": "Simulation Disc: A Ton Of Cash",
+    "title": "Gran Turismo 2 (USA) (Arcade Mode)",
+    "serials": [
+      "SCUS-94455",
+      "SCUS-94488"
+    ],
+    "author": "PSX Datacenter",
+    "author_url": "https://psxdatacenter.com/",
+    "licence": "Not stated (the site: free to post elsewhere with credit)",
+    "homepage": "https://psxdatacenter.com/games/U/G/SCUS-94455.html",
+    "notes": "From the game's page on PSX Datacenter.",
+    "verified": false,
+    "recommended": false,
+    "lines": [
+      "801D0FC8 E0FF",
+      "801D0FCA 05F5"
+    ]
+  },
+  {
+    "id": "ps1-scus-94455-psxdc-both-discs-quick-win",
+    "console": "ps1",
+    "kind": "gameshark",
+    "category": "cheat",
+    "name": "Both Discs: Quick Win",
+    "title": "Gran Turismo 2 (USA) (Arcade Mode)",
+    "serials": [
+      "SCUS-94455",
+      "SCUS-94488"
+    ],
+    "author": "PSX Datacenter",
+    "author_url": "https://psxdatacenter.com/",
+    "licence": "Not stated (the site: free to post elsewhere with credit)",
+    "homepage": "https://psxdatacenter.com/games/U/G/SCUS-94455.html",
+    "notes": "From the game's page on PSX Datacenter.",
+    "verified": false,
+    "recommended": false,
+    "lines": [
+      "D00A99AC 0000",
+      "800A99AC 0002",
+      "801D52CA 0200"
+    ]
+  }
+]

@@ -1,0 +1,24 @@
+[
+  {
+    "id": "ps1-slus-00515-psxdc-infinite-lives-bpc",
+    "console": "ps1",
+    "kind": "gameshark",
+    "category": "cheat",
+    "name": "Infinite Lives (BPC)",
+    "title": "Lost World, The - Jurassic Park (USA)",
+    "serials": [
+      "SLUS-00515"
+    ],
+    "author": "PSX Datacenter",
+    "author_url": "https://psxdatacenter.com/",
+    "licence": "Not stated (the site: free to post elsewhere with credit)",
+    "homepage": "https://psxdatacenter.com/games/U/T/SLUS-00515.html",
+    "notes": "From the game's page on PSX Datacenter.",
+    "verified": false,
+    "recommended": false,
+    "lines": [
+      "80015FE4 0000",
+      "80015FE6 0000"
+    ]
+  }
+]

@@ -10,9 +10,10 @@ Good patches, fixes and texture packs keep getting lost. Forums go down, links d
 
 ## What is here
 
-- 149 entries in [catalog/mods.json](catalog/mods.json): 47 widescreen, 39 frame rate, 30 graphics, 23 fan translations, 9 region fixes, 1 gameplay
+- 217 entries in [catalog/mods.json](catalog/mods.json): 68 cheats, 47 widescreen, 39 frame rate, 30 graphics, 23 fan translations, 9 region fixes, 1 gameplay
 - 21 texture packs in [catalog/textures.json](catalog/textures.json): 18 PS2, 3 PSP
 - 5 cheat collections in [catalog/cheats.json](catalog/cheats.json)
+- PS1 cheats from [PSX Datacenter](https://psxdatacenter.com/) for 31 games, each linked to its page. Codes DuckStation already has are left out.
 - Our own fixes, one folder per game under `games/` (none yet)
 
 Nothing is rehosted. Texture packs, translations and mods are downloaded from where their authors keep them.

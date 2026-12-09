@@ -1,0 +1,140 @@
+[
+  {
+    "id": "ps1-slus-01041-psxdc-in-battle-infinite-health-character-1-gs",
+    "console": "ps1",
+    "kind": "gameshark",
+    "category": "cheat",
+    "name": "In Battle: Infinite Health-Character 1 (GS 2.2 Or Higher Needed!)",
+    "title": "Chrono Cross (USA, Canada) (Disc 1)",
+    "serials": [
+      "SLUS-01041",
+      "SLUS-01080"
+    ],
+    "author": "PSX Datacenter",
+    "author_url": "https://psxdatacenter.com/",
+    "licence": "Not stated (the site: free to post elsewhere with credit)",
+    "homepage": "https://psxdatacenter.com/games/U/C/SLUS-01041.html",
+    "notes": "From the game's page on PSX Datacenter.",
+    "verified": false,
+    "recommended": false,
+    "lines": [
+      "D10DB568 2C03",
+      "800DB130 03E7"
+    ]
+  },
+  {
+    "id": "ps1-slus-01041-psxdc-in-battle-infinite-health-character-2-gs",
+    "console": "ps1",
+    "kind": "gameshark",
+    "category": "cheat",
+    "name": "In Battle: Infinite Health-Character 2 (GS 2.2 Or Higher Needed!)",
+    "title": "Chrono Cross (USA, Canada) (Disc 1)",
+    "serials": [
+      "SLUS-01041",
+      "SLUS-01080"
+    ],
+    "author": "PSX Datacenter",
+    "author_url": "https://psxdatacenter.com/",
+    "licence": "Not stated (the site: free to post elsewhere with credit)",
+    "homepage": "https://psxdatacenter.com/games/U/C/SLUS-01041.html",
+    "notes": "From the game's page on PSX Datacenter.",
+    "verified": false,
+    "recommended": false,
+    "lines": [
+      "D10DB568 2C03",
+      "800DB568 03E7"
+    ]
+  },
+  {
+    "id": "ps1-slus-01041-psxdc-in-battle-infinite-health-character-3-gs",
+    "console": "ps1",
+    "kind": "gameshark",
+    "category": "cheat",
+    "name": "In Battle: Infinite Health-Character 3 (GS 2.2 Or Higher Needed!)",
+    "title": "Chrono Cross (USA, Canada) (Disc 1)",
+    "serials": [
+      "SLUS-01041",
+      "SLUS-01080"
+    ],
+    "author": "PSX Datacenter",
+    "author_url": "https://psxdatacenter.com/",
+    "licence": "Not stated (the site: free to post elsewhere with credit)",
+    "homepage": "https://psxdatacenter.com/games/U/C/SLUS-01041.html",
+    "notes": "From the game's page on PSX Datacenter.",
+    "verified": false,
+    "recommended": false,
+    "lines": [
+      "D10DB568 2C03",
+      "800DB9A0 03E7"
+    ]
+  },
+  {
+    "id": "ps1-slus-01041-psxdc-in-battle-alternate-infinite-health-powe",
+    "console": "ps1",
+    "kind": "gameshark",
+    "category": "cheat",
+    "name": "In Battle: Alternate infinite Health power Character 1",
+    "title": "Chrono Cross (USA, Canada) (Disc 1)",
+    "serials": [
+      "SLUS-01041",
+      "SLUS-01080"
+    ],
+    "author": "PSX Datacenter",
+    "author_url": "https://psxdatacenter.com/",
+    "licence": "Not stated (the site: free to post elsewhere with credit)",
+    "homepage": "https://psxdatacenter.com/games/U/C/SLUS-01041.html",
+    "notes": "From the game's page on PSX Datacenter.",
+    "verified": false,
+    "recommended": false,
+    "lines": [
+      "D00DAF18 0001",
+      "800DB130 03E7"
+    ]
+  },
+  {
+    "id": "ps1-slus-01041-psxdc-in-battle-alternate-infinite-health-powe-2",
+    "console": "ps1",
+    "kind": "gameshark",
+    "category": "cheat",
+    "name": "In Battle: Alternate infinite Health power Character 2",
+    "title": "Chrono Cross (USA, Canada) (Disc 1)",
+    "serials": [
+      "SLUS-01041",
+      "SLUS-01080"
+    ],
+    "author": "PSX Datacenter",
+    "author_url": "https://psxdatacenter.com/",
+    "licence": "Not stated (the site: free to post elsewhere with credit)",
+    "homepage": "https://psxdatacenter.com/games/U/C/SLUS-01041.html",
+    "notes": "From the game's page on PSX Datacenter.",
+    "verified": false,
+    "recommended": false,
+    "lines": [
+      "D00DAF18 0001",
+      "800DB568 03E7"
+    ]
+  },
+  {
+    "id": "ps1-slus-01041-psxdc-in-battle-alternate-infinite-health-powe-3",
+    "console": "ps1",
+    "kind": "gameshark",
+    "category": "cheat",
+    "name": "In Battle: Alternate infinite Health power Character 3",
+    "title": "Chrono Cross (USA, Canada) (Disc 1)",
+    "serials": [
+      "SLUS-01041",
+      "SLUS-01080"
+    ],
+    "author": "PSX Datacenter",
+    "author_url": "https://psxdatacenter.com/",
+    "licence": "Not stated (the site: free to post elsewhere with credit)",
+    "homepage": "https://psxdatacenter.com/games/U/C/SLUS-01041.html",
+    "notes": "From the game's page on PSX Datacenter.",
+    "verified": false,
+    "recommended": false,
+    "lines": [
+      "D00DAF18 0001",
+      "800DB9A0 03E7"
+    ]
+  }
+]

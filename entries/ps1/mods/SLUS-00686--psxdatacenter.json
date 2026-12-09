@@ -1,0 +1,27 @@
+[
+  {
+    "id": "ps1-slus-00686-psxdc-all-weapons-ammo",
+    "console": "ps1",
+    "kind": "gameshark",
+    "category": "cheat",
+    "name": "All Weapons & Ammo",
+    "title": "Uprising X (USA)",
+    "serials": [
+      "SLUS-00686"
+    ],
+    "author": "PSX Datacenter",
+    "author_url": "https://psxdatacenter.com/",
+    "licence": "Not stated (the site: free to post elsewhere with credit)",
+    "homepage": "https://psxdatacenter.com/games/U/U/SLUS-00686.html",
+    "notes": "From the game's page on PSX Datacenter.",
+    "verified": false,
+    "recommended": false,
+    "lines": [
+      "801907F6 0063",
+      "801907F8 0063",
+      "801907FA 0063",
+      "801907FC 0063",
+      "801907FE 0063"
+    ]
+  }
+]

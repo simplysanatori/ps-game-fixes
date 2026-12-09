@@ -1,0 +1,68 @@
+[
+  {
+    "id": "ps1-slus-00553-psxdc-unlimited-health",
+    "console": "ps1",
+    "kind": "gameshark",
+    "category": "cheat",
+    "name": "Unlimited Health",
+    "title": "Alundra (USA)",
+    "serials": [
+      "SLUS-00553"
+    ],
+    "author": "PSX Datacenter",
+    "author_url": "https://psxdatacenter.com/",
+    "licence": "Not stated (the site: free to post elsewhere with credit)",
+    "homepage": "https://psxdatacenter.com/games/U/A/SLUS-00553.html",
+    "notes": "From the game's page on PSX Datacenter.",
+    "verified": false,
+    "recommended": false,
+    "lines": [
+      "3012708C 0032",
+      "30127090 0032"
+    ]
+  },
+  {
+    "id": "ps1-slus-00553-psxdc-unlimited-money",
+    "console": "ps1",
+    "kind": "gameshark",
+    "category": "cheat",
+    "name": "Unlimited money",
+    "title": "Alundra (USA)",
+    "serials": [
+      "SLUS-00553"
+    ],
+    "author": "PSX Datacenter",
+    "author_url": "https://psxdatacenter.com/",
+    "licence": "Not stated (the site: free to post elsewhere with credit)",
+    "homepage": "https://psxdatacenter.com/games/U/A/SLUS-00553.html",
+    "notes": "From the game's page on PSX Datacenter.",
+    "verified": false,
+    "recommended": false,
+    "lines": [
+      "D21EAB7C 00FF",
+      "801EAB7C 270F"
+    ]
+  },
+  {
+    "id": "ps1-slus-00553-psxdc-unlimited-magic",
+    "console": "ps1",
+    "kind": "gameshark",
+    "category": "cheat",
+    "name": "Unlimited magic",
+    "title": "Alundra (USA)",
+    "serials": [
+      "SLUS-00553"
+    ],
+    "author": "PSX Datacenter",
+    "author_url": "https://psxdatacenter.com/",
+    "licence": "Not stated (the site: free to post elsewhere with credit)",
+    "homepage": "https://psxdatacenter.com/games/U/A/SLUS-00553.html",
+    "notes": "From the game's page on PSX Datacenter.",
+    "verified": false,
+    "recommended": false,
+    "lines": [
+      "301EAB78 0004",
+      "301EAB7A 0004"
+    ]
+  }
+]

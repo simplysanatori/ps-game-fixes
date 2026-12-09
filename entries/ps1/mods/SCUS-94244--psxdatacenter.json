@@ -1,0 +1,96 @@
+[
+  {
+    "id": "ps1-scus-94244-psxdc-99-lives",
+    "console": "ps1",
+    "kind": "gameshark",
+    "category": "cheat",
+    "name": "99 Lives",
+    "title": "Crash Bandicoot - Warped (USA)",
+    "serials": [
+      "SCUS-94244"
+    ],
+    "author": "PSX Datacenter",
+    "author_url": "https://psxdatacenter.com/",
+    "licence": "Not stated (the site: free to post elsewhere with credit)",
+    "homepage": "https://psxdatacenter.com/games/U/C/SCUS-94244.html",
+    "notes": "From the game's page on PSX Datacenter.",
+    "verified": false,
+    "recommended": false,
+    "lines": [
+      "D005BEEC F64C",
+      "800B5D4C 6300",
+      "D005BEEC F64C",
+      "80068F58 6300"
+    ]
+  },
+  {
+    "id": "ps1-scus-94244-psxdc-have-all-gems",
+    "console": "ps1",
+    "kind": "gameshark",
+    "category": "cheat",
+    "name": "Have All Gems",
+    "title": "Crash Bandicoot - Warped (USA)",
+    "serials": [
+      "SCUS-94244"
+    ],
+    "author": "PSX Datacenter",
+    "author_url": "https://psxdatacenter.com/",
+    "licence": "Not stated (the site: free to post elsewhere with credit)",
+    "homepage": "https://psxdatacenter.com/games/U/C/SCUS-94244.html",
+    "notes": "From the game's page on PSX Datacenter.",
+    "verified": false,
+    "recommended": false,
+    "lines": [
+      "80068FB0 FFFF",
+      "80068FB2 FFFF",
+      "80068FB4 FFFF",
+      "80068FB6 FF00"
+    ]
+  },
+  {
+    "id": "ps1-scus-94244-psxdc-have-all-sapphires",
+    "console": "ps1",
+    "kind": "gameshark",
+    "category": "cheat",
+    "name": "Have All Sapphires",
+    "title": "Crash Bandicoot - Warped (USA)",
+    "serials": [
+      "SCUS-94244"
+    ],
+    "author": "PSX Datacenter",
+    "author_url": "https://psxdatacenter.com/",
+    "licence": "Not stated (the site: free to post elsewhere with credit)",
+    "homepage": "https://psxdatacenter.com/games/U/C/SCUS-94244.html",
+    "notes": "From the game's page on PSX Datacenter.",
+    "verified": false,
+    "recommended": false,
+    "lines": [
+      "800691B4 FFFF",
+      "800691B6 FFFF",
+      "800691B8 FFFF"
+    ]
+  },
+  {
+    "id": "ps1-scus-94244-psxdc-have-all-crystals",
+    "console": "ps1",
+    "kind": "gameshark",
+    "category": "cheat",
+    "name": "Have All Crystals",
+    "title": "Crash Bandicoot - Warped (USA)",
+    "serials": [
+      "SCUS-94244"
+    ],
+    "author": "PSX Datacenter",
+    "author_url": "https://psxdatacenter.com/",
+    "licence": "Not stated (the site: free to post elsewhere with credit)",
+    "homepage": "https://psxdatacenter.com/games/U/C/SCUS-94244.html",
+    "notes": "From the game's page on PSX Datacenter.",
+    "verified": false,
+    "recommended": false,
+    "lines": [
+      "8006912C FFFF",
+      "8006912E FFFF",
+      "80069130 FFFF"
+    ]
+  }
+]

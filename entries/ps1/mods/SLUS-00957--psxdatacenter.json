@@ -1,0 +1,46 @@
+[
+  {
+    "id": "ps1-slus-00957-psxdc-vs-target-all-levels-open-complete",
+    "console": "ps1",
+    "kind": "gameshark",
+    "category": "cheat",
+    "name": "Vs.Target All Levels Open & Complete",
+    "title": "Metal Gear Solid - VR Missions (USA)",
+    "serials": [
+      "SLUS-00957"
+    ],
+    "author": "PSX Datacenter",
+    "author_url": "https://psxdatacenter.com/",
+    "licence": "Not stated (the site: free to post elsewhere with credit)",
+    "homepage": "https://psxdatacenter.com/games/U/M/SLUS-00957.html",
+    "notes": "From the game's page on PSX Datacenter.",
+    "verified": false,
+    "recommended": false,
+    "lines": [
+      "800E54C0 FFFF",
+      "800E54C2 FFFF"
+    ]
+  },
+  {
+    "id": "ps1-slus-00957-psxdc-vs-enemy-all-levels-open-complete",
+    "console": "ps1",
+    "kind": "gameshark",
+    "category": "cheat",
+    "name": "Vs.Enemy All Levels Open & Complete",
+    "title": "Metal Gear Solid - VR Missions (USA)",
+    "serials": [
+      "SLUS-00957"
+    ],
+    "author": "PSX Datacenter",
+    "author_url": "https://psxdatacenter.com/",
+    "licence": "Not stated (the site: free to post elsewhere with credit)",
+    "homepage": "https://psxdatacenter.com/games/U/M/SLUS-00957.html",
+    "notes": "From the game's page on PSX Datacenter.",
+    "verified": false,
+    "recommended": false,
+    "lines": [
+      "800E54A8 FFFF",
+      "800E54AA FFFF"
+    ]
+  }
+]

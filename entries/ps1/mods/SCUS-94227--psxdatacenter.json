@@ -1,0 +1,24 @@
+[
+  {
+    "id": "ps1-scus-94227-psxdc-infinite-lives",
+    "console": "ps1",
+    "kind": "gameshark",
+    "category": "cheat",
+    "name": "Infinite lives",
+    "title": "MediEvil (USA)",
+    "serials": [
+      "SCUS-94227"
+    ],
+    "author": "PSX Datacenter",
+    "author_url": "https://psxdatacenter.com/",
+    "licence": "Not stated (the site: free to post elsewhere with credit)",
+    "homepage": "https://psxdatacenter.com/games/U/M/SCUS-94227.html",
+    "notes": "From the game's page on PSX Datacenter.",
+    "verified": false,
+    "recommended": false,
+    "lines": [
+      "D00F8178 0000",
+      "800F8178 012C"
+    ]
+  }
+]

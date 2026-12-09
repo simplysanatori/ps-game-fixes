@@ -1,0 +1,49 @@
+[
+  {
+    "id": "ps1-scus-94154-psxdc-have-all-silver-and-colored-gems",
+    "console": "ps1",
+    "kind": "gameshark",
+    "category": "cheat",
+    "name": "Have All Silver and Colored Gems",
+    "title": "Crash Bandicoot 2 - Cortex Strikes Back (USA)",
+    "serials": [
+      "SCUS-94154"
+    ],
+    "author": "PSX Datacenter",
+    "author_url": "https://psxdatacenter.com/",
+    "licence": "Not stated (the site: free to post elsewhere with credit)",
+    "homepage": "https://psxdatacenter.com/games/U/C/SCUS-94154.html",
+    "notes": "From the game's page on PSX Datacenter.",
+    "verified": false,
+    "recommended": false,
+    "lines": [
+      "8006CC28 FFFF",
+      "8006CC2A FFFF",
+      "8006CC2C FFFF",
+      "8006CC2E FFFF"
+    ]
+  },
+  {
+    "id": "ps1-scus-94154-psxdc-have-all-crystals",
+    "console": "ps1",
+    "kind": "gameshark",
+    "category": "cheat",
+    "name": "Have All Crystals",
+    "title": "Crash Bandicoot 2 - Cortex Strikes Back (USA)",
+    "serials": [
+      "SCUS-94154"
+    ],
+    "author": "PSX Datacenter",
+    "author_url": "https://psxdatacenter.com/",
+    "licence": "Not stated (the site: free to post elsewhere with credit)",
+    "homepage": "https://psxdatacenter.com/games/U/C/SCUS-94154.html",
+    "notes": "From the game's page on PSX Datacenter.",
+    "verified": false,
+    "recommended": false,
+    "lines": [
+      "8006CDA4 FFFF",
+      "8006CDA6 FFFF",
+      "8006CDA8 FFFF"
+    ]
+  }
+]

@@ -1,0 +1,24 @@
+[
+  {
+    "id": "ps1-slus-00748-psxdc-infinite-health-claire",
+    "console": "ps1",
+    "kind": "gameshark",
+    "category": "cheat",
+    "name": "Infinite Health Claire",
+    "title": "Resident Evil 2 - Dual Shock Ver. (USA) (Disc 1)",
+    "serials": [
+      "SLUS-00748",
+      "SLUS-00756"
+    ],
+    "author": "PSX Datacenter",
+    "author_url": "https://psxdatacenter.com/",
+    "licence": "Not stated (the site: free to post elsewhere with credit)",
+    "homepage": "https://psxdatacenter.com/games/U/R/SLUS-00748.html",
+    "notes": "From the game's page on PSX Datacenter.",
+    "verified": false,
+    "recommended": false,
+    "lines": [
+      "800CFD06 00C8"
+    ]
+  }
+]

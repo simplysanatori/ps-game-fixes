@@ -1,0 +1,112 @@
+[
+  {
+    "id": "ps1-scus-94221-psxdc-infinite-hp-character-1",
+    "console": "ps1",
+    "kind": "gameshark",
+    "category": "cheat",
+    "name": "Infinite HP character 1",
+    "title": "Final Fantasy Tactics (USA)",
+    "serials": [
+      "SCUS-94221"
+    ],
+    "author": "PSX Datacenter",
+    "author_url": "https://psxdatacenter.com/",
+    "licence": "Not stated (the site: free to post elsewhere with credit)",
+    "homepage": "https://psxdatacenter.com/games/U/F/SCUS-94221.html",
+    "notes": "From the game's page on PSX Datacenter.",
+    "verified": false,
+    "recommended": false,
+    "lines": [
+      "801924F4 03E7",
+      "801924F6 03E7"
+    ]
+  },
+  {
+    "id": "ps1-scus-94221-psxdc-infinite-hp-character-2",
+    "console": "ps1",
+    "kind": "gameshark",
+    "category": "cheat",
+    "name": "Infinite HP character 2",
+    "title": "Final Fantasy Tactics (USA)",
+    "serials": [
+      "SCUS-94221"
+    ],
+    "author": "PSX Datacenter",
+    "author_url": "https://psxdatacenter.com/",
+    "licence": "Not stated (the site: free to post elsewhere with credit)",
+    "homepage": "https://psxdatacenter.com/games/U/F/SCUS-94221.html",
+    "notes": "From the game's page on PSX Datacenter.",
+    "verified": false,
+    "recommended": false,
+    "lines": [
+      "801926B4 03E7",
+      "801926B6 03E7"
+    ]
+  },
+  {
+    "id": "ps1-scus-94221-psxdc-infinite-hp-character-3",
+    "console": "ps1",
+    "kind": "gameshark",
+    "category": "cheat",
+    "name": "Infinite HP character 3",
+    "title": "Final Fantasy Tactics (USA)",
+    "serials": [
+      "SCUS-94221"
+    ],
+    "author": "PSX Datacenter",
+    "author_url": "https://psxdatacenter.com/",
+    "licence": "Not stated (the site: free to post elsewhere with credit)",
+    "homepage": "https://psxdatacenter.com/games/U/F/SCUS-94221.html",
+    "notes": "From the game's page on PSX Datacenter.",
+    "verified": false,
+    "recommended": false,
+    "lines": [
+      "80192874 03E7",
+      "80192876 03E7"
+    ]
+  },
+  {
+    "id": "ps1-scus-94221-psxdc-infinite-hp-character-4",
+    "console": "ps1",
+    "kind": "gameshark",
+    "category": "cheat",
+    "name": "Infinite HP character 4",
+    "title": "Final Fantasy Tactics (USA)",
+    "serials": [
+      "SCUS-94221"
+    ],
+    "author": "PSX Datacenter",
+    "author_url": "https://psxdatacenter.com/",
+    "licence": "Not stated (the site: free to post elsewhere with credit)",
+    "homepage": "https://psxdatacenter.com/games/U/F/SCUS-94221.html",
+    "notes": "From the game's page on PSX Datacenter.",
+    "verified": false,
+    "recommended": false,
+    "lines": [
+      "80192A34 03E7",
+      "80192A36 03E7"
+    ]
+  },
+  {
+    "id": "ps1-scus-94221-psxdc-infinite-hp-character-5",
+    "console": "ps1",
+    "kind": "gameshark",
+    "category": "cheat",
+    "name": "Infinite HP character 5",
+    "title": "Final Fantasy Tactics (USA)",
+    "serials": [
+      "SCUS-94221"
+    ],
+    "author": "PSX Datacenter",
+    "author_url": "https://psxdatacenter.com/",
+    "licence": "Not stated (the site: free to post elsewhere with credit)",
+    "homepage": "https://psxdatacenter.com/games/U/F/SCUS-94221.html",
+    "notes": "From the game's page on PSX Datacenter.",
+    "verified": false,
+    "recommended": false,
+    "lines": [
+      "80192BF4 03E7",
+      "80192BF6 03E7"
+    ]
+  }
+]

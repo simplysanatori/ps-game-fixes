@@ -1,0 +1,25 @@
+[
+  {
+    "id": "ps1-slus-01059-psxdc-unlock-hidden-characters-gallery-options",
+    "console": "ps1",
+    "kind": "gameshark",
+    "category": "cheat",
+    "name": "Unlock Hidden Characters & Gallery Options",
+    "title": "Marvel vs. Capcom - Clash of Super Heroes (USA)",
+    "serials": [
+      "SLUS-01059"
+    ],
+    "author": "PSX Datacenter",
+    "author_url": "https://psxdatacenter.com/",
+    "licence": "Not stated (the site: free to post elsewhere with credit)",
+    "homepage": "https://psxdatacenter.com/games/U/M/SLUS-01059.html",
+    "notes": "From the game's page on PSX Datacenter.",
+    "verified": false,
+    "recommended": false,
+    "lines": [
+      "8007B72C FFFF",
+      "8007B72E FFFF",
+      "8007B730 FFFF"
+    ]
+  }
+]

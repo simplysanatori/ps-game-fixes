@@ -1,0 +1,102 @@
+[
+  {
+    "id": "ps1-slus-01156-psxdc-in-battle-infinite-hp-position-1-front",
+    "console": "ps1",
+    "kind": "gameshark",
+    "category": "cheat",
+    "name": "In Battle Infinite Hp (Position 1-Front)",
+    "title": "Valkyrie Profile (USA) (Disc 1)",
+    "serials": [
+      "SLUS-01156",
+      "SLUS-01179"
+    ],
+    "author": "PSX Datacenter",
+    "author_url": "https://psxdatacenter.com/",
+    "licence": "Not stated (the site: free to post elsewhere with credit)",
+    "homepage": "https://psxdatacenter.com/games/U/V/SLUS-01156.html",
+    "notes": "From the game's page on PSX Datacenter.",
+    "verified": false,
+    "recommended": false,
+    "lines": [
+      "D00EDD70 FE9C",
+      "800EDD74 E0FF",
+      "D00EDD70 FE9C",
+      "800EDD76 05F5"
+    ]
+  },
+  {
+    "id": "ps1-slus-01156-psxdc-in-battle-infinite-hp-position-2-top",
+    "console": "ps1",
+    "kind": "gameshark",
+    "category": "cheat",
+    "name": "In Battle Infinite Hp (Position 2-Top)",
+    "title": "Valkyrie Profile (USA) (Disc 1)",
+    "serials": [
+      "SLUS-01156",
+      "SLUS-01179"
+    ],
+    "author": "PSX Datacenter",
+    "author_url": "https://psxdatacenter.com/",
+    "licence": "Not stated (the site: free to post elsewhere with credit)",
+    "homepage": "https://psxdatacenter.com/games/U/V/SLUS-01156.html",
+    "notes": "From the game's page on PSX Datacenter.",
+    "verified": false,
+    "recommended": false,
+    "lines": [
+      "D00EE42C 09AC",
+      "800EE430 E0FF",
+      "D00EE42C 09AC",
+      "800EE432 05F5"
+    ]
+  },
+  {
+    "id": "ps1-slus-01156-psxdc-in-battle-infinite-hp-position-3-bottom",
+    "console": "ps1",
+    "kind": "gameshark",
+    "category": "cheat",
+    "name": "In Battle Infinite Hp (Position 3-Bottom)",
+    "title": "Valkyrie Profile (USA) (Disc 1)",
+    "serials": [
+      "SLUS-01156",
+      "SLUS-01179"
+    ],
+    "author": "PSX Datacenter",
+    "author_url": "https://psxdatacenter.com/",
+    "licence": "Not stated (the site: free to post elsewhere with credit)",
+    "homepage": "https://psxdatacenter.com/games/U/V/SLUS-01156.html",
+    "notes": "From the game's page on PSX Datacenter.",
+    "verified": false,
+    "recommended": false,
+    "lines": [
+      "D00EEAE8 0074",
+      "800EEAEC E0FF",
+      "D00EEAE8 0074",
+      "800EEAEE 05F5"
+    ]
+  },
+  {
+    "id": "ps1-slus-01156-psxdc-in-battle-infinite-hp-position-4-back",
+    "console": "ps1",
+    "kind": "gameshark",
+    "category": "cheat",
+    "name": "In Battle Infinite Hp (Position 4-Back)",
+    "title": "Valkyrie Profile (USA) (Disc 1)",
+    "serials": [
+      "SLUS-01156",
+      "SLUS-01179"
+    ],
+    "author": "PSX Datacenter",
+    "author_url": "https://psxdatacenter.com/",
+    "licence": "Not stated (the site: free to post elsewhere with credit)",
+    "homepage": "https://psxdatacenter.com/games/U/V/SLUS-01156.html",
+    "notes": "From the game's page on PSX Datacenter.",
+    "verified": false,
+    "recommended": false,
+    "lines": [
+      "D00EF1A4 0160",
+      "800EF1A8 E0FF",
+      "D00EF1A4 0160",
+      "800EF1AA 05F5"
+    ]
+  }
+]

@@ -1,0 +1,77 @@
+[
+  {
+    "id": "ps1-slus-00664-psxdc-in-battle-character-gear-codes-infinite-",
+    "console": "ps1",
+    "kind": "gameshark",
+    "category": "cheat",
+    "name": "In Battle: Character & Gear Codes: Infinite EP ALL",
+    "title": "Xenogears (USA) (Disc 1)",
+    "serials": [
+      "SLUS-00664",
+      "SLUS-00669"
+    ],
+    "author": "PSX Datacenter",
+    "author_url": "https://psxdatacenter.com/",
+    "licence": "Not stated (the site: free to post elsewhere with credit)",
+    "homepage": "https://psxdatacenter.com/games/U/X/SLUS-00664.html",
+    "notes": "From the game's page on PSX Datacenter.",
+    "verified": false,
+    "recommended": false,
+    "lines": [
+      "D008B416 A422",
+      "8008B416 2400"
+    ]
+  },
+  {
+    "id": "ps1-slus-00664-psxdc-in-battle-character-gear-codes-infinite--2",
+    "console": "ps1",
+    "kind": "gameshark",
+    "category": "cheat",
+    "name": "In Battle: Character & Gear Codes: Infinite Health ALL",
+    "title": "Xenogears (USA) (Disc 1)",
+    "serials": [
+      "SLUS-00664",
+      "SLUS-00669"
+    ],
+    "author": "PSX Datacenter",
+    "author_url": "https://psxdatacenter.com/",
+    "licence": "Not stated (the site: free to post elsewhere with credit)",
+    "homepage": "https://psxdatacenter.com/games/U/X/SLUS-00664.html",
+    "notes": "From the game's page on PSX Datacenter.",
+    "verified": false,
+    "recommended": false,
+    "lines": [
+      "D0085762 A420",
+      "80085762 2400",
+      "D00858AA AC22",
+      "800858AA 2400"
+    ]
+  },
+  {
+    "id": "ps1-slus-00664-psxdc-in-battle-character-gear-codes-infinite--3",
+    "console": "ps1",
+    "kind": "gameshark",
+    "category": "cheat",
+    "name": "In Battle: Character & Gear Codes: Infinite Fuel All Gears",
+    "title": "Xenogears (USA) (Disc 1)",
+    "serials": [
+      "SLUS-00664",
+      "SLUS-00669"
+    ],
+    "author": "PSX Datacenter",
+    "author_url": "https://psxdatacenter.com/",
+    "licence": "Not stated (the site: free to post elsewhere with credit)",
+    "homepage": "https://psxdatacenter.com/games/U/X/SLUS-00664.html",
+    "notes": "From the game's page on PSX Datacenter.",
+    "verified": false,
+    "recommended": false,
+    "lines": [
+      "D0083F56 A425",
+      "80083F56 2400",
+      "D00859FA A422",
+      "800859FA 2400",
+      "D008CF56 A422",
+      "8008CF56 2400"
+    ]
+  }
+]

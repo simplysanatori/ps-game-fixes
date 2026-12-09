@@ -1,0 +1,46 @@
+[
+  {
+    "id": "ps1-slus-00922-psxdc-enable-code",
+    "console": "ps1",
+    "kind": "gameshark",
+    "category": "cheat",
+    "name": "Enable code",
+    "title": "Dino Crisis (USA)",
+    "serials": [
+      "SLUS-00922"
+    ],
+    "author": "PSX Datacenter",
+    "author_url": "https://psxdatacenter.com/",
+    "licence": "Not stated (the site: free to post elsewhere with credit)",
+    "homepage": "https://psxdatacenter.com/games/U/D/SLUS-00922.html",
+    "notes": "From the game's page on PSX Datacenter.",
+    "verified": false,
+    "recommended": false,
+    "lines": [
+      "D0029588 0005",
+      "8002958A 1000"
+    ]
+  },
+  {
+    "id": "ps1-slus-00922-psxdc-enable-code-must-be-on-alternate-version",
+    "console": "ps1",
+    "kind": "gameshark",
+    "category": "cheat",
+    "name": "Enable Code (Must Be On-Alternate Version)",
+    "title": "Dino Crisis (USA)",
+    "serials": [
+      "SLUS-00922"
+    ],
+    "author": "PSX Datacenter",
+    "author_url": "https://psxdatacenter.com/",
+    "licence": "Not stated (the site: free to post elsewhere with credit)",
+    "homepage": "https://psxdatacenter.com/games/U/D/SLUS-00922.html",
+    "notes": "From the game's page on PSX Datacenter.",
+    "verified": false,
+    "recommended": false,
+    "lines": [
+      "D014957C 023A",
+      "8014957E 1000"
+    ]
+  }
+]

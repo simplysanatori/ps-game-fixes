@@ -1,0 +1,23 @@
+[
+  {
+    "id": "ps1-slus-00854-psxdc-infinite-hp",
+    "console": "ps1",
+    "kind": "gameshark",
+    "category": "cheat",
+    "name": "Infinite Hp",
+    "title": "Jade Cocoon - Story of the Tamamayu (USA)",
+    "serials": [
+      "SLUS-00854"
+    ],
+    "author": "PSX Datacenter",
+    "author_url": "https://psxdatacenter.com/",
+    "licence": "Not stated (the site: free to post elsewhere with credit)",
+    "homepage": "https://psxdatacenter.com/games/U/J/SLUS-00854.html",
+    "notes": "From the game's page on PSX Datacenter.",
+    "verified": false,
+    "recommended": false,
+    "lines": [
+      "8008BD40 0064"
+    ]
+  }
+]

@@ -1,0 +1,24 @@
+[
+  {
+    "id": "ps1-scus-94163-psxdc-in-battle-straight-to-level-99",
+    "console": "ps1",
+    "kind": "gameshark",
+    "category": "cheat",
+    "name": "In Battle: Straight To Level 99",
+    "title": "Final Fantasy VII (USA) (Disc 1)",
+    "serials": [
+      "SCUS-94163"
+    ],
+    "author": "PSX Datacenter",
+    "author_url": "https://psxdatacenter.com/",
+    "licence": "Not stated (the site: free to post elsewhere with credit)",
+    "homepage": "https://psxdatacenter.com/games/U/F/SCUS-94163.html",
+    "notes": "From the game's page on PSX Datacenter.",
+    "verified": false,
+    "recommended": false,
+    "lines": [
+      "801FFDD6 0100",
+      "8009D7DA 0100"
+    ]
+  }
+]

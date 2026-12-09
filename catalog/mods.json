@@ -131,6 +131,263 @@
    ]
   },
   {
+   "id": "ps1-scus-94154-psxdc-have-all-silver-and-colored-gems",
+   "console": "ps1",
+   "kind": "gameshark",
+   "category": "cheat",
+   "name": "Have All Silver and Colored Gems",
+   "title": "Crash Bandicoot 2 - Cortex Strikes Back (USA)",
+   "serials": [
+    "SCUS-94154"
+   ],
+   "author": "PSX Datacenter",
+   "author_url": "https://psxdatacenter.com/",
+   "licence": "Not stated (the site: free to post elsewhere with credit)",
+   "homepage": "https://psxdatacenter.com/games/U/C/SCUS-94154.html",
+   "notes": "From the game's page on PSX Datacenter.",
+   "verified": false,
+   "recommended": false,
+   "lines": [
+    "8006CC28 FFFF",
+    "8006CC2A FFFF",
+    "8006CC2C FFFF",
+    "8006CC2E FFFF"
+   ]
+  },
+  {
+   "id": "ps1-scus-94154-psxdc-have-all-crystals",
+   "console": "ps1",
+   "kind": "gameshark",
+   "category": "cheat",
+   "name": "Have All Crystals",
+   "title": "Crash Bandicoot 2 - Cortex Strikes Back (USA)",
+   "serials": [
+    "SCUS-94154"
+   ],
+   "author": "PSX Datacenter",
+   "author_url": "https://psxdatacenter.com/",
+   "licence": "Not stated (the site: free to post elsewhere with credit)",
+   "homepage": "https://psxdatacenter.com/games/U/C/SCUS-94154.html",
+   "notes": "From the game's page on PSX Datacenter.",
+   "verified": false,
+   "recommended": false,
+   "lines": [
+    "8006CDA4 FFFF",
+    "8006CDA6 FFFF",
+    "8006CDA8 FFFF"
+   ]
+  },
+  {
+   "id": "ps1-scus-94163-psxdc-in-battle-straight-to-level-99",
+   "console": "ps1",
+   "kind": "gameshark",
+   "category": "cheat",
+   "name": "In Battle: Straight To Level 99",
+   "title": "Final Fantasy VII (USA) (Disc 1)",
+   "serials": [
+    "SCUS-94163"
+   ],
+   "author": "PSX Datacenter",
+   "author_url": "https://psxdatacenter.com/",
+   "licence": "Not stated (the site: free to post elsewhere with credit)",
+   "homepage": "https://psxdatacenter.com/games/U/F/SCUS-94163.html",
+   "notes": "From the game's page on PSX Datacenter.",
+   "verified": false,
+   "recommended": false,
+   "lines": [
+    "801FFDD6 0100",
+    "8009D7DA 0100"
+   ]
+  },
+  {
+   "id": "ps1-scus-94180-psxdc-player-1-never-dies",
+   "console": "ps1",
+   "kind": "gameshark",
+   "category": "cheat",
+   "name": "Player 1 Never Dies",
+   "title": "Bushido Blade (USA)",
+   "serials": [
+    "SCUS-94180"
+   ],
+   "author": "PSX Datacenter",
+   "author_url": "https://psxdatacenter.com/",
+   "licence": "Not stated (the site: free to post elsewhere with credit)",
+   "homepage": "https://psxdatacenter.com/games/U/B/SCUS-94180.html",
+   "notes": "From the game's page on PSX Datacenter.",
+   "verified": false,
+   "recommended": false,
+   "lines": [
+    "8004D534 0078",
+    "8004D536 0C00",
+    "8004D538 102A",
+    "8004D53A 0131",
+    "800001E0 0002",
+    "800001E2 1440",
+    "800001E6 2400",
+    "800001E8 35B7",
+    "800001EA 0801",
+    "800001EE 2400",
+    "800001F0 0008",
+    "800001F2 03E0",
+    "800001F4 006E",
+    "800001F6 8622"
+   ]
+  },
+  {
+   "id": "ps1-scus-94194-psxdc-always-place-1st-arcade-mode",
+   "console": "ps1",
+   "kind": "gameshark",
+   "category": "cheat",
+   "name": "Always Place 1st (Arcade Mode)",
+   "title": "Gran Turismo (USA)",
+   "serials": [
+    "SCUS-94194"
+   ],
+   "author": "PSX Datacenter",
+   "author_url": "https://psxdatacenter.com/",
+   "licence": "Not stated (the site: free to post elsewhere with credit)",
+   "homepage": "https://psxdatacenter.com/games/U/G/SCUS-94194.html",
+   "notes": "From the game's page on PSX Datacenter.",
+   "verified": false,
+   "recommended": false,
+   "lines": [
+    "D00B6F18 0600",
+    "800B6F18 0100"
+   ]
+  },
+  {
+   "id": "ps1-scus-94221-psxdc-infinite-hp-character-1",
+   "console": "ps1",
+   "kind": "gameshark",
+   "category": "cheat",
+   "name": "Infinite HP character 1",
+   "title": "Final Fantasy Tactics (USA)",
+   "serials": [
+    "SCUS-94221"
+   ],
+   "author": "PSX Datacenter",
+   "author_url": "https://psxdatacenter.com/",
+   "licence": "Not stated (the site: free to post elsewhere with credit)",
+   "homepage": "https://psxdatacenter.com/games/U/F/SCUS-94221.html",
+   "notes": "From the game's page on PSX Datacenter.",
+   "verified": false,
+   "recommended": false,
+   "lines": [
+    "801924F4 03E7",
+    "801924F6 03E7"
+   ]
+  },
+  {
+   "id": "ps1-scus-94221-psxdc-infinite-hp-character-2",
+   "console": "ps1",
+   "kind": "gameshark",
+   "category": "cheat",
+   "name": "Infinite HP character 2",
+   "title": "Final Fantasy Tactics (USA)",
+   "serials": [
+    "SCUS-94221"
+   ],
+   "author": "PSX Datacenter",
+   "author_url": "https://psxdatacenter.com/",
+   "licence": "Not stated (the site: free to post elsewhere with credit)",
+   "homepage": "https://psxdatacenter.com/games/U/F/SCUS-94221.html",
+   "notes": "From the game's page on PSX Datacenter.",
+   "verified": false,
+   "recommended": false,
+   "lines": [
+    "801926B4 03E7",
+    "801926B6 03E7"
+   ]
+  },
+  {
+   "id": "ps1-scus-94221-psxdc-infinite-hp-character-3",
+   "console": "ps1",
+   "kind": "gameshark",
+   "category": "cheat",
+   "name": "Infinite HP character 3",
+   "title": "Final Fantasy Tactics (USA)",
+   "serials": [
+    "SCUS-94221"
+   ],
+   "author": "PSX Datacenter",
+   "author_url": "https://psxdatacenter.com/",
+   "licence": "Not stated (the site: free to post elsewhere with credit)",
+   "homepage": "https://psxdatacenter.com/games/U/F/SCUS-94221.html",
+   "notes": "From the game's page on PSX Datacenter.",
+   "verified": false,
+   "recommended": false,
+   "lines": [
+    "80192874 03E7",
+    "80192876 03E7"
+   ]
+  },
+  {
+   "id": "ps1-scus-94221-psxdc-infinite-hp-character-4",
+   "console": "ps1",
+   "kind": "gameshark",
+   "category": "cheat",
+   "name": "Infinite HP character 4",
+   "title": "Final Fantasy Tactics (USA)",
+   "serials": [
+    "SCUS-94221"
+   ],
+   "author": "PSX Datacenter",
+   "author_url": "https://psxdatacenter.com/",
+   "licence": "Not stated (the site: free to post elsewhere with credit)",
+   "homepage": "https://psxdatacenter.com/games/U/F/SCUS-94221.html",
+   "notes": "From the game's page on PSX Datacenter.",
+   "verified": false,
+   "recommended": false,
+   "lines": [
+    "80192A34 03E7",
+    "80192A36 03E7"
+   ]
+  },
+  {
+   "id": "ps1-scus-94221-psxdc-infinite-hp-character-5",
+   "console": "ps1",
+   "kind": "gameshark",
+   "category": "cheat",
+   "name": "Infinite HP character 5",
+   "title": "Final Fantasy Tactics (USA)",
+   "serials": [
+    "SCUS-94221"
+   ],
+   "author": "PSX Datacenter",
+   "author_url": "https://psxdatacenter.com/",
+   "licence": "Not stated (the site: free to post elsewhere with credit)",
+   "homepage": "https://psxdatacenter.com/games/U/F/SCUS-94221.html",
+   "notes": "From the game's page on PSX Datacenter.",
+   "verified": false,
+   "recommended": false,
+   "lines": [
+    "80192BF4 03E7",
+    "80192BF6 03E7"
+   ]
+  },
+  {
+   "id": "ps1-scus-94227-psxdc-infinite-lives",
+   "console": "ps1",
+   "kind": "gameshark",
+   "category": "cheat",
+   "name": "Infinite lives",
+   "title": "MediEvil (USA)",
+   "serials": [
+    "SCUS-94227"
+   ],
+   "author": "PSX Datacenter",
+   "author_url": "https://psxdatacenter.com/",
+   "licence": "Not stated (the site: free to post elsewhere with credit)",
+   "homepage": "https://psxdatacenter.com/games/U/M/SCUS-94227.html",
+   "notes": "From the game's page on PSX Datacenter.",
+   "verified": false,
+   "recommended": false,
+   "lines": [
+    "D00F8178 0000",
+    "800F8178 012C"
+   ]
+  },
+  {
    "id": "ps1-scus-94228-widescreen",
    "console": "ps1",
    "kind": "gameshark",
@@ -187,6 +444,48 @@
      "key": "AspectRatio",
      "value": "16:9"
     }
+   ]
+  },
+  {
+   "id": "ps1-scus-94230-psxdc-infinite-hp-in-battle-1st-character",
+   "console": "ps1",
+   "kind": "gameshark",
+   "category": "cheat",
+   "name": "Infinite HP in battle 1st character",
+   "title": "SaGa Frontier (USA)",
+   "serials": [
+    "SCUS-94230"
+   ],
+   "author": "PSX Datacenter",
+   "author_url": "https://psxdatacenter.com/",
+   "licence": "Not stated (the site: free to post elsewhere with credit)",
+   "homepage": "https://psxdatacenter.com/games/U/S/SCUS-94230.html",
+   "notes": "From the game's page on PSX Datacenter.",
+   "verified": false,
+   "recommended": false,
+   "lines": [
+    "8001D824 0063"
+   ]
+  },
+  {
+   "id": "ps1-scus-94240-psxdc-invincibility",
+   "console": "ps1",
+   "kind": "gameshark",
+   "category": "cheat",
+   "name": "Invincibility",
+   "title": "Syphon Filter (USA)",
+   "serials": [
+    "SCUS-94240"
+   ],
+   "author": "PSX Datacenter",
+   "author_url": "https://psxdatacenter.com/",
+   "licence": "Not stated (the site: free to post elsewhere with credit)",
+   "homepage": "https://psxdatacenter.com/games/U/S/SCUS-94240.html",
+   "notes": "From the game's page on PSX Datacenter.",
+   "verified": false,
+   "recommended": false,
+   "lines": [
+    "7012322E 0000"
    ]
   },
   {
@@ -248,6 +547,100 @@
      "key": "AspectRatio",
      "value": "16:9"
     }
+   ]
+  },
+  {
+   "id": "ps1-scus-94244-psxdc-99-lives",
+   "console": "ps1",
+   "kind": "gameshark",
+   "category": "cheat",
+   "name": "99 Lives",
+   "title": "Crash Bandicoot - Warped (USA)",
+   "serials": [
+    "SCUS-94244"
+   ],
+   "author": "PSX Datacenter",
+   "author_url": "https://psxdatacenter.com/",
+   "licence": "Not stated (the site: free to post elsewhere with credit)",
+   "homepage": "https://psxdatacenter.com/games/U/C/SCUS-94244.html",
+   "notes": "From the game's page on PSX Datacenter.",
+   "verified": false,
+   "recommended": false,
+   "lines": [
+    "D005BEEC F64C",
+    "800B5D4C 6300",
+    "D005BEEC F64C",
+    "80068F58 6300"
+   ]
+  },
+  {
+   "id": "ps1-scus-94244-psxdc-have-all-gems",
+   "console": "ps1",
+   "kind": "gameshark",
+   "category": "cheat",
+   "name": "Have All Gems",
+   "title": "Crash Bandicoot - Warped (USA)",
+   "serials": [
+    "SCUS-94244"
+   ],
+   "author": "PSX Datacenter",
+   "author_url": "https://psxdatacenter.com/",
+   "licence": "Not stated (the site: free to post elsewhere with credit)",
+   "homepage": "https://psxdatacenter.com/games/U/C/SCUS-94244.html",
+   "notes": "From the game's page on PSX Datacenter.",
+   "verified": false,
+   "recommended": false,
+   "lines": [
+    "80068FB0 FFFF",
+    "80068FB2 FFFF",
+    "80068FB4 FFFF",
+    "80068FB6 FF00"
+   ]
+  },
+  {
+   "id": "ps1-scus-94244-psxdc-have-all-sapphires",
+   "console": "ps1",
+   "kind": "gameshark",
+   "category": "cheat",
+   "name": "Have All Sapphires",
+   "title": "Crash Bandicoot - Warped (USA)",
+   "serials": [
+    "SCUS-94244"
+   ],
+   "author": "PSX Datacenter",
+   "author_url": "https://psxdatacenter.com/",
+   "licence": "Not stated (the site: free to post elsewhere with credit)",
+   "homepage": "https://psxdatacenter.com/games/U/C/SCUS-94244.html",
+   "notes": "From the game's page on PSX Datacenter.",
+   "verified": false,
+   "recommended": false,
+   "lines": [
+    "800691B4 FFFF",
+    "800691B6 FFFF",
+    "800691B8 FFFF"
+   ]
+  },
+  {
+   "id": "ps1-scus-94244-psxdc-have-all-crystals",
+   "console": "ps1",
+   "kind": "gameshark",
+   "category": "cheat",
+   "name": "Have All Crystals",
+   "title": "Crash Bandicoot - Warped (USA)",
+   "serials": [
+    "SCUS-94244"
+   ],
+   "author": "PSX Datacenter",
+   "author_url": "https://psxdatacenter.com/",
+   "licence": "Not stated (the site: free to post elsewhere with credit)",
+   "homepage": "https://psxdatacenter.com/games/U/C/SCUS-94244.html",
+   "notes": "From the game's page on PSX Datacenter.",
+   "verified": false,
+   "recommended": false,
+   "lines": [
+    "8006912C FFFF",
+    "8006912E FFFF",
+    "80069130 FFFF"
    ]
   },
   {
@@ -504,6 +897,53 @@
    ]
   },
   {
+   "id": "ps1-scus-94455-psxdc-simulation-disc-a-ton-of-cash",
+   "console": "ps1",
+   "kind": "gameshark",
+   "category": "cheat",
+   "name": "Simulation Disc: A Ton Of Cash",
+   "title": "Gran Turismo 2 (USA) (Arcade Mode)",
+   "serials": [
+    "SCUS-94455",
+    "SCUS-94488"
+   ],
+   "author": "PSX Datacenter",
+   "author_url": "https://psxdatacenter.com/",
+   "licence": "Not stated (the site: free to post elsewhere with credit)",
+   "homepage": "https://psxdatacenter.com/games/U/G/SCUS-94455.html",
+   "notes": "From the game's page on PSX Datacenter.",
+   "verified": false,
+   "recommended": false,
+   "lines": [
+    "801D0FC8 E0FF",
+    "801D0FCA 05F5"
+   ]
+  },
+  {
+   "id": "ps1-scus-94455-psxdc-both-discs-quick-win",
+   "console": "ps1",
+   "kind": "gameshark",
+   "category": "cheat",
+   "name": "Both Discs: Quick Win",
+   "title": "Gran Turismo 2 (USA) (Arcade Mode)",
+   "serials": [
+    "SCUS-94455",
+    "SCUS-94488"
+   ],
+   "author": "PSX Datacenter",
+   "author_url": "https://psxdatacenter.com/",
+   "licence": "Not stated (the site: free to post elsewhere with credit)",
+   "homepage": "https://psxdatacenter.com/games/U/G/SCUS-94455.html",
+   "notes": "From the game's page on PSX Datacenter.",
+   "verified": false,
+   "recommended": false,
+   "lines": [
+    "D00A99AC 0000",
+    "800A99AC 0002",
+    "801D52CA 0200"
+   ]
+  },
+  {
    "id": "ps1-scus-94467-widescreen",
    "console": "ps1",
    "kind": "gameshark",
@@ -628,6 +1068,51 @@
    "recommended": false
   },
   {
+   "id": "ps1-scus-94484-psxdc-enable-code-must-be-on",
+   "console": "ps1",
+   "kind": "gameshark",
+   "category": "cheat",
+   "name": "Enable Code (Must Be On)",
+   "title": "Wild Arms 2 (USA) (Disc 1)",
+   "serials": [
+    "SCUS-94484",
+    "SCUS-94498"
+   ],
+   "author": "PSX Datacenter",
+   "author_url": "https://psxdatacenter.com/",
+   "licence": "Not stated (the site: free to post elsewhere with credit)",
+   "homepage": "https://psxdatacenter.com/games/U/W/SCUS-94484.html",
+   "notes": "From the game's page on PSX Datacenter.",
+   "verified": false,
+   "recommended": false,
+   "lines": [
+    "D0028354 023A",
+    "80028356 1000"
+   ]
+  },
+  {
+   "id": "ps1-scus-94484-psxdc-infinite-money",
+   "console": "ps1",
+   "kind": "gameshark",
+   "category": "cheat",
+   "name": "Infinite Money",
+   "title": "Wild Arms 2 (USA) (Disc 1)",
+   "serials": [
+    "SCUS-94484",
+    "SCUS-94498"
+   ],
+   "author": "PSX Datacenter",
+   "author_url": "https://psxdatacenter.com/",
+   "licence": "Not stated (the site: free to post elsewhere with credit)",
+   "homepage": "https://psxdatacenter.com/games/U/W/SCUS-94484.html",
+   "notes": "From the game's page on PSX Datacenter.",
+   "verified": false,
+   "recommended": false,
+   "lines": [
+    "8011AEEC FFFF"
+   ]
+  },
+  {
    "id": "ps1-scus-94900-widescreen",
    "console": "ps1",
    "kind": "gameshark",
@@ -684,6 +1169,27 @@
      "key": "AspectRatio",
      "value": "16:9"
     }
+   ]
+  },
+  {
+   "id": "ps1-scus-94900-psxdc-reset-to-99-lives-at-map",
+   "console": "ps1",
+   "kind": "gameshark",
+   "category": "cheat",
+   "name": "Reset To 99 Lives At Map",
+   "title": "Crash Bandicoot (USA)",
+   "serials": [
+    "SCUS-94900"
+   ],
+   "author": "PSX Datacenter",
+   "author_url": "https://psxdatacenter.com/",
+   "licence": "Not stated (the site: free to post elsewhere with credit)",
+   "homepage": "https://psxdatacenter.com/games/U/C/SCUS-94900.html",
+   "notes": "From the game's page on PSX Datacenter.",
+   "verified": false,
+   "recommended": false,
+   "lines": [
+    "800618EC 6300"
    ]
   },
   {
@@ -957,6 +1463,160 @@
    }
   },
   {
+   "id": "ps1-slus-00292-psxdc-infinite-health-1st-position",
+   "console": "ps1",
+   "kind": "gameshark",
+   "category": "cheat",
+   "name": "Infinite Health (1st Position)",
+   "title": "Suikoden (USA)",
+   "serials": [
+    "SLUS-00292"
+   ],
+   "author": "PSX Datacenter",
+   "author_url": "https://psxdatacenter.com/",
+   "licence": "Not stated (the site: free to post elsewhere with credit)",
+   "homepage": "https://psxdatacenter.com/games/U/S/SLUS-00292.html",
+   "notes": "From the game's page on PSX Datacenter.",
+   "verified": false,
+   "recommended": false,
+   "lines": [
+    "80197774 03E7",
+    "80197776 03E7"
+   ]
+  },
+  {
+   "id": "ps1-slus-00292-psxdc-infinite-health-2nd-position",
+   "console": "ps1",
+   "kind": "gameshark",
+   "category": "cheat",
+   "name": "Infinite Health (2nd Position)",
+   "title": "Suikoden (USA)",
+   "serials": [
+    "SLUS-00292"
+   ],
+   "author": "PSX Datacenter",
+   "author_url": "https://psxdatacenter.com/",
+   "licence": "Not stated (the site: free to post elsewhere with credit)",
+   "homepage": "https://psxdatacenter.com/games/U/S/SLUS-00292.html",
+   "notes": "From the game's page on PSX Datacenter.",
+   "verified": false,
+   "recommended": false,
+   "lines": [
+    "801977C8 03E7",
+    "801977CA 03E7"
+   ]
+  },
+  {
+   "id": "ps1-slus-00292-psxdc-infinite-health-3rd-position",
+   "console": "ps1",
+   "kind": "gameshark",
+   "category": "cheat",
+   "name": "Infinite Health (3rd Position)",
+   "title": "Suikoden (USA)",
+   "serials": [
+    "SLUS-00292"
+   ],
+   "author": "PSX Datacenter",
+   "author_url": "https://psxdatacenter.com/",
+   "licence": "Not stated (the site: free to post elsewhere with credit)",
+   "homepage": "https://psxdatacenter.com/games/U/S/SLUS-00292.html",
+   "notes": "From the game's page on PSX Datacenter.",
+   "verified": false,
+   "recommended": false,
+   "lines": [
+    "8019781C 03E7",
+    "8019781E 03E7"
+   ]
+  },
+  {
+   "id": "ps1-slus-00292-psxdc-infinite-health-4th-position",
+   "console": "ps1",
+   "kind": "gameshark",
+   "category": "cheat",
+   "name": "Infinite Health (4th Position)",
+   "title": "Suikoden (USA)",
+   "serials": [
+    "SLUS-00292"
+   ],
+   "author": "PSX Datacenter",
+   "author_url": "https://psxdatacenter.com/",
+   "licence": "Not stated (the site: free to post elsewhere with credit)",
+   "homepage": "https://psxdatacenter.com/games/U/S/SLUS-00292.html",
+   "notes": "From the game's page on PSX Datacenter.",
+   "verified": false,
+   "recommended": false,
+   "lines": [
+    "80197870 03E7",
+    "80197872 03E7"
+   ]
+  },
+  {
+   "id": "ps1-slus-00292-psxdc-infinite-health-5th-position",
+   "console": "ps1",
+   "kind": "gameshark",
+   "category": "cheat",
+   "name": "Infinite Health (5th Position)",
+   "title": "Suikoden (USA)",
+   "serials": [
+    "SLUS-00292"
+   ],
+   "author": "PSX Datacenter",
+   "author_url": "https://psxdatacenter.com/",
+   "licence": "Not stated (the site: free to post elsewhere with credit)",
+   "homepage": "https://psxdatacenter.com/games/U/S/SLUS-00292.html",
+   "notes": "From the game's page on PSX Datacenter.",
+   "verified": false,
+   "recommended": false,
+   "lines": [
+    "801978C4 03E7",
+    "801978C6 03E7"
+   ]
+  },
+  {
+   "id": "ps1-slus-00292-psxdc-infinite-health-6th-position",
+   "console": "ps1",
+   "kind": "gameshark",
+   "category": "cheat",
+   "name": "Infinite Health (6th Position)",
+   "title": "Suikoden (USA)",
+   "serials": [
+    "SLUS-00292"
+   ],
+   "author": "PSX Datacenter",
+   "author_url": "https://psxdatacenter.com/",
+   "licence": "Not stated (the site: free to post elsewhere with credit)",
+   "homepage": "https://psxdatacenter.com/games/U/S/SLUS-00292.html",
+   "notes": "From the game's page on PSX Datacenter.",
+   "verified": false,
+   "recommended": false,
+   "lines": [
+    "80197918 03E7",
+    "8019791A 03E7"
+   ]
+  },
+  {
+   "id": "ps1-slus-00421-psxdc-infinite-health-2",
+   "console": "ps1",
+   "kind": "gameshark",
+   "category": "cheat",
+   "name": "Infinite Health (2)",
+   "title": "Resident Evil 2 (USA) (Disc 1)",
+   "serials": [
+    "SLUS-00421",
+    "SLUS-00592"
+   ],
+   "author": "PSX Datacenter",
+   "author_url": "https://psxdatacenter.com/",
+   "licence": "Not stated (the site: free to post elsewhere with credit)",
+   "homepage": "https://psxdatacenter.com/games/U/R/SLUS-00421.html",
+   "notes": "From the game's page on PSX Datacenter.",
+   "verified": false,
+   "recommended": false,
+   "lines": [
+    "800C7C42 00C8"
+   ]
+  },
+  {
    "id": "ps1-slus-00422-widescreen",
    "console": "ps1",
    "kind": "gameshark",
@@ -1012,6 +1672,94 @@
      "key": "AspectRatio",
      "value": "16:9"
     }
+   ]
+  },
+  {
+   "id": "ps1-slus-00515-psxdc-infinite-lives-bpc",
+   "console": "ps1",
+   "kind": "gameshark",
+   "category": "cheat",
+   "name": "Infinite Lives (BPC)",
+   "title": "Lost World, The - Jurassic Park (USA)",
+   "serials": [
+    "SLUS-00515"
+   ],
+   "author": "PSX Datacenter",
+   "author_url": "https://psxdatacenter.com/",
+   "licence": "Not stated (the site: free to post elsewhere with credit)",
+   "homepage": "https://psxdatacenter.com/games/U/T/SLUS-00515.html",
+   "notes": "From the game's page on PSX Datacenter.",
+   "verified": false,
+   "recommended": false,
+   "lines": [
+    "80015FE4 0000",
+    "80015FE6 0000"
+   ]
+  },
+  {
+   "id": "ps1-slus-00553-psxdc-unlimited-health",
+   "console": "ps1",
+   "kind": "gameshark",
+   "category": "cheat",
+   "name": "Unlimited Health",
+   "title": "Alundra (USA)",
+   "serials": [
+    "SLUS-00553"
+   ],
+   "author": "PSX Datacenter",
+   "author_url": "https://psxdatacenter.com/",
+   "licence": "Not stated (the site: free to post elsewhere with credit)",
+   "homepage": "https://psxdatacenter.com/games/U/A/SLUS-00553.html",
+   "notes": "From the game's page on PSX Datacenter.",
+   "verified": false,
+   "recommended": false,
+   "lines": [
+    "3012708C 0032",
+    "30127090 0032"
+   ]
+  },
+  {
+   "id": "ps1-slus-00553-psxdc-unlimited-money",
+   "console": "ps1",
+   "kind": "gameshark",
+   "category": "cheat",
+   "name": "Unlimited money",
+   "title": "Alundra (USA)",
+   "serials": [
+    "SLUS-00553"
+   ],
+   "author": "PSX Datacenter",
+   "author_url": "https://psxdatacenter.com/",
+   "licence": "Not stated (the site: free to post elsewhere with credit)",
+   "homepage": "https://psxdatacenter.com/games/U/A/SLUS-00553.html",
+   "notes": "From the game's page on PSX Datacenter.",
+   "verified": false,
+   "recommended": false,
+   "lines": [
+    "D21EAB7C 00FF",
+    "801EAB7C 270F"
+   ]
+  },
+  {
+   "id": "ps1-slus-00553-psxdc-unlimited-magic",
+   "console": "ps1",
+   "kind": "gameshark",
+   "category": "cheat",
+   "name": "Unlimited magic",
+   "title": "Alundra (USA)",
+   "serials": [
+    "SLUS-00553"
+   ],
+   "author": "PSX Datacenter",
+   "author_url": "https://psxdatacenter.com/",
+   "licence": "Not stated (the site: free to post elsewhere with credit)",
+   "homepage": "https://psxdatacenter.com/games/U/A/SLUS-00553.html",
+   "notes": "From the game's page on PSX Datacenter.",
+   "verified": false,
+   "recommended": false,
+   "lines": [
+    "301EAB78 0004",
+    "301EAB7A 0004"
    ]
   },
   {
@@ -1189,6 +1937,171 @@
    ]
   },
   {
+   "id": "ps1-slus-00603-psxdc-infinite-money-zenny-999999",
+   "console": "ps1",
+   "kind": "gameshark",
+   "category": "cheat",
+   "name": "Infinite money zenny 999999",
+   "title": "Mega Man Legends (USA)",
+   "serials": [
+    "SLUS-00603"
+   ],
+   "author": "PSX Datacenter",
+   "author_url": "https://psxdatacenter.com/",
+   "licence": "Not stated (the site: free to post elsewhere with credit)",
+   "homepage": "https://psxdatacenter.com/games/U/M/SLUS-00603.html",
+   "notes": "From the game's page on PSX Datacenter.",
+   "verified": false,
+   "recommended": false,
+   "lines": [
+    "800C1B2C 869F",
+    "800C1B2E 0001"
+   ]
+  },
+  {
+   "id": "ps1-slus-00664-psxdc-in-battle-character-gear-codes-infinite-",
+   "console": "ps1",
+   "kind": "gameshark",
+   "category": "cheat",
+   "name": "In Battle: Character & Gear Codes: Infinite EP ALL",
+   "title": "Xenogears (USA) (Disc 1)",
+   "serials": [
+    "SLUS-00664",
+    "SLUS-00669"
+   ],
+   "author": "PSX Datacenter",
+   "author_url": "https://psxdatacenter.com/",
+   "licence": "Not stated (the site: free to post elsewhere with credit)",
+   "homepage": "https://psxdatacenter.com/games/U/X/SLUS-00664.html",
+   "notes": "From the game's page on PSX Datacenter.",
+   "verified": false,
+   "recommended": false,
+   "lines": [
+    "D008B416 A422",
+    "8008B416 2400"
+   ]
+  },
+  {
+   "id": "ps1-slus-00664-psxdc-in-battle-character-gear-codes-infinite--2",
+   "console": "ps1",
+   "kind": "gameshark",
+   "category": "cheat",
+   "name": "In Battle: Character & Gear Codes: Infinite Health ALL",
+   "title": "Xenogears (USA) (Disc 1)",
+   "serials": [
+    "SLUS-00664",
+    "SLUS-00669"
+   ],
+   "author": "PSX Datacenter",
+   "author_url": "https://psxdatacenter.com/",
+   "licence": "Not stated (the site: free to post elsewhere with credit)",
+   "homepage": "https://psxdatacenter.com/games/U/X/SLUS-00664.html",
+   "notes": "From the game's page on PSX Datacenter.",
+   "verified": false,
+   "recommended": false,
+   "lines": [
+    "D0085762 A420",
+    "80085762 2400",
+    "D00858AA AC22",
+    "800858AA 2400"
+   ]
+  },
+  {
+   "id": "ps1-slus-00664-psxdc-in-battle-character-gear-codes-infinite--3",
+   "console": "ps1",
+   "kind": "gameshark",
+   "category": "cheat",
+   "name": "In Battle: Character & Gear Codes: Infinite Fuel All Gears",
+   "title": "Xenogears (USA) (Disc 1)",
+   "serials": [
+    "SLUS-00664",
+    "SLUS-00669"
+   ],
+   "author": "PSX Datacenter",
+   "author_url": "https://psxdatacenter.com/",
+   "licence": "Not stated (the site: free to post elsewhere with credit)",
+   "homepage": "https://psxdatacenter.com/games/U/X/SLUS-00664.html",
+   "notes": "From the game's page on PSX Datacenter.",
+   "verified": false,
+   "recommended": false,
+   "lines": [
+    "D0083F56 A425",
+    "80083F56 2400",
+    "D00859FA A422",
+    "800859FA 2400",
+    "D008CF56 A422",
+    "8008CF56 2400"
+   ]
+  },
+  {
+   "id": "ps1-slus-00686-psxdc-all-weapons-ammo",
+   "console": "ps1",
+   "kind": "gameshark",
+   "category": "cheat",
+   "name": "All Weapons & Ammo",
+   "title": "Uprising X (USA)",
+   "serials": [
+    "SLUS-00686"
+   ],
+   "author": "PSX Datacenter",
+   "author_url": "https://psxdatacenter.com/",
+   "licence": "Not stated (the site: free to post elsewhere with credit)",
+   "homepage": "https://psxdatacenter.com/games/U/U/SLUS-00686.html",
+   "notes": "From the game's page on PSX Datacenter.",
+   "verified": false,
+   "recommended": false,
+   "lines": [
+    "801907F6 0063",
+    "801907F8 0063",
+    "801907FA 0063",
+    "801907FC 0063",
+    "801907FE 0063"
+   ]
+  },
+  {
+   "id": "ps1-slus-00748-psxdc-infinite-health-claire",
+   "console": "ps1",
+   "kind": "gameshark",
+   "category": "cheat",
+   "name": "Infinite Health Claire",
+   "title": "Resident Evil 2 - Dual Shock Ver. (USA) (Disc 1)",
+   "serials": [
+    "SLUS-00748",
+    "SLUS-00756"
+   ],
+   "author": "PSX Datacenter",
+   "author_url": "https://psxdatacenter.com/",
+   "licence": "Not stated (the site: free to post elsewhere with credit)",
+   "homepage": "https://psxdatacenter.com/games/U/R/SLUS-00748.html",
+   "notes": "From the game's page on PSX Datacenter.",
+   "verified": false,
+   "recommended": false,
+   "lines": [
+    "800CFD06 00C8"
+   ]
+  },
+  {
+   "id": "ps1-slus-00854-psxdc-infinite-hp",
+   "console": "ps1",
+   "kind": "gameshark",
+   "category": "cheat",
+   "name": "Infinite Hp",
+   "title": "Jade Cocoon - Story of the Tamamayu (USA)",
+   "serials": [
+    "SLUS-00854"
+   ],
+   "author": "PSX Datacenter",
+   "author_url": "https://psxdatacenter.com/",
+   "licence": "Not stated (the site: free to post elsewhere with credit)",
+   "homepage": "https://psxdatacenter.com/games/U/J/SLUS-00854.html",
+   "notes": "From the game's page on PSX Datacenter.",
+   "verified": false,
+   "recommended": false,
+   "lines": [
+    "8008BD40 0064"
+   ]
+  },
+  {
    "id": "ps1-slus-00860-widescreen-vert",
    "console": "ps1",
    "kind": "gameshark",
@@ -1243,6 +2156,123 @@
      "key": "AspectRatio",
      "value": "16:9"
     }
+   ]
+  },
+  {
+   "id": "ps1-slus-00879-psxdc-final-fantasy-vi-infinite-hp-all-positio",
+   "console": "ps1",
+   "kind": "gameshark",
+   "category": "cheat",
+   "name": "Final Fantasy VI: Infinite HP all positions in battle",
+   "title": "Final Fantasy Anthology - Final Fantasy V (USA)",
+   "serials": [
+    "SLUS-00879",
+    "SLUS-00900"
+   ],
+   "author": "PSX Datacenter",
+   "author_url": "https://psxdatacenter.com/",
+   "licence": "Not stated (the site: free to post elsewhere with credit)",
+   "homepage": "https://psxdatacenter.com/games/U/F/SLUS-00879.html",
+   "notes": "From the game's page on PSX Datacenter.",
+   "verified": false,
+   "recommended": false,
+   "lines": [
+    "D0170AF8 C700",
+    "80170AFC 0007",
+    "D0170AF8 C700",
+    "80170AFE 2E21",
+    "D0170AF8 C700",
+    "80170B04 004C",
+    "D0170AF8 C700",
+    "80170B06 1420"
+   ]
+  },
+  {
+   "id": "ps1-slus-00922-psxdc-enable-code",
+   "console": "ps1",
+   "kind": "gameshark",
+   "category": "cheat",
+   "name": "Enable code",
+   "title": "Dino Crisis (USA)",
+   "serials": [
+    "SLUS-00922"
+   ],
+   "author": "PSX Datacenter",
+   "author_url": "https://psxdatacenter.com/",
+   "licence": "Not stated (the site: free to post elsewhere with credit)",
+   "homepage": "https://psxdatacenter.com/games/U/D/SLUS-00922.html",
+   "notes": "From the game's page on PSX Datacenter.",
+   "verified": false,
+   "recommended": false,
+   "lines": [
+    "D0029588 0005",
+    "8002958A 1000"
+   ]
+  },
+  {
+   "id": "ps1-slus-00922-psxdc-enable-code-must-be-on-alternate-version",
+   "console": "ps1",
+   "kind": "gameshark",
+   "category": "cheat",
+   "name": "Enable Code (Must Be On-Alternate Version)",
+   "title": "Dino Crisis (USA)",
+   "serials": [
+    "SLUS-00922"
+   ],
+   "author": "PSX Datacenter",
+   "author_url": "https://psxdatacenter.com/",
+   "licence": "Not stated (the site: free to post elsewhere with credit)",
+   "homepage": "https://psxdatacenter.com/games/U/D/SLUS-00922.html",
+   "notes": "From the game's page on PSX Datacenter.",
+   "verified": false,
+   "recommended": false,
+   "lines": [
+    "D014957C 023A",
+    "8014957E 1000"
+   ]
+  },
+  {
+   "id": "ps1-slus-00957-psxdc-vs-target-all-levels-open-complete",
+   "console": "ps1",
+   "kind": "gameshark",
+   "category": "cheat",
+   "name": "Vs.Target All Levels Open & Complete",
+   "title": "Metal Gear Solid - VR Missions (USA)",
+   "serials": [
+    "SLUS-00957"
+   ],
+   "author": "PSX Datacenter",
+   "author_url": "https://psxdatacenter.com/",
+   "licence": "Not stated (the site: free to post elsewhere with credit)",
+   "homepage": "https://psxdatacenter.com/games/U/M/SLUS-00957.html",
+   "notes": "From the game's page on PSX Datacenter.",
+   "verified": false,
+   "recommended": false,
+   "lines": [
+    "800E54C0 FFFF",
+    "800E54C2 FFFF"
+   ]
+  },
+  {
+   "id": "ps1-slus-00957-psxdc-vs-enemy-all-levels-open-complete",
+   "console": "ps1",
+   "kind": "gameshark",
+   "category": "cheat",
+   "name": "Vs.Enemy All Levels Open & Complete",
+   "title": "Metal Gear Solid - VR Missions (USA)",
+   "serials": [
+    "SLUS-00957"
+   ],
+   "author": "PSX Datacenter",
+   "author_url": "https://psxdatacenter.com/",
+   "licence": "Not stated (the site: free to post elsewhere with credit)",
+   "homepage": "https://psxdatacenter.com/games/U/M/SLUS-00957.html",
+   "notes": "From the game's page on PSX Datacenter.",
+   "verified": false,
+   "recommended": false,
+   "lines": [
+    "800E54A8 FFFF",
+    "800E54AA FFFF"
    ]
   },
   {
@@ -1391,6 +2421,257 @@
    ]
   },
   {
+   "id": "ps1-slus-01040-psxdc-infinite-hp",
+   "console": "ps1",
+   "kind": "gameshark",
+   "category": "cheat",
+   "name": "Infinite HP",
+   "title": "Vagrant Story (USA, Canada)",
+   "serials": [
+    "SLUS-01040",
+    "SLUS-90075"
+   ],
+   "author": "PSX Datacenter",
+   "author_url": "https://psxdatacenter.com/",
+   "licence": "Not stated (the site: free to post elsewhere with credit)",
+   "homepage": "https://psxdatacenter.com/games/U/V/SLUS-01040.html",
+   "notes": "From the game's page on PSX Datacenter.",
+   "verified": false,
+   "recommended": false,
+   "lines": [
+    "8011FA5A 03E7",
+    "8011FA58 03E7"
+   ]
+  },
+  {
+   "id": "ps1-slus-01040-psxdc-infinite-mp",
+   "console": "ps1",
+   "kind": "gameshark",
+   "category": "cheat",
+   "name": "Infinite MP",
+   "title": "Vagrant Story (USA, Canada)",
+   "serials": [
+    "SLUS-01040",
+    "SLUS-90075"
+   ],
+   "author": "PSX Datacenter",
+   "author_url": "https://psxdatacenter.com/",
+   "licence": "Not stated (the site: free to post elsewhere with credit)",
+   "homepage": "https://psxdatacenter.com/games/U/V/SLUS-01040.html",
+   "notes": "From the game's page on PSX Datacenter.",
+   "verified": false,
+   "recommended": false,
+   "lines": [
+    "8011FA5C 03E7",
+    "8011FA5E 03E7"
+   ]
+  },
+  {
+   "id": "ps1-slus-01041-psxdc-in-battle-infinite-health-character-1-gs",
+   "console": "ps1",
+   "kind": "gameshark",
+   "category": "cheat",
+   "name": "In Battle: Infinite Health-Character 1 (GS 2.2 Or Higher Needed!)",
+   "title": "Chrono Cross (USA, Canada) (Disc 1)",
+   "serials": [
+    "SLUS-01041",
+    "SLUS-01080"
+   ],
+   "author": "PSX Datacenter",
+   "author_url": "https://psxdatacenter.com/",
+   "licence": "Not stated (the site: free to post elsewhere with credit)",
+   "homepage": "https://psxdatacenter.com/games/U/C/SLUS-01041.html",
+   "notes": "From the game's page on PSX Datacenter.",
+   "verified": false,
+   "recommended": false,
+   "lines": [
+    "D10DB568 2C03",
+    "800DB130 03E7"
+   ]
+  },
+  {
+   "id": "ps1-slus-01041-psxdc-in-battle-infinite-health-character-2-gs",
+   "console": "ps1",
+   "kind": "gameshark",
+   "category": "cheat",
+   "name": "In Battle: Infinite Health-Character 2 (GS 2.2 Or Higher Needed!)",
+   "title": "Chrono Cross (USA, Canada) (Disc 1)",
+   "serials": [
+    "SLUS-01041",
+    "SLUS-01080"
+   ],
+   "author": "PSX Datacenter",
+   "author_url": "https://psxdatacenter.com/",
+   "licence": "Not stated (the site: free to post elsewhere with credit)",
+   "homepage": "https://psxdatacenter.com/games/U/C/SLUS-01041.html",
+   "notes": "From the game's page on PSX Datacenter.",
+   "verified": false,
+   "recommended": false,
+   "lines": [
+    "D10DB568 2C03",
+    "800DB568 03E7"
+   ]
+  },
+  {
+   "id": "ps1-slus-01041-psxdc-in-battle-infinite-health-character-3-gs",
+   "console": "ps1",
+   "kind": "gameshark",
+   "category": "cheat",
+   "name": "In Battle: Infinite Health-Character 3 (GS 2.2 Or Higher Needed!)",
+   "title": "Chrono Cross (USA, Canada) (Disc 1)",
+   "serials": [
+    "SLUS-01041",
+    "SLUS-01080"
+   ],
+   "author": "PSX Datacenter",
+   "author_url": "https://psxdatacenter.com/",
+   "licence": "Not stated (the site: free to post elsewhere with credit)",
+   "homepage": "https://psxdatacenter.com/games/U/C/SLUS-01041.html",
+   "notes": "From the game's page on PSX Datacenter.",
+   "verified": false,
+   "recommended": false,
+   "lines": [
+    "D10DB568 2C03",
+    "800DB9A0 03E7"
+   ]
+  },
+  {
+   "id": "ps1-slus-01041-psxdc-in-battle-alternate-infinite-health-powe",
+   "console": "ps1",
+   "kind": "gameshark",
+   "category": "cheat",
+   "name": "In Battle: Alternate infinite Health power Character 1",
+   "title": "Chrono Cross (USA, Canada) (Disc 1)",
+   "serials": [
+    "SLUS-01041",
+    "SLUS-01080"
+   ],
+   "author": "PSX Datacenter",
+   "author_url": "https://psxdatacenter.com/",
+   "licence": "Not stated (the site: free to post elsewhere with credit)",
+   "homepage": "https://psxdatacenter.com/games/U/C/SLUS-01041.html",
+   "notes": "From the game's page on PSX Datacenter.",
+   "verified": false,
+   "recommended": false,
+   "lines": [
+    "D00DAF18 0001",
+    "800DB130 03E7"
+   ]
+  },
+  {
+   "id": "ps1-slus-01041-psxdc-in-battle-alternate-infinite-health-powe-2",
+   "console": "ps1",
+   "kind": "gameshark",
+   "category": "cheat",
+   "name": "In Battle: Alternate infinite Health power Character 2",
+   "title": "Chrono Cross (USA, Canada) (Disc 1)",
+   "serials": [
+    "SLUS-01041",
+    "SLUS-01080"
+   ],
+   "author": "PSX Datacenter",
+   "author_url": "https://psxdatacenter.com/",
+   "licence": "Not stated (the site: free to post elsewhere with credit)",
+   "homepage": "https://psxdatacenter.com/games/U/C/SLUS-01041.html",
+   "notes": "From the game's page on PSX Datacenter.",
+   "verified": false,
+   "recommended": false,
+   "lines": [
+    "D00DAF18 0001",
+    "800DB568 03E7"
+   ]
+  },
+  {
+   "id": "ps1-slus-01041-psxdc-in-battle-alternate-infinite-health-powe-3",
+   "console": "ps1",
+   "kind": "gameshark",
+   "category": "cheat",
+   "name": "In Battle: Alternate infinite Health power Character 3",
+   "title": "Chrono Cross (USA, Canada) (Disc 1)",
+   "serials": [
+    "SLUS-01041",
+    "SLUS-01080"
+   ],
+   "author": "PSX Datacenter",
+   "author_url": "https://psxdatacenter.com/",
+   "licence": "Not stated (the site: free to post elsewhere with credit)",
+   "homepage": "https://psxdatacenter.com/games/U/C/SLUS-01041.html",
+   "notes": "From the game's page on PSX Datacenter.",
+   "verified": false,
+   "recommended": false,
+   "lines": [
+    "D00DAF18 0001",
+    "800DB9A0 03E7"
+   ]
+  },
+  {
+   "id": "ps1-slus-01042-psxdc-infinite-hp",
+   "console": "ps1",
+   "kind": "gameshark",
+   "category": "cheat",
+   "name": "Infinite HP",
+   "title": "Parasite Eve II (USA, Canada) (Disc 1)",
+   "serials": [
+    "SLUS-01042",
+    "SLUS-01055"
+   ],
+   "author": "PSX Datacenter",
+   "author_url": "https://psxdatacenter.com/",
+   "licence": "Not stated (the site: free to post elsewhere with credit)",
+   "homepage": "https://psxdatacenter.com/games/U/P/SLUS-01042.html",
+   "notes": "From the game's page on PSX Datacenter.",
+   "verified": false,
+   "recommended": false,
+   "lines": [
+    "80073BA0 03E7"
+   ]
+  },
+  {
+   "id": "ps1-slus-01042-psxdc-infinite-mp",
+   "console": "ps1",
+   "kind": "gameshark",
+   "category": "cheat",
+   "name": "Infinite MP",
+   "title": "Parasite Eve II (USA, Canada) (Disc 1)",
+   "serials": [
+    "SLUS-01042",
+    "SLUS-01055"
+   ],
+   "author": "PSX Datacenter",
+   "author_url": "https://psxdatacenter.com/",
+   "licence": "Not stated (the site: free to post elsewhere with credit)",
+   "homepage": "https://psxdatacenter.com/games/U/P/SLUS-01042.html",
+   "notes": "From the game's page on PSX Datacenter.",
+   "verified": false,
+   "recommended": false,
+   "lines": [
+    "80073BA4 03E7"
+   ]
+  },
+  {
+   "id": "ps1-slus-01059-psxdc-unlock-hidden-characters-gallery-options",
+   "console": "ps1",
+   "kind": "gameshark",
+   "category": "cheat",
+   "name": "Unlock Hidden Characters & Gallery Options",
+   "title": "Marvel vs. Capcom - Clash of Super Heroes (USA)",
+   "serials": [
+    "SLUS-01059"
+   ],
+   "author": "PSX Datacenter",
+   "author_url": "https://psxdatacenter.com/",
+   "licence": "Not stated (the site: free to post elsewhere with credit)",
+   "homepage": "https://psxdatacenter.com/games/U/M/SLUS-01059.html",
+   "notes": "From the game's page on PSX Datacenter.",
+   "verified": false,
+   "recommended": false,
+   "lines": [
+    "8007B72C FFFF",
+    "8007B72E FFFF",
+    "8007B730 FFFF"
+   ]
+  },
+  {
    "id": "ps1-slus-01066-widescreen-vert",
    "console": "ps1",
    "kind": "gameshark",
@@ -1445,6 +2726,322 @@
      "key": "AspectRatio",
      "value": "16:9"
     }
+   ]
+  },
+  {
+   "id": "ps1-slus-01156-psxdc-in-battle-infinite-hp-position-1-front",
+   "console": "ps1",
+   "kind": "gameshark",
+   "category": "cheat",
+   "name": "In Battle Infinite Hp (Position 1-Front)",
+   "title": "Valkyrie Profile (USA) (Disc 1)",
+   "serials": [
+    "SLUS-01156",
+    "SLUS-01179"
+   ],
+   "author": "PSX Datacenter",
+   "author_url": "https://psxdatacenter.com/",
+   "licence": "Not stated (the site: free to post elsewhere with credit)",
+   "homepage": "https://psxdatacenter.com/games/U/V/SLUS-01156.html",
+   "notes": "From the game's page on PSX Datacenter.",
+   "verified": false,
+   "recommended": false,
+   "lines": [
+    "D00EDD70 FE9C",
+    "800EDD74 E0FF",
+    "D00EDD70 FE9C",
+    "800EDD76 05F5"
+   ]
+  },
+  {
+   "id": "ps1-slus-01156-psxdc-in-battle-infinite-hp-position-2-top",
+   "console": "ps1",
+   "kind": "gameshark",
+   "category": "cheat",
+   "name": "In Battle Infinite Hp (Position 2-Top)",
+   "title": "Valkyrie Profile (USA) (Disc 1)",
+   "serials": [
+    "SLUS-01156",
+    "SLUS-01179"
+   ],
+   "author": "PSX Datacenter",
+   "author_url": "https://psxdatacenter.com/",
+   "licence": "Not stated (the site: free to post elsewhere with credit)",
+   "homepage": "https://psxdatacenter.com/games/U/V/SLUS-01156.html",
+   "notes": "From the game's page on PSX Datacenter.",
+   "verified": false,
+   "recommended": false,
+   "lines": [
+    "D00EE42C 09AC",
+    "800EE430 E0FF",
+    "D00EE42C 09AC",
+    "800EE432 05F5"
+   ]
+  },
+  {
+   "id": "ps1-slus-01156-psxdc-in-battle-infinite-hp-position-3-bottom",
+   "console": "ps1",
+   "kind": "gameshark",
+   "category": "cheat",
+   "name": "In Battle Infinite Hp (Position 3-Bottom)",
+   "title": "Valkyrie Profile (USA) (Disc 1)",
+   "serials": [
+    "SLUS-01156",
+    "SLUS-01179"
+   ],
+   "author": "PSX Datacenter",
+   "author_url": "https://psxdatacenter.com/",
+   "licence": "Not stated (the site: free to post elsewhere with credit)",
+   "homepage": "https://psxdatacenter.com/games/U/V/SLUS-01156.html",
+   "notes": "From the game's page on PSX Datacenter.",
+   "verified": false,
+   "recommended": false,
+   "lines": [
+    "D00EEAE8 0074",
+    "800EEAEC E0FF",
+    "D00EEAE8 0074",
+    "800EEAEE 05F5"
+   ]
+  },
+  {
+   "id": "ps1-slus-01156-psxdc-in-battle-infinite-hp-position-4-back",
+   "console": "ps1",
+   "kind": "gameshark",
+   "category": "cheat",
+   "name": "In Battle Infinite Hp (Position 4-Back)",
+   "title": "Valkyrie Profile (USA) (Disc 1)",
+   "serials": [
+    "SLUS-01156",
+    "SLUS-01179"
+   ],
+   "author": "PSX Datacenter",
+   "author_url": "https://psxdatacenter.com/",
+   "licence": "Not stated (the site: free to post elsewhere with credit)",
+   "homepage": "https://psxdatacenter.com/games/U/V/SLUS-01156.html",
+   "notes": "From the game's page on PSX Datacenter.",
+   "verified": false,
+   "recommended": false,
+   "lines": [
+    "D00EF1A4 0160",
+    "800EF1A8 E0FF",
+    "D00EF1A4 0160",
+    "800EF1AA 05F5"
+   ]
+  },
+  {
+   "id": "ps1-slus-01251-psxdc-infinite-hp-in-battle-character-1",
+   "console": "ps1",
+   "kind": "gameshark",
+   "category": "cheat",
+   "name": "Infinite HP in battle Character 1",
+   "title": "Final Fantasy IX (USA, Canada) (Disc 1)",
+   "serials": [
+    "SLUS-01251",
+    "SLUS-01295",
+    "SLUS-01296",
+    "SLUS-01297"
+   ],
+   "author": "PSX Datacenter",
+   "author_url": "https://psxdatacenter.com/",
+   "licence": "Not stated (the site: free to post elsewhere with credit)",
+   "homepage": "https://psxdatacenter.com/games/U/F/SLUS-01251.html",
+   "notes": "From the game's page on PSX Datacenter.",
+   "verified": false,
+   "recommended": false,
+   "lines": [
+    "D01044B8 0100",
+    "80108F24 270F",
+    "D01044B8 0100",
+    "80098668 270F"
+   ]
+  },
+  {
+   "id": "ps1-slus-01251-psxdc-infinite-mp-in-battle-character-1",
+   "console": "ps1",
+   "kind": "gameshark",
+   "category": "cheat",
+   "name": "Infinite MP in battle Character 1",
+   "title": "Final Fantasy IX (USA, Canada) (Disc 1)",
+   "serials": [
+    "SLUS-01251",
+    "SLUS-01295",
+    "SLUS-01296",
+    "SLUS-01297"
+   ],
+   "author": "PSX Datacenter",
+   "author_url": "https://psxdatacenter.com/",
+   "licence": "Not stated (the site: free to post elsewhere with credit)",
+   "homepage": "https://psxdatacenter.com/games/U/F/SLUS-01251.html",
+   "notes": "From the game's page on PSX Datacenter.",
+   "verified": false,
+   "recommended": false,
+   "lines": [
+    "D01044B8 0100",
+    "80108F26 270F",
+    "D01044B8 0100",
+    "8009866E 270F"
+   ]
+  },
+  {
+   "id": "ps1-slus-01251-psxdc-infinite-hp-in-battle-character-2",
+   "console": "ps1",
+   "kind": "gameshark",
+   "category": "cheat",
+   "name": "Infinite HP in battle Character 2",
+   "title": "Final Fantasy IX (USA, Canada) (Disc 1)",
+   "serials": [
+    "SLUS-01251",
+    "SLUS-01295",
+    "SLUS-01296",
+    "SLUS-01297"
+   ],
+   "author": "PSX Datacenter",
+   "author_url": "https://psxdatacenter.com/",
+   "licence": "Not stated (the site: free to post elsewhere with credit)",
+   "homepage": "https://psxdatacenter.com/games/U/F/SLUS-01251.html",
+   "notes": "From the game's page on PSX Datacenter.",
+   "verified": false,
+   "recommended": false,
+   "lines": [
+    "D01044B8 0100",
+    "80108FF4 270F",
+    "D01044B8 0100",
+    "80098B10 270F"
+   ]
+  },
+  {
+   "id": "ps1-slus-01251-psxdc-infinite-mp-in-battle-character-2",
+   "console": "ps1",
+   "kind": "gameshark",
+   "category": "cheat",
+   "name": "Infinite MP in battle Character 2",
+   "title": "Final Fantasy IX (USA, Canada) (Disc 1)",
+   "serials": [
+    "SLUS-01251",
+    "SLUS-01295",
+    "SLUS-01296",
+    "SLUS-01297"
+   ],
+   "author": "PSX Datacenter",
+   "author_url": "https://psxdatacenter.com/",
+   "licence": "Not stated (the site: free to post elsewhere with credit)",
+   "homepage": "https://psxdatacenter.com/games/U/F/SLUS-01251.html",
+   "notes": "From the game's page on PSX Datacenter.",
+   "verified": false,
+   "recommended": false,
+   "lines": [
+    "D01044B8 0100",
+    "80108FF6 270F",
+    "D01044B8 0100",
+    "80098B16 270F"
+   ]
+  },
+  {
+   "id": "ps1-slus-01251-psxdc-infinite-hp-in-battle-character-3",
+   "console": "ps1",
+   "kind": "gameshark",
+   "category": "cheat",
+   "name": "Infinite HP in battle Character 3",
+   "title": "Final Fantasy IX (USA, Canada) (Disc 1)",
+   "serials": [
+    "SLUS-01251",
+    "SLUS-01295",
+    "SLUS-01296",
+    "SLUS-01297"
+   ],
+   "author": "PSX Datacenter",
+   "author_url": "https://psxdatacenter.com/",
+   "licence": "Not stated (the site: free to post elsewhere with credit)",
+   "homepage": "https://psxdatacenter.com/games/U/F/SLUS-01251.html",
+   "notes": "From the game's page on PSX Datacenter.",
+   "verified": false,
+   "recommended": false,
+   "lines": [
+    "D01044B8 0100",
+    "801090C4 270F",
+    "D01044B8 0100",
+    "80098FB8 270F"
+   ]
+  },
+  {
+   "id": "ps1-slus-01251-psxdc-infinite-mp-in-battle-character-3",
+   "console": "ps1",
+   "kind": "gameshark",
+   "category": "cheat",
+   "name": "Infinite MP in battle Character 3",
+   "title": "Final Fantasy IX (USA, Canada) (Disc 1)",
+   "serials": [
+    "SLUS-01251",
+    "SLUS-01295",
+    "SLUS-01296",
+    "SLUS-01297"
+   ],
+   "author": "PSX Datacenter",
+   "author_url": "https://psxdatacenter.com/",
+   "licence": "Not stated (the site: free to post elsewhere with credit)",
+   "homepage": "https://psxdatacenter.com/games/U/F/SLUS-01251.html",
+   "notes": "From the game's page on PSX Datacenter.",
+   "verified": false,
+   "recommended": false,
+   "lines": [
+    "D01044B8 0100",
+    "801090C6 270F",
+    "D01044B8 0100",
+    "80098FBE 270F"
+   ]
+  },
+  {
+   "id": "ps1-slus-01251-psxdc-infinite-hp-in-battle-character-4",
+   "console": "ps1",
+   "kind": "gameshark",
+   "category": "cheat",
+   "name": "Infinite HP in battle Character 4",
+   "title": "Final Fantasy IX (USA, Canada) (Disc 1)",
+   "serials": [
+    "SLUS-01251",
+    "SLUS-01295",
+    "SLUS-01296",
+    "SLUS-01297"
+   ],
+   "author": "PSX Datacenter",
+   "author_url": "https://psxdatacenter.com/",
+   "licence": "Not stated (the site: free to post elsewhere with credit)",
+   "homepage": "https://psxdatacenter.com/games/U/F/SLUS-01251.html",
+   "notes": "From the game's page on PSX Datacenter.",
+   "verified": false,
+   "recommended": false,
+   "lines": [
+    "D01044B8 0100",
+    "80109194 270F",
+    "D01044B8 0100",
+    "80099460 270F"
+   ]
+  },
+  {
+   "id": "ps1-slus-01251-psxdc-infinite-mp-in-battle-character-4",
+   "console": "ps1",
+   "kind": "gameshark",
+   "category": "cheat",
+   "name": "Infinite MP in battle Character 4",
+   "title": "Final Fantasy IX (USA, Canada) (Disc 1)",
+   "serials": [
+    "SLUS-01251",
+    "SLUS-01295",
+    "SLUS-01296",
+    "SLUS-01297"
+   ],
+   "author": "PSX Datacenter",
+   "author_url": "https://psxdatacenter.com/",
+   "licence": "Not stated (the site: free to post elsewhere with credit)",
+   "homepage": "https://psxdatacenter.com/games/U/F/SLUS-01251.html",
+   "notes": "From the game's page on PSX Datacenter.",
+   "verified": false,
+   "recommended": false,
+   "lines": [
+    "D01044B8 0100",
+    "80109196 270F",
+    "D01044B8 0100",
+    "80099466 270F"
    ]
   },
   {

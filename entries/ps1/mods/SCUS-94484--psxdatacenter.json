@@ -1,0 +1,47 @@
+[
+  {
+    "id": "ps1-scus-94484-psxdc-enable-code-must-be-on",
+    "console": "ps1",
+    "kind": "gameshark",
+    "category": "cheat",
+    "name": "Enable Code (Must Be On)",
+    "title": "Wild Arms 2 (USA) (Disc 1)",
+    "serials": [
+      "SCUS-94484",
+      "SCUS-94498"
+    ],
+    "author": "PSX Datacenter",
+    "author_url": "https://psxdatacenter.com/",
+    "licence": "Not stated (the site: free to post elsewhere with credit)",
+    "homepage": "https://psxdatacenter.com/games/U/W/SCUS-94484.html",
+    "notes": "From the game's page on PSX Datacenter.",
+    "verified": false,
+    "recommended": false,
+    "lines": [
+      "D0028354 023A",
+      "80028356 1000"
+    ]
+  },
+  {
+    "id": "ps1-scus-94484-psxdc-infinite-money",
+    "console": "ps1",
+    "kind": "gameshark",
+    "category": "cheat",
+    "name": "Infinite Money",
+    "title": "Wild Arms 2 (USA) (Disc 1)",
+    "serials": [
+      "SCUS-94484",
+      "SCUS-94498"
+    ],
+    "author": "PSX Datacenter",
+    "author_url": "https://psxdatacenter.com/",
+    "licence": "Not stated (the site: free to post elsewhere with credit)",
+    "homepage": "https://psxdatacenter.com/games/U/W/SCUS-94484.html",
+    "notes": "From the game's page on PSX Datacenter.",
+    "verified": false,
+    "recommended": false,
+    "lines": [
+      "8011AEEC FFFF"
+    ]
+  }
+]
