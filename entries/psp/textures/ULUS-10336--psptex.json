@@ -4,7 +4,9 @@
     "console": "psp",
     "name": "HD Textures",
     "title": "Crisis Core: Final Fantasy VII",
-    "serials": ["ULUS-10336"],
+    "serials": [
+      "ULUS-10336"
+    ],
     "author": "eqprog",
     "author_url": "https://github.com/eqprog",
     "licence": "Not stated",
@@ -15,8 +17,16 @@
     "recommended": false,
     "format": "zip",
     "layout": "single",
-    "textures": ["png"],
+    "textures": [
+      "png"
+    ],
     "size": 3276317766,
-    "source": {"type": "github_repo_path", "repo": "eqprog/FF7CCUP", "ref": "master", "path": ""}
+    "source": {
+      "type": "github_repo_path",
+      "repo": "eqprog/FF7CCUP",
+      "ref": "master",
+      "path": ""
+    },
+    "emulator": "ppsspp"
   }
 ]

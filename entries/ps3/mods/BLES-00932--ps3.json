@@ -41,7 +41,8 @@
     "homepage": "https://rpcs3.net/compatibility?patch&api=v1&v=1.2",
     "notes": "Changes the picture aspect ratio. Enable it in RPCS3's Patch Manager.",
     "verified": false,
-    "recommended": false
+    "recommended": false,
+    "aspect": "16:9"
   },
   {
     "id": "ps3-bles-00932-disable-motion-blur",

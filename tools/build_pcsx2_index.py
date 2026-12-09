@@ -19,7 +19,7 @@ section "-": its lines always apply.
 Index format:
   psxr-pcsx2-index 1
   pcsx2_patches <40 hex>
-  ps2 TAB <serial or -> TAB <CRC> TAB <file name> TAB <size> TAB <SHA-256> TAB <section> TAB <category>
+  ps2 TAB <serial or -> TAB <CRC> TAB <file name> TAB <size> TAB <SHA-256> TAB <section> TAB <category> TAB <translation or ->
 """
 import argparse
 import hashlib
@@ -28,7 +28,7 @@ import re
 import sys
 
 MAGIC = "psxr-pcsx2-index 1"
-CATEGORIES = ("widescreen", "framerate", "graphics", "fix", "region", "translation", "other")
+CATEGORIES = ("widescreen", "framerate", "graphics", "fix", "region", "other")
 SERIAL = re.compile(r"[A-Z]{4}-[0-9]{5}")
 CRC = re.compile(r"[0-9A-Fa-f]{1,8}")
 NAME = re.compile(r"^(?:([A-Z]{4}-[0-9]{5})_)?([0-9A-Fa-f]{1,8})\.pnach$")
@@ -48,21 +48,18 @@ CATEGORY_TABLE = (
 
 
 LANGS = "english|spanish|russian|portuguese|french|german|italian|polish|chinese|turkish|arabic|korean"
-# A translation: the file's gametitle or a section title says so. A plain "ENGLISH" or "SPANISH" after
+# A fan translation build: the file's gametitle or a section title says so. A plain "ENGLISH" or "SPANISH" after
 # a PAL disc's serial is that disc's own language, not a translation, and does not match.
 TRANSLATION = re.compile(r"translat|\b(%s)[ -]*(fan[ -]*)?patch|\bpatched\b.*\b(%s)\b|\b(%s)\b.*\bpatched\b|"
                          r"fan[ -]?(trans|sub|dub)" % (LANGS, LANGS, LANGS), flags=re.I)
 
 
-def categorise(section, gametitle=""):
-    """"translation" when the section or the file's gametitle says it is a translation or an
-    English patch (every section of such a file), else the first table row that fits."""
-    if TRANSLATION.search(section) or TRANSLATION.search(gametitle):
-        return "translation"
-    return title_category(section)
+def is_translation(section, gametitle=""):
+    """True when the section or the file's gametitle says it is a fan translation or English patch."""
+    return bool(TRANSLATION.search(section) or TRANSLATION.search(gametitle))
 
 
-def title_category(section):
+def categorise(section):
     for category, pattern in CATEGORY_TABLE:
         if re.search(pattern, section, flags=re.I):
             return category
@@ -111,8 +108,9 @@ def build(commit, files):
             if not clean(section):
                 skipped.append("%s [%r]" % (name, section))
                 continue
-            category = categorise(section, gametitle) if section != "-" else categorise("", gametitle)
-            rows.append("\t".join(("ps2", serial, crc, name, size, digest, section, category)))
+            category = categorise(section) if section != "-" else "other"
+            build_flag = "translation" if is_translation(section if section != "-" else "", gametitle) else "-"
+            rows.append("\t".join(("ps2", serial, crc, name, size, digest, section, category, build_flag)))
     lines = [MAGIC, "pcsx2_patches " + commit,
              "# Built by tools/build_pcsx2_index.py from pcsx2_patches",
              "# (https://github.com/PCSX2/pcsx2_patches, patches/) at the commit above.",
@@ -121,9 +119,9 @@ def build(commit, files):
              "# credited to their authors in each file's author= lines; none is copied here.",
              "# Changes: reduced to one line per [section]: serial, CRC, file name, size, SHA-256,",
              "# section name as upstream has it, and a category guessed from the section name only",
-             "# (widescreen, framerate, graphics, fix, region, other; table in the tool), or",
-             "# translation where the section or the file's gametitle says it is a translation or",
-             "# English patch (then every section of that file).",
+             "# (widescreen, framerate, graphics, fix, region, other; table in the tool).",
+             "# Last column: \"translation\" where the file's gametitle or the section says the file is a fan",
+             "# translation or English patch build (the category is not changed by it), else \"-\".",
              "# %d sections in %d files, %d of them translation" % (
                  len(rows), len({r.split("\t")[3] for r in rows}),
                  sum(1 for r in rows if r.endswith("\ttranslation")))]
@@ -145,8 +143,8 @@ def check(text):
         problems.append("line %d: not a pcsx2_patches commit" % body[1][0])
     for n, line in body[2:]:
         f = line.split("\t")
-        if len(f) != 8:
-            problems.append("line %d: not eight fields" % n)
+        if len(f) != 9:
+            problems.append("line %d: not nine fields" % n)
         elif f[0] != "ps2":
             problems.append("line %d: console is not ps2" % n)
         elif f[1] != "-" and not SERIAL.fullmatch(f[1]):
@@ -163,6 +161,8 @@ def check(text):
             problems.append("line %d: bad section name" % n)
         elif f[7] not in CATEGORIES:
             problems.append("line %d: unknown category" % n)
+        elif f[8] not in ("translation", "-"):
+            problems.append("line %d: bad translation flag" % n)
     return problems
 
 

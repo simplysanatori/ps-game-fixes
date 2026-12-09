@@ -4,7 +4,9 @@
     "console": "psp",
     "name": "HD Textures 4x",
     "title": "Monster Hunter Freedom Unite",
-    "serials": ["ULUS-10391"],
+    "serials": [
+      "ULUS-10391"
+    ],
     "author": "three5media",
     "author_url": "https://github.com/three5media",
     "licence": "Not stated",
@@ -15,9 +17,17 @@
     "recommended": false,
     "format": "zip",
     "layout": "single",
-    "textures": ["png"],
+    "textures": [
+      "png"
+    ],
     "scale": "4x",
     "size": 1252735620,
-    "source": {"type": "github_repo_path", "repo": "three5media/mfhu-hd-retexture", "ref": "main", "path": "ULUS10391/"}
+    "source": {
+      "type": "github_repo_path",
+      "repo": "three5media/mfhu-hd-retexture",
+      "ref": "main",
+      "path": "ULUS10391/"
+    },
+    "emulator": "ppsspp"
   }
 ]

@@ -20,7 +20,8 @@
     "homepage": "https://rpcs3.net/compatibility?patch&api=v1&v=1.2",
     "notes": "Makes the game render in true widescreen. Enable it in RPCS3's Patch Manager.",
     "verified": false,
-    "recommended": false
+    "recommended": false,
+    "aspect": "16:9"
   },
   {
     "id": "ps3-bcus-98229-true-widescreen-05408b",
@@ -43,6 +44,7 @@
     "homepage": "https://rpcs3.net/compatibility?patch&api=v1&v=1.2",
     "notes": "Makes the game render in true widescreen. Enable it in RPCS3's Patch Manager.",
     "verified": false,
-    "recommended": false
+    "recommended": false,
+    "aspect": "16:9"
   }
 ]

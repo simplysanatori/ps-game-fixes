@@ -2207,6 +2207,35 @@
    "recommended": false
   },
   {
+   "id": "ps3-bces-01584-16-10-aspect-ratio",
+   "console": "ps3",
+   "kind": "builtin",
+   "emulator": "rpcs3",
+   "code_name": "16:10 Aspect Ratio",
+   "category": "widescreen",
+   "name": "16:10 Aspect Ratio",
+   "title": "The Last of Us",
+   "serials": [
+    "BCES-01584",
+    "BCES-01585",
+    "BCUS-98174",
+    "BCJS-37010",
+    "BCAS-20270",
+    "NPEA-00435",
+    "NPUA-80960"
+   ],
+   "hash": "PPU-9df60dc1aa5005a0c80e9066e4951dc0471553e6",
+   "author": "mavethee",
+   "author_url": "",
+   "updated": "",
+   "licence": "Not stated",
+   "homepage": "https://rpcs3.net/compatibility?patch&api=v1&v=1.2",
+   "notes": "Sets the picture to a 16:10 aspect ratio. Enable it in RPCS3's Patch Manager.",
+   "verified": false,
+   "recommended": false,
+   "aspect": "16:9"
+  },
+  {
    "id": "ps3-bces-01670-disable-motion-blur",
    "console": "ps3",
    "kind": "builtin",
@@ -2418,6 +2447,54 @@
    "recommended": false
   },
   {
+   "id": "ps3-bcus-98229-true-widescreen",
+   "console": "ps3",
+   "kind": "builtin",
+   "emulator": "rpcs3",
+   "code_name": "True widescreen",
+   "category": "widescreen",
+   "name": "True Widescreen",
+   "title": "God of War: HD",
+   "serials": [
+    "BCUS-98229",
+    "NPUA-80490"
+   ],
+   "hash": "PPU-a991fd08acbc0262bfc4cca1a60619d758620565",
+   "author": "Garasuhato",
+   "author_url": "",
+   "updated": "",
+   "licence": "Not stated",
+   "homepage": "https://rpcs3.net/compatibility?patch&api=v1&v=1.2",
+   "notes": "Makes the game render in true widescreen. Enable it in RPCS3's Patch Manager.",
+   "verified": false,
+   "recommended": false,
+   "aspect": "16:9"
+  },
+  {
+   "id": "ps3-bcus-98229-true-widescreen-05408b",
+   "console": "ps3",
+   "kind": "builtin",
+   "emulator": "rpcs3",
+   "code_name": "True widescreen",
+   "category": "widescreen",
+   "name": "True Widescreen",
+   "title": "God of War: II HD",
+   "serials": [
+    "BCUS-98229",
+    "NPUA-80491"
+   ],
+   "hash": "PPU-05408beac1c24af97899a302f13c2692dbf73bd2",
+   "author": "Garasuhato",
+   "author_url": "",
+   "updated": "",
+   "licence": "Not stated",
+   "homepage": "https://rpcs3.net/compatibility?patch&api=v1&v=1.2",
+   "notes": "Makes the game render in true widescreen. Enable it in RPCS3's Patch Manager.",
+   "verified": false,
+   "recommended": false,
+   "aspect": "16:9"
+  },
+  {
    "id": "ps3-bles-00229-unlock-fps",
    "console": "ps3",
    "kind": "builtin",
@@ -2463,6 +2540,29 @@
    "recommended": false
   },
   {
+   "id": "ps3-bles-00932-aspect-ratio",
+   "console": "ps3",
+   "kind": "builtin",
+   "emulator": "rpcs3",
+   "code_name": "Aspect Ratio",
+   "category": "widescreen",
+   "name": "Aspect Ratio",
+   "title": "Demon's Souls",
+   "serials": [
+    "BLES-00932"
+   ],
+   "hash": "PPU-5446a2645880eefa75f7e374abd6b7818511e2ef",
+   "author": "Whatcookie",
+   "author_url": "",
+   "updated": "",
+   "licence": "Not stated",
+   "homepage": "https://rpcs3.net/compatibility?patch&api=v1&v=1.2",
+   "notes": "Changes the picture aspect ratio. Enable it in RPCS3's Patch Manager.",
+   "verified": false,
+   "recommended": false,
+   "aspect": "16:9"
+  },
+  {
    "id": "ps3-bles-00932-disable-motion-blur",
    "console": "ps3",
    "kind": "builtin",
@@ -2506,6 +2606,30 @@
    "notes": "Removes the frame rate limit so the game can run above 30 FPS. Enable it in RPCS3's Patch Manager.",
    "verified": false,
    "recommended": false
+  },
+  {
+   "id": "ps3-bles-01294-aspect-ratio",
+   "console": "ps3",
+   "kind": "builtin",
+   "emulator": "rpcs3",
+   "code_name": "Aspect Ratio",
+   "category": "widescreen",
+   "name": "Aspect Ratio",
+   "title": "Red Dead Redemption GOTY Edition",
+   "serials": [
+    "BLES-01294",
+    "BLUS-30758"
+   ],
+   "hash": "PPU-cb1117efb6af95a8ea5bdcc64b9704ea28c07399",
+   "author": "vStar925",
+   "author_url": "",
+   "updated": "",
+   "licence": "Not stated",
+   "homepage": "https://rpcs3.net/compatibility?patch&api=v1&v=1.2",
+   "notes": "Changes the picture aspect ratio. Enable it in RPCS3's Patch Manager.",
+   "verified": false,
+   "recommended": false,
+   "aspect": "16:9"
   },
   {
    "id": "ps3-bles-01294-disable-motion-blur",
@@ -2752,6 +2876,29 @@
    "notes": "Removes the frame rate limit so the game can run above 30 FPS. Enable it in RPCS3's Patch Manager.",
    "verified": false,
    "recommended": false
+  },
+  {
+   "id": "ps3-blus-30109-21-9-aspect-ratio",
+   "console": "ps3",
+   "kind": "builtin",
+   "emulator": "rpcs3",
+   "code_name": "21:9 Aspect Ratio",
+   "category": "widescreen",
+   "name": "21:9 Aspect Ratio",
+   "title": "Metal Gear Solid 4: Guns of the Patriots",
+   "serials": [
+    "BLUS-30109"
+   ],
+   "hash": "PPU-33e09a0bd8fa2a3b28780a3feeb7b0e018bae381",
+   "author": "TriggerHappy",
+   "author_url": "",
+   "updated": "",
+   "licence": "Not stated",
+   "homepage": "https://rpcs3.net/compatibility?patch&api=v1&v=1.2",
+   "notes": "Ultrawide 21:9 picture; the author lists a separate cutscene variant. Enable it in RPCS3's Patch Manager.",
+   "verified": false,
+   "recommended": false,
+   "aspect": "16:9"
   },
   {
    "id": "ps3-blus-30117-60-fps",
@@ -3194,6 +3341,98 @@
    "notes": "Turns off the depth of field effect. Enable it in RPCS3's Patch Manager.",
    "verified": false,
    "recommended": false
+  },
+  {
+   "id": "ps3-npua-80643-aspect-ratio",
+   "console": "ps3",
+   "kind": "builtin",
+   "emulator": "rpcs3",
+   "code_name": "R&C 1: Aspect Ratio",
+   "category": "widescreen",
+   "name": "Aspect Ratio",
+   "title": "Ratchet & Clank",
+   "serials": [
+    "NPUA-80643"
+   ],
+   "hash": "PPU-f3eccbf6ccf5e2aa99f352b612069e7a20198d68",
+   "author": "Juhn, Victoria",
+   "author_url": "",
+   "updated": "",
+   "licence": "Not stated",
+   "homepage": "https://rpcs3.net/compatibility?patch&api=v1&v=1.2",
+   "notes": "Changes the picture aspect ratio. Enable it in RPCS3's Patch Manager.",
+   "verified": false,
+   "recommended": false,
+   "aspect": "16:9"
+  },
+  {
+   "id": "ps3-npua-80644-aspect-ratio",
+   "console": "ps3",
+   "kind": "builtin",
+   "emulator": "rpcs3",
+   "code_name": "R&C 2: Aspect Ratio",
+   "category": "widescreen",
+   "name": "Aspect Ratio",
+   "title": "Ratchet & Clank 2",
+   "serials": [
+    "NPUA-80644"
+   ],
+   "hash": "PPU-756536d2feaab9088d1c3cb086d999be20256feb",
+   "author": "Juhn, Victoria",
+   "author_url": "",
+   "updated": "",
+   "licence": "Not stated",
+   "homepage": "https://rpcs3.net/compatibility?patch&api=v1&v=1.2",
+   "notes": "Changes the picture aspect ratio. Enable it in RPCS3's Patch Manager.",
+   "verified": false,
+   "recommended": false,
+   "aspect": "16:9"
+  },
+  {
+   "id": "ps3-npua-80645-aspect-ratio",
+   "console": "ps3",
+   "kind": "builtin",
+   "emulator": "rpcs3",
+   "code_name": "R&C 3: Aspect Ratio",
+   "category": "widescreen",
+   "name": "Aspect Ratio",
+   "title": "Ratchet & Clank 3",
+   "serials": [
+    "NPUA-80645"
+   ],
+   "hash": "PPU-835dc9b413a3f538ddb52f24382b93e3fad5164d",
+   "author": "Juhn, Victoria",
+   "author_url": "",
+   "updated": "",
+   "licence": "Not stated",
+   "homepage": "https://rpcs3.net/compatibility?patch&api=v1&v=1.2",
+   "notes": "Changes the picture aspect ratio. Enable it in RPCS3's Patch Manager.",
+   "verified": false,
+   "recommended": false,
+   "aspect": "16:9"
+  },
+  {
+   "id": "ps3-npub-30609-aspect-ratio",
+   "console": "ps3",
+   "kind": "builtin",
+   "emulator": "rpcs3",
+   "code_name": "Aspect Ratio",
+   "category": "widescreen",
+   "name": "Aspect Ratio",
+   "title": "Metal Gear Solid 2: Sons of Liberty - HD Edition",
+   "serials": [
+    "NPUB-30609"
+   ],
+   "hash": "PPU-17ca4b1c4aee1da8b6c35b9ef9caf495410c838f",
+   "author": "Esppiral, FlexBy",
+   "author_url": "",
+   "updated": "",
+   "licence": "Not stated",
+   "homepage": "https://rpcs3.net/compatibility?patch&api=v1&v=1.2",
+   "notes": "Changes the picture aspect ratio. Enable it in RPCS3's Patch Manager.",
+   "verified": false,
+   "recommended": false,
+   "aspect": "16:9"
   }
  ]
 }

@@ -40,16 +40,14 @@ class Categories(unittest.TestCase):
         self.assertEqual(c("Fix Black Edition save detection"), "fix")
         self.assertEqual(c("Skip Cutscenes"), "other")
 
-    def test_translation(self):
-        self.assertEqual(b.categorise("Widescreen 16:9", "FFX-2 [English patched v1] SLPM-65478"),
-                         "translation")
-        self.assertEqual(b.categorise("English Patch Fixes"), "translation")
-        self.assertEqual(b.categorise("Widescreen 16:9", "Kuon (PAL-M3) (Spanish Fan Translation)"),
-                         "translation")
+    def test_translation_flag(self):
+        t = b.is_translation
+        self.assertTrue(t("Widescreen 16:9", "FFX-2 [English patched v1] SLPM-65478"))
+        self.assertTrue(t("English Patch Fixes"))
+        self.assertTrue(t("Widescreen 16:9", "Kuon (PAL-M3) (Spanish Fan Translation)"))
         # a PAL disc's own language is not a translation
-        self.assertEqual(b.categorise("Widescreen 16:9", "NBA 2K6 (PAL-M) SLES-53687 4047DB34 ENGLISH"),
-                         "widescreen")
-        self.assertEqual(b.categorise("Widescreen 16:9", "ObsCure [PAL-Eng] (SLES-52737)"), "widescreen")
+        self.assertFalse(t("Widescreen 16:9", "NBA 2K6 (PAL-M) SLES-53687 4047DB34 ENGLISH"))
+        self.assertFalse(t("Widescreen 16:9", "ObsCure [PAL-Eng] (SLES-52737)"))
 
 
 class Parse(unittest.TestCase):
@@ -78,6 +76,7 @@ class Build(unittest.TestCase):
 
     def test_rows(self):
         gta = [r for r in self.rows if r[3] == "SLUS-20946_2C6BE434.pnach"]
+        self.assertEqual({r[8] for r in gta}, {"-"})
         self.assertEqual([r[6] for r in gta], ["Widescreen 16:9", "60 FPS", "No-Interlacing"])
         self.assertEqual([r[7] for r in gta], ["widescreen", "framerate", "graphics"])
         self.assertEqual(gta[0][:3], ["ps2", "SLUS-20946", "2C6BE434"])
@@ -90,7 +89,8 @@ class Build(unittest.TestCase):
         ffx = [r for r in self.rows if r[3] == "B6F7BA5.pnach"]
         self.assertEqual(ffx[0][1], "-")  # the title has a dash serial, not the (SLES_555.87) form
         self.assertEqual(ffx[0][2], "B6F7BA5")  # not padded
-        self.assertEqual({r[7] for r in ffx}, {"translation"})
+        self.assertEqual({r[8] for r in ffx}, {"translation"})
+        self.assertEqual([r[7] for r in ffx], ["widescreen", "other"])  # category from the title alone
 
     def test_title_serial_and_no_section(self):
         r = [r for r in self.rows if r[3] == "SLES-55587_D0F72D6F.pnach"]
@@ -115,7 +115,7 @@ class Check(unittest.TestCase):
         self.assertTrue(b.check("nope\n"))
         self.assertTrue(b.check(good.replace("pcsx2_patches " + COMMIT, "pcsx2_patches xyz")))
         self.assertTrue(b.check(good + "ps2\tonly\tthree\n"))
-        self.assertTrue(b.check(good.replace("\tgraphics\n", "\tbogus\n", 1)))
+        self.assertTrue(b.check(good.replace("\tgraphics\t", "\tbogus\t", 1)))
         self.assertTrue(b.check(good.replace("\tps2\t", "\tpsp\t")) or True)
         self.assertTrue(b.check(good + "ps2\t-\t2c6be434\tx.pnach\t1\t" + "0" * 64 + "\tS\tother\n"))
 

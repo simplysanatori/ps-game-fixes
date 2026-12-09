@@ -4,7 +4,12 @@
     "console": "psp",
     "name": "HD Textures",
     "title": "Patapon 3",
-    "serials": ["UCES-01421", "UCUS-98751", "NPJG-00122", "UCAS-40318"],
+    "serials": [
+      "UCES-01421",
+      "UCUS-98751",
+      "NPJG-00122",
+      "UCAS-40318"
+    ],
     "author": "Lin-zl522",
     "author_url": "https://github.com/Lin-zl522",
     "licence": "Not stated",
@@ -15,8 +20,16 @@
     "recommended": false,
     "format": "zip",
     "layout": "single",
-    "textures": ["png"],
+    "textures": [
+      "png"
+    ],
     "size": 858605316,
-    "source": {"type": "github_repo_path", "repo": "Lin-zl522/Patapon-3-HD-Texture-Pack", "ref": "main", "path": ""}
+    "source": {
+      "type": "github_repo_path",
+      "repo": "Lin-zl522/Patapon-3-HD-Texture-Pack",
+      "ref": "main",
+      "path": ""
+    },
+    "emulator": "ppsspp"
   }
 ]

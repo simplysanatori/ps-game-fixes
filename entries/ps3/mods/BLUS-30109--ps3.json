@@ -41,6 +41,7 @@
     "homepage": "https://rpcs3.net/compatibility?patch&api=v1&v=1.2",
     "notes": "Ultrawide 21:9 picture; the author lists a separate cutscene variant. Enable it in RPCS3's Patch Manager.",
     "verified": false,
-    "recommended": false
+    "recommended": false,
+    "aspect": "16:9"
   }
 ]

@@ -81,6 +81,7 @@
     "homepage": "https://rpcs3.net/compatibility?patch&api=v1&v=1.2",
     "notes": "Sets the picture to a 16:10 aspect ratio. Enable it in RPCS3's Patch Manager.",
     "verified": false,
-    "recommended": false
+    "recommended": false,
+    "aspect": "16:9"
   }
 ]

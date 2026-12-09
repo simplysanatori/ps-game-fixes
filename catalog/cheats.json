@@ -72,6 +72,24 @@
    "format": "libretro_cht",
    "games": 1000,
    "notes": "One .cht file per release. The GitHub listing is capped at 1000 files, so the real count is higher and not verified. Codes are libretro cht form. Not checked for code type."
+  },
+  {
+   "id": "psp-saramagrean-cwcheat-database-plus",
+   "console": "psp",
+   "name": "CWCheat Database Plus",
+   "author": "Saramagrean",
+   "licence": "Not stated",
+   "homepage": "https://github.com/Saramagrean/CWCheat-Database-Plus-",
+   "updated": "2026-12",
+   "source": {
+    "type": "github_repo_path",
+    "repo": "Saramagrean/CWCheat-Database-Plus-",
+    "ref": "master",
+    "path": "cheat.db"
+   },
+   "format": "ppsspp_cheatdb",
+   "games": 2678,
+   "notes": "A single cheat.db (about 9.2 MB) for PPSSPP. The README credits the PPSSPP forum CWCheat threads, GameHacking, LunaMoo and others. No licence in the repo. 2,678 distinct game IDs in its _S lines (cheat.db read from GitHub on 2026-12-09). Code syntax not checked here. The PPSSPP download option saves it to PSP/Cheats/cheat.db."
   }
  ]
 }

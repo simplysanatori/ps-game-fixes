@@ -4,18 +4,26 @@
     "console": "ps2",
     "name": "AI Upscaled Textures",
     "title": "Dragon Ball Z: Budokai Tenkaichi 3",
-    "serials": ["SLUS-21678"],
+    "serials": [
+      "SLUS-21678"
+    ],
     "author": "Sal9im",
     "author_url": "https://gbatemp.net/threads/my-texture-pack-collection.660375/",
     "licence": "Not stated",
     "homepage": "https://gbatemp.net/threads/dragon-ball-z-budokai-tenkaichi-3-slus-21678-hd-texture-pack.659662/",
     "updated": "2026-10-14",
-    "notes": "AI-upscaled DDS replacements for the USA release, made with 4xHDcube and Real-ESRGAN Plus, with a replaced font. The author says every character, stage and UI texture is covered; optional Original font and Xbox Layout buttons go into replacements. Pack is about 2 GB. Tested on PCSX2 2.0.2 and 2.1.121.",
+    "notes": "AI-upscaled DDS replacements for the USA release, made with 4xHDcube and Real-ESRGAN Plus, with a replaced font. The author says every character, stage and UI texture is covered; optional Original font and Xbox Layout buttons go into replacements. Drive file \"Dragon Ball Z -Budokai Tenkaichi 3.rar\", about 2.0 GB. Tested on PCSX2 2.0.2 and 2.1.121.",
     "verified": false,
     "recommended": false,
     "emulator": "pcsx2",
-    "source": {"type": "gdrive", "file_id": "1UOxJathEUiYxKOsXkcQDiQ9PgiyBw0_s"},
+    "source": {
+      "type": "gdrive",
+      "file_id": "1UOxJathEUiYxKOsXkcQDiQ9PgiyBw0_s"
+    },
     "layout": "single",
-    "textures": ["dds"]
+    "textures": [
+      "dds"
+    ],
+    "format": "rar"
   }
 ]

@@ -54,6 +54,127 @@
    },
    "format": "zip",
    "layout": "single"
+  },
+  {
+   "id": "ps2-slus-21678-ai-upscaled-textures",
+   "console": "ps2",
+   "name": "AI Upscaled Textures",
+   "title": "Dragon Ball Z: Budokai Tenkaichi 3",
+   "serials": [
+    "SLUS-21678"
+   ],
+   "author": "Sal9im",
+   "author_url": "https://gbatemp.net/threads/my-texture-pack-collection.660375/",
+   "licence": "Not stated",
+   "homepage": "https://gbatemp.net/threads/dragon-ball-z-budokai-tenkaichi-3-slus-21678-hd-texture-pack.659662/",
+   "updated": "2026-10-14",
+   "notes": "AI-upscaled DDS replacements for the USA release, made with 4xHDcube and Real-ESRGAN Plus, with a replaced font. The author says every character, stage and UI texture is covered; optional Original font and Xbox Layout buttons go into replacements. Drive file \"Dragon Ball Z -Budokai Tenkaichi 3.rar\", about 2.0 GB. Tested on PCSX2 2.0.2 and 2.1.121.",
+   "verified": false,
+   "recommended": false,
+   "emulator": "pcsx2",
+   "source": {
+    "type": "gdrive",
+    "file_id": "1UOxJathEUiYxKOsXkcQDiQ9PgiyBw0_s"
+   },
+   "layout": "single",
+   "textures": [
+    "dds"
+   ],
+   "format": "rar"
+  },
+  {
+   "id": "psp-uces01421-hd-textures",
+   "console": "psp",
+   "name": "HD Textures",
+   "title": "Patapon 3",
+   "serials": [
+    "UCES-01421",
+    "UCUS-98751",
+    "NPJG-00122",
+    "UCAS-40318"
+   ],
+   "author": "Lin-zl522",
+   "author_url": "https://github.com/Lin-zl522",
+   "licence": "Not stated",
+   "homepage": "https://github.com/Lin-zl522/Patapon-3-HD-Texture-Pack",
+   "updated": "2026-10",
+   "notes": "PNG textures with a textures.ini and hash-named files, built on WallSoGB's Patapon3Textures. Set Upscale Level to OFF and unzip into TEXTURES/<GAME_ID> for your region's serial.",
+   "verified": false,
+   "recommended": false,
+   "format": "zip",
+   "layout": "single",
+   "textures": [
+    "png"
+   ],
+   "size": 858605316,
+   "source": {
+    "type": "github_repo_path",
+    "repo": "Lin-zl522/Patapon-3-HD-Texture-Pack",
+    "ref": "main",
+    "path": ""
+   },
+   "emulator": "ppsspp"
+  },
+  {
+   "id": "psp-ulus10336-ai-upscale",
+   "console": "psp",
+   "name": "HD Textures",
+   "title": "Crisis Core: Final Fantasy VII",
+   "serials": [
+    "ULUS-10336"
+   ],
+   "author": "eqprog",
+   "author_url": "https://github.com/eqprog",
+   "licence": "Not stated",
+   "homepage": "https://github.com/eqprog/FF7CCUP",
+   "updated": "2022-01",
+   "notes": "Upscaled PNG textures for the US disc, about 3.3 GB. Clone or unzip into the TEXTURES/ULUS10336 folder and enable Replace textures; the optional mods folder is copied in by hand.",
+   "verified": false,
+   "recommended": false,
+   "format": "zip",
+   "layout": "single",
+   "textures": [
+    "png"
+   ],
+   "size": 3276317766,
+   "source": {
+    "type": "github_repo_path",
+    "repo": "eqprog/FF7CCUP",
+    "ref": "master",
+    "path": ""
+   },
+   "emulator": "ppsspp"
+  },
+  {
+   "id": "psp-ulus10391-hd-retexture",
+   "console": "psp",
+   "name": "HD Textures 4x",
+   "title": "Monster Hunter Freedom Unite",
+   "serials": [
+    "ULUS-10391"
+   ],
+   "author": "three5media",
+   "author_url": "https://github.com/three5media",
+   "licence": "Not stated",
+   "homepage": "https://github.com/three5media/mfhu-hd-retexture",
+   "updated": "2021-07",
+   "notes": "PNG retexture of the US disc, upscaled 4x (8x for armour, weapons, characters and monsters). Copy the ULUS10391 folder into PSP/TEXTURES and enable Replace textures; about 1.1 GB.",
+   "verified": false,
+   "recommended": false,
+   "format": "zip",
+   "layout": "single",
+   "textures": [
+    "png"
+   ],
+   "scale": "4x",
+   "size": 1252735620,
+   "source": {
+    "type": "github_repo_path",
+    "repo": "three5media/mfhu-hd-retexture",
+    "ref": "main",
+    "path": "ULUS10391/"
+   },
+   "emulator": "ppsspp"
   }
  ]
 }

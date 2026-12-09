@@ -13,7 +13,6 @@ entries/<console>/textures/<serial>--<slug>.json  linked texture packs of one ga
 entries/<console>/cheats/<source>.json            cheat collections, one file per source
 catalog/mods.json, textures.json, cheats.json     built from entries/ and games/ by tools/build.py
 docs/USER_GUIDE.md                                how patches, mods and texture packs are installed
-notes/research/                                   working notes from searches, not read by anything
 tools/                                            build.py and the index builders, each with its test
 ```
 
@@ -27,7 +26,7 @@ Each index lists one upstream database at one commit: one line a patch or file, 
 | `patches/rpcs3-index.tsv` | RPCS3's patch file | PS3 patches by serial and PPU hash |
 | `patches/ppsspp-compat-index.tsv` | PPSSPP `assets/compat.ini` | PSP fixes PPSSPP applies by itself, for the Mods tab to show |
 | `cheats/libretro-index.tsv` | [libretro-database](https://github.com/libretro/libretro-database) `cht/` (CC-BY-SA-4.0) | PS1 and PSP cheat files by serial |
-| `cheats/<db>-index.tsv` | the PSP cheat database and PS2 pnach collections chosen from notes/research/cheats.md | as above |
+| `cheats/<db>-index.tsv` | the PSP cheat database and PS2 pnach collections chosen by the owner | as above |
 
 The **Patches** list shows an index's widescreen and 60 FPS patches first, as TWiLight Menu++'s widescreen hacks are in ds-gba-game-fixes. An entry in `entries/` can point at an index line (`kind` `builtin`) to give it a badge or notes.
 
@@ -52,7 +51,7 @@ The **Patches** list shows an index's widescreen and 60 FPS patches first, as TW
 | `updated` | `YYYY-MM` or `YYYY-MM-DD`, from the source |
 | `notes` | one or two short sentences: what it does, what it needs |
 | `verified` | true only when tested here: booted, with before/after pictures of the same scene. Always false from a search |
-| `recommended` | the maintainer's pick. Always false from a search; candidates go in notes/research |
+| `recommended` | the maintainer's pick. Always false from a search; candidates stay in the owner's notes, outside this repo |
 
 ## mods: `kind`
 
