@@ -1,6 +1,12 @@
 # PlayStation Game Fixes
 
-Widescreen patches, 60 FPS patches, fixes, translations, cheats and texture packs for PS1, PS2, PSP and PS3 games. The sister repository of [3DS Game Fixes](https://github.com/simplysanatori/3ds-game-fixes), [DS and GBA Game Fixes](https://github.com/simplysanatori/ds-gba-game-fixes) and [GameCube and Wii Game Fixes](https://github.com/simplysanatori/gc-wii-game-fixes).
+Widescreen patches, 60 FPS patches, fixes, translations, cheats and texture packs for PS1, PS2, PSP and PS3 games.
+
+The sister repository of [3DS Game Fixes](https://github.com/simplysanatori/3ds-game-fixes), [DS and GBA Game Fixes](https://github.com/simplysanatori/ds-gba-game-fixes) and [GameCube and Wii Game Fixes](https://github.com/simplysanatori/gc-wii-game-fixes).
+
+## Why this exists
+
+Good patches, fixes and texture packs keep getting lost. Forums go down, like Citra's, links die, and what's left is buried in Reddit threads from five to ten years ago. I got tired of hunting for them, so I keep them here in one place, each linked to whoever made it.
 
 ## What is here
 
