@@ -1,0 +1,41 @@
+clrmamepro (
+	name "Sony - PlayStation"
+)
+
+game (
+	name "Breath of Fire III (USA)"
+	region "USA"
+	serial "SLUS-00422"
+	rom ( name "Breath of Fire III (USA).bin" size 1 crc 00000001 md5 AA sha1 BB serial "SLUS-00422" )
+)
+game (
+	name "Breath of Fire III (Germany) (En,Fr,De)"
+	region "Germany"
+	serial "SLES-01304"
+	rom ( name "Breath of Fire III (Germany) (En,Fr,De).bin" size 1 crc 00000002 serial "SLES-01304" )
+)
+game (
+	name "Final Fantasy VII (USA) (Disc 1)"
+	region "USA"
+	serial "SCUS-94163"
+	rom ( name "Final Fantasy VII (USA) (Disc 1).bin" size 1 crc 00000003 serial "SCUS-94163" )
+)
+game (
+	name "Final Fantasy VII (USA) (Disc 2)"
+	region "USA"
+	serial "SCUS-94164"
+	rom ( name "Final Fantasy VII (USA) (Disc 2).bin" size 1 crc 00000004 serial "SCUS-94164" )
+)
+game (
+	name "Breath of Fire III (Japan) (Beta)"
+	serial "SLPS-99999"
+	rom ( name "x.bin" size 1 crc 00000005 serial "SLPS-99999" )
+)
+game (
+	name "Odd Serial (USA)"
+	serial "A/B"
+	rom ( name "x.bin" size 1 crc 00000006 serial "A/B" )
+)
+game (
+	name "No Serial (USA)"
+)

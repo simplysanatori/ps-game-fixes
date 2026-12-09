@@ -1,0 +1,7 @@
+gametitle=Final Fantasy X-2 International + Last Mission [English patched v1] * NTSC-J * SLPM-65478 * 8E868B5B
+
+[Widescreen 16:9]
+patch=1,EE,00000010,word,00000001
+
+[Unlock Extra]
+patch=1,EE,00000014,word,00000001

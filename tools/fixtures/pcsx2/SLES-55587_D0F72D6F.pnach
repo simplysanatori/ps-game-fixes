@@ -1,0 +1,2 @@
+gametitle=Some Game [PAL-M5] (SLES_555.87)
+patch=1,EE,00000020,word,00000001

@@ -1,0 +1,16 @@
+clrmamepro (
+	name "Sony - PlayStation Portable"
+)
+
+game (
+	name "Daxter (USA)"
+	region "USA"
+	serial "UCUS-98618"
+	rom ( name "Daxter (USA).iso" size 1 crc 00000001 serial "UCUS-98618" )
+)
+game (
+	name "Daxter (Europe) (En,Fr,De)"
+	region "Europe"
+	serial "UCES-00130"
+	rom ( name "Daxter (Europe).iso" size 1 crc 00000002 serial "UCES-00130" )
+)
