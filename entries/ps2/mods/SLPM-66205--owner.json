@@ -1,0 +1,25 @@
+[
+  {
+    "id": "ps2-slpm-66205-english",
+    "console": "ps2",
+    "kind": "disc_patch",
+    "category": "translation",
+    "name": "English Translation",
+    "title": "Front Mission 5: Scars of the War (Japan)",
+    "serials": [
+      "SLPM-66205"
+    ],
+    "author": "Front Mission 5 Team",
+    "author_url": "https://www.romhacking.net/translations/1297/",
+    "licence": "Not stated",
+    "homepage": "https://www.romhacking.net/translations/1297/",
+    "updated": "2023-01-26",
+    "notes": "Version Patch 4 Complete. Original release only; the Ultimate Hits disc (SLPM-66421) doesn't work.",
+    "verified": false,
+    "recommended": false,
+    "source": {
+      "type": "link"
+    },
+    "format": "xdelta"
+  }
+]

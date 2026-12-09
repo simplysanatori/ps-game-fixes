@@ -1,0 +1,24 @@
+[
+  {
+    "id": "ps2-slpm-66750-english",
+    "console": "ps2",
+    "kind": "disc_patch",
+    "category": "translation",
+    "name": "English Translation",
+    "title": "Final Fantasy XII International Zodiac Job System (Japan)",
+    "serials": [
+      "SLPM-66750"
+    ],
+    "author": "ffgriever",
+    "author_url": "https://www.romhacking.net/translations/2723/",
+    "licence": "Not stated",
+    "homepage": "https://www.romhacking.net/translations/2723/",
+    "updated": "2016-09-16",
+    "notes": "Version 023. Needs the US disc (SLUS-20963) as well, for its English data.",
+    "verified": false,
+    "recommended": false,
+    "source": {
+      "type": "link"
+    }
+  }
+]

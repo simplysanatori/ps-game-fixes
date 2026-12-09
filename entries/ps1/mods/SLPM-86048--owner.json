@@ -1,0 +1,25 @@
+[
+  {
+    "id": "ps1-slpm-86048-english",
+    "console": "ps1",
+    "kind": "disc_patch",
+    "category": "translation",
+    "name": "English Translation",
+    "title": "Policenauts (Japan)",
+    "serials": [
+      "SLPM-86048",
+      "SLPM-86049"
+    ],
+    "author": "JunkerHQ",
+    "author_url": "https://www.romhacking.net/translations/1422/",
+    "licence": "Not stated",
+    "homepage": "https://www.romhacking.net/translations/1422/",
+    "updated": "2016-10-07",
+    "notes": "Version 1.0. Both discs.",
+    "verified": false,
+    "recommended": false,
+    "source": {
+      "type": "link"
+    }
+  }
+]

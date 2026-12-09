@@ -60,7 +60,7 @@ The **Patches** list shows an index's widescreen and 60 FPS patches first, as TW
 - `gameshark`: PS1. `lines`: the codes as DuckStation's cheat files have them (`80012345 0001`).
 - `cwcheat`: PSP. `lines`: `_L 0x....` lines as PPSSPP's `cheat.db` has them.
 - `rpcs3_patch`: PS3. `yaml`: the patch block exactly as RPCS3's patch file has it, with `hash`.
-- `disc_patch`: a patch the player applies to their own disc image (`xdelta`, `ppf`, `ips`, `bps`): `format` and `source` (below). Translations and restorations go here.
+- `disc_patch`: a patch the player applies to their own disc image (`xdelta`, `ppf`, `ips`, `bps`): `format` and `source` (below). Leave `format` out until the download is checked; the entry is then flagged incomplete. Translations and restorations go here.
 - `settings`: only `settings`.
 
 `category`: `widescreen`, `framerate`, `fix`, `graphics`, `controls`, `gameplay`, `cheat`, `translation`, `region`, `mod`.

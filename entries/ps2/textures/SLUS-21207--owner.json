@@ -22,5 +22,28 @@
     },
     "format": "zip",
     "layout": "single"
+  },
+  {
+    "id": "ps2-slus-21207-hd-remaster",
+    "console": "ps2",
+    "name": "HD Remaster",
+    "title": "Dragon Quest VIII - Journey of the Cursed King (USA)",
+    "serials": [
+      "SLUS-21207"
+    ],
+    "author": "Panda_Venom",
+    "author_url": "https://ko-fi.com/pandavenom",
+    "licence": "Not stated",
+    "homepage": "https://gbatemp.net/threads/dragon-quest-viii-journey-of-the-cursed-king-usa-hd-remaster-wip-70.612500/",
+    "updated": "2023-10-28",
+    "notes": "More detailed textures, high-resolution menu and portraits. Version 0.7, about 70% done; the menu has small glitches. Size not checked yet.",
+    "verified": false,
+    "recommended": false,
+    "emulator": "pcsx2",
+    "source": {
+      "type": "link"
+    },
+    "format": "7z",
+    "layout": "single"
   }
 ]

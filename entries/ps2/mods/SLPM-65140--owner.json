@@ -1,0 +1,25 @@
+[
+  {
+    "id": "ps2-slpm-65140-english",
+    "console": "ps2",
+    "kind": "disc_patch",
+    "category": "translation",
+    "name": "English Translation",
+    "title": "JoJo no Kimyou na Bouken: Ougon no Kaze (Japan)",
+    "serials": [
+      "SLPM-65140"
+    ],
+    "author": "Hudgyn Sasdarl",
+    "author_url": "https://www.romhacking.net/translations/5960/",
+    "licence": "Not stated",
+    "homepage": "https://www.romhacking.net/translations/5960/",
+    "updated": "2026-08-30",
+    "notes": "Version 3.005.",
+    "verified": false,
+    "recommended": false,
+    "source": {
+      "type": "link"
+    },
+    "format": "xdelta"
+  }
+]

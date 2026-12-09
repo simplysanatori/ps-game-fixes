@@ -1,0 +1,24 @@
+[
+  {
+    "id": "ps2-slpm-65797-english",
+    "console": "ps2",
+    "kind": "disc_patch",
+    "category": "translation",
+    "name": "English Translation",
+    "title": "Dragon Quest & Final Fantasy in Itadaki Street Special (Japan)",
+    "serials": [
+      "SLPM-65797"
+    ],
+    "author": "Choppasmith",
+    "author_url": "https://www.romhacking.net/translations/3191/",
+    "licence": "Not stated",
+    "homepage": "https://www.romhacking.net/translations/3191/",
+    "updated": "2021-10-24",
+    "notes": "Version 3.7.",
+    "verified": false,
+    "recommended": false,
+    "source": {
+      "type": "link"
+    }
+  }
+]

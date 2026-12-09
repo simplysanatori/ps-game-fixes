@@ -1,0 +1,26 @@
+[
+  {
+    "id": "ps2-slus-21842-ai-upscaled",
+    "console": "ps2",
+    "name": "AI Upscaled Textures",
+    "title": "Dragon Ball Z: Infinite World (USA)",
+    "serials": [
+      "SLUS-21842"
+    ],
+    "author": "Sal9im",
+    "author_url": "https://ko-fi.com/sal9im",
+    "licence": "Not stated",
+    "homepage": "https://gbatemp.net/threads/my-texture-pack-collection.660375/",
+    "updated": "2025-06-13",
+    "notes": "AI-upscaled textures. About 678 MB (RAR).",
+    "verified": false,
+    "recommended": false,
+    "emulator": "pcsx2",
+    "source": {
+      "type": "gdrive",
+      "file_id": "19t7Y2da-EfIlpskDG6ZMQSDaDrMiDjM-"
+    },
+    "format": "rar",
+    "layout": "single"
+  }
+]

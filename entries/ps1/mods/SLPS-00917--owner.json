@@ -1,0 +1,24 @@
+[
+  {
+    "id": "ps1-slps-00917-english",
+    "console": "ps1",
+    "kind": "disc_patch",
+    "category": "translation",
+    "name": "English Translation",
+    "title": "Clock Tower: The First Fear (Japan)",
+    "serials": [
+      "SLPS-00917"
+    ],
+    "author": "arcraith",
+    "author_url": "https://www.romhacking.net/translations/2337/",
+    "licence": "Not stated",
+    "homepage": "https://www.romhacking.net/translations/2337/",
+    "updated": "2016-07-10",
+    "notes": "Version 1.1. Applied to Track 1 of a multi-bin Redump rip.",
+    "verified": false,
+    "recommended": false,
+    "source": {
+      "type": "link"
+    }
+  }
+]

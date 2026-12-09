@@ -1,0 +1,26 @@
+[
+  {
+    "id": "ps2-sles-55605-ai-upscaled",
+    "console": "ps2",
+    "name": "AI Upscaled Textures",
+    "title": "Naruto Shippuden: Ultimate Ninja 5 (Europe)",
+    "serials": [
+      "SLES-55605"
+    ],
+    "author": "Sal9im",
+    "author_url": "https://ko-fi.com/sal9im",
+    "licence": "Not stated",
+    "homepage": "https://gbatemp.net/threads/my-texture-pack-collection.660375/",
+    "updated": "2025-06-13",
+    "notes": "AI-upscaled textures. About 2.5 GB (RAR).",
+    "verified": false,
+    "recommended": false,
+    "emulator": "pcsx2",
+    "source": {
+      "type": "gdrive",
+      "file_id": "1N_M75nQdi5uX41iWmcPD7nxs_fbfIXF8"
+    },
+    "format": "rar",
+    "layout": "single"
+  }
+]

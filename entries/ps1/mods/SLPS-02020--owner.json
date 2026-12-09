@@ -1,0 +1,25 @@
+[
+  {
+    "id": "ps1-slps-02020-english",
+    "console": "ps1",
+    "kind": "disc_patch",
+    "category": "translation",
+    "name": "English Translation",
+    "title": "Ace Combat 3: Electrosphere (Japan)",
+    "serials": [
+      "SLPS-02020"
+    ],
+    "author": "Team NEMO",
+    "author_url": "https://www.romhacking.net/translations/2307/",
+    "licence": "Not stated",
+    "homepage": "https://www.romhacking.net/translations/2307/",
+    "updated": "2026-03-03",
+    "notes": "Version 0.9b3. The Japanese release, with its full story.",
+    "verified": false,
+    "recommended": false,
+    "source": {
+      "type": "link"
+    },
+    "format": "xdelta"
+  }
+]

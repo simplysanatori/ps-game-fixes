@@ -1,0 +1,24 @@
+[
+  {
+    "id": "ps1-slps-00017-english",
+    "console": "ps1",
+    "kind": "disc_patch",
+    "category": "translation",
+    "name": "English Translation",
+    "title": "King's Field (Japan)",
+    "serials": [
+      "SLPS-00017"
+    ],
+    "author": "John Osborne",
+    "author_url": "https://www.romhacking.net/translations/1067/",
+    "licence": "Not stated",
+    "homepage": "https://www.romhacking.net/translations/1067/",
+    "updated": "2018-04-22",
+    "notes": "Version 1.0. The first King's Field, released only in Japan.",
+    "verified": false,
+    "recommended": false,
+    "source": {
+      "type": "link"
+    }
+  }
+]

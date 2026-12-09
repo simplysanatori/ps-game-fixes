@@ -1,0 +1,24 @@
+[
+  {
+    "id": "ps2-slpm-66140-english",
+    "console": "ps2",
+    "kind": "disc_patch",
+    "category": "translation",
+    "name": "English Translation",
+    "title": "Marie to Elie no Atelier: Salburg no Renkinjutsushi 1 & 2 (Japan)",
+    "serials": [
+      "SLPM-66140"
+    ],
+    "author": "RyleFury",
+    "author_url": "https://www.romhacking.net/translations/3494/",
+    "licence": "Not stated",
+    "homepage": "https://www.romhacking.net/translations/3494/",
+    "updated": "2018-06-02",
+    "notes": "Version 1.01.",
+    "verified": false,
+    "recommended": false,
+    "source": {
+      "type": "link"
+    }
+  }
+]

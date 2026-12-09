@@ -1,0 +1,26 @@
+[
+  {
+    "id": "ps2-slus-21595-ai-upscaled",
+    "console": "ps2",
+    "name": "AI Upscaled Textures",
+    "title": "TMNT (USA)",
+    "serials": [
+      "SLUS-21595"
+    ],
+    "author": "Sal9im",
+    "author_url": "https://ko-fi.com/sal9im",
+    "licence": "Not stated",
+    "homepage": "https://gbatemp.net/threads/my-texture-pack-collection.660375/",
+    "updated": "2025-06-13",
+    "notes": "AI-upscaled textures. About 809 MB (RAR).",
+    "verified": false,
+    "recommended": false,
+    "emulator": "pcsx2",
+    "source": {
+      "type": "gdrive",
+      "file_id": "1B3S0UEnPqN0RMSwGAyH0L6KUQi84T__L"
+    },
+    "format": "rar",
+    "layout": "single"
+  }
+]

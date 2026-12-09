@@ -1,0 +1,26 @@
+[
+  {
+    "id": "ps2-slus-21227-ai-upscaled",
+    "console": "ps2",
+    "name": "AI Upscaled Textures",
+    "title": "Dragon Ball Z: Budokai Tenkaichi (USA)",
+    "serials": [
+      "SLUS-21227"
+    ],
+    "author": "Sal9im",
+    "author_url": "https://ko-fi.com/sal9im",
+    "licence": "Not stated",
+    "homepage": "https://gbatemp.net/threads/my-texture-pack-collection.660375/",
+    "updated": "2025-06-13",
+    "notes": "AI-upscaled textures. About 1.5 GB (RAR).",
+    "verified": false,
+    "recommended": false,
+    "emulator": "pcsx2",
+    "source": {
+      "type": "gdrive",
+      "file_id": "1_fh9r6JRC3z8l98amFxXjZ21aGi4y0rP"
+    },
+    "format": "rar",
+    "layout": "single"
+  }
+]

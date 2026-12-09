@@ -1,0 +1,24 @@
+[
+  {
+    "id": "psp-npjh-50588-english",
+    "console": "psp",
+    "kind": "disc_patch",
+    "category": "translation",
+    "name": "English Translation",
+    "title": "Digimon World Re:Digitize (Japan)",
+    "serials": [
+      "NPJH-50588"
+    ],
+    "author": "Operation Decoded",
+    "author_url": "https://www.romhacking.net/translations/1965/",
+    "licence": "Not stated",
+    "homepage": "https://www.romhacking.net/translations/1965/",
+    "updated": "2016-02-29",
+    "notes": "Version 1.1.",
+    "verified": false,
+    "recommended": false,
+    "source": {
+      "type": "link"
+    }
+  }
+]

@@ -1,0 +1,24 @@
+[
+  {
+    "id": "ps1-slpm-86023-english",
+    "console": "ps1",
+    "kind": "disc_patch",
+    "category": "translation",
+    "name": "English Translation",
+    "title": "Castlevania: Symphony of the Night (Japan)",
+    "serials": [
+      "SLPM-86023"
+    ],
+    "author": "Gemini",
+    "author_url": "https://www.romhacking.net/translations/1427/",
+    "licence": "Not stated",
+    "homepage": "https://www.romhacking.net/translations/1427/",
+    "updated": "2017-09-08",
+    "notes": "Version 1.0. For the Japanese release.",
+    "verified": false,
+    "recommended": false,
+    "source": {
+      "type": "link"
+    }
+  }
+]

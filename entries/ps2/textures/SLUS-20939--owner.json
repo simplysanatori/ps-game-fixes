@@ -1,0 +1,26 @@
+[
+  {
+    "id": "ps2-slus-20939-ai-upscaled",
+    "console": "ps2",
+    "name": "AI Upscaled Textures",
+    "title": "Viewtiful Joe 2 (USA)",
+    "serials": [
+      "SLUS-20939"
+    ],
+    "author": "Sal9im",
+    "author_url": "https://ko-fi.com/sal9im",
+    "licence": "Not stated",
+    "homepage": "https://gbatemp.net/threads/my-texture-pack-collection.660375/",
+    "updated": "2025-06-13",
+    "notes": "AI-upscaled textures. About 1.9 GB (RAR).",
+    "verified": false,
+    "recommended": false,
+    "emulator": "pcsx2",
+    "source": {
+      "type": "gdrive",
+      "file_id": "1zK036d-FI7xNBmqiskaGtNgxxLg69Mlu"
+    },
+    "format": "rar",
+    "layout": "single"
+  }
+]

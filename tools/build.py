@@ -189,7 +189,9 @@ def check_mod(entry, bad, incomplete):
     elif "code_name" in entry:
         bad("code_name is for kind builtin")
     if kind == "disc_patch":
-        if entry.get("format") not in DISC_FORMATS:
+        if "format" not in entry:
+            incomplete("no patch format yet")
+        elif entry["format"] not in DISC_FORMATS:
             bad("disc_patch format must be xdelta, ppf, ips or bps")
         check_source(entry.get("source"), bad)
     elif "format" in entry or "source" in entry:

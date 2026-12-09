@@ -1,0 +1,25 @@
+[
+  {
+    "id": "ps1-slps-01770-english",
+    "console": "ps1",
+    "kind": "disc_patch",
+    "category": "translation",
+    "name": "English Translation",
+    "title": "Tales of Phantasia (Japan)",
+    "serials": [
+      "SLPS-01770"
+    ],
+    "author": "Phantasian Productions",
+    "author_url": "https://www.romhacking.net/translations/1787/",
+    "licence": "Not stated",
+    "homepage": "https://www.romhacking.net/translations/1787/",
+    "updated": "2024-07-01",
+    "notes": "Version pre-1.1 test fix.",
+    "verified": false,
+    "recommended": false,
+    "source": {
+      "type": "link"
+    },
+    "format": "xdelta"
+  }
+]

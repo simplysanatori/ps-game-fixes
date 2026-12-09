@@ -1,0 +1,24 @@
+[
+  {
+    "id": "ps2-slps-25505-english",
+    "console": "ps2",
+    "kind": "disc_patch",
+    "category": "translation",
+    "name": "English Translation",
+    "title": "Namco x Capcom (Japan)",
+    "serials": [
+      "SLPS-25505"
+    ],
+    "author": "TransGen",
+    "author_url": "https://www.romhacking.net/translations/1270/",
+    "licence": "Not stated",
+    "homepage": "https://www.romhacking.net/translations/1270/",
+    "updated": "2016-04-22",
+    "notes": "Version Final-A-.",
+    "verified": false,
+    "recommended": false,
+    "source": {
+      "type": "link"
+    }
+  }
+]

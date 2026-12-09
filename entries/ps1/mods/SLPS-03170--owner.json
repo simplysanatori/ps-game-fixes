@@ -1,0 +1,24 @@
+[
+  {
+    "id": "ps1-slps-03170-english",
+    "console": "ps1",
+    "kind": "disc_patch",
+    "category": "translation",
+    "name": "English Translation",
+    "title": "Shin Megami Tensei (Japan)",
+    "serials": [
+      "SLPS-03170"
+    ],
+    "author": "Fothsid",
+    "author_url": "https://www.romhacking.net/translations/6610/",
+    "licence": "Not stated",
+    "homepage": "https://www.romhacking.net/translations/6610/",
+    "updated": "2022-08-10",
+    "notes": "Version 1.1.",
+    "verified": false,
+    "recommended": false,
+    "source": {
+      "type": "link"
+    }
+  }
+]

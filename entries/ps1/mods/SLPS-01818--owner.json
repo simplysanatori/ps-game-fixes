@@ -1,0 +1,25 @@
+[
+  {
+    "id": "ps1-slps-01818-english",
+    "console": "ps1",
+    "kind": "disc_patch",
+    "category": "translation",
+    "name": "English Translation",
+    "title": "Langrisser IV (Japan)",
+    "serials": [
+      "SLPS-01818"
+    ],
+    "author": "Kil",
+    "author_url": "https://www.romhacking.net/translations/1711/",
+    "licence": "Not stated",
+    "homepage": "https://www.romhacking.net/translations/1711/",
+    "updated": "2016-07-10",
+    "notes": "Version 1.3. Applied to Track 1 of a multi-bin Redump rip.",
+    "verified": false,
+    "recommended": false,
+    "source": {
+      "type": "link"
+    },
+    "format": "xdelta"
+  }
+]

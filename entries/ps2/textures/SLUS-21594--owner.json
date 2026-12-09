@@ -1,0 +1,26 @@
+[
+  {
+    "id": "ps2-slus-21594-ai-upscaled",
+    "console": "ps2",
+    "name": "AI Upscaled Textures",
+    "title": "Naruto: Uzumaki Chronicles 2 (USA)",
+    "serials": [
+      "SLUS-21594"
+    ],
+    "author": "Sal9im",
+    "author_url": "https://ko-fi.com/sal9im",
+    "licence": "Not stated",
+    "homepage": "https://gbatemp.net/threads/my-texture-pack-collection.660375/",
+    "updated": "2025-06-13",
+    "notes": "AI-upscaled textures. About 1.2 GB (RAR).",
+    "verified": false,
+    "recommended": false,
+    "emulator": "pcsx2",
+    "source": {
+      "type": "gdrive",
+      "file_id": "1k13gL1V1Nl0sez5tiwSTfetTg-bhrTWn"
+    },
+    "format": "rar",
+    "layout": "single"
+  }
+]

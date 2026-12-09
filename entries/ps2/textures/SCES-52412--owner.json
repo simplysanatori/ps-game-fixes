@@ -1,0 +1,26 @@
+[
+  {
+    "id": "ps2-sces-52412-ai-upscaled",
+    "console": "ps2",
+    "name": "AI Upscaled Textures",
+    "title": "Jackie Chan Adventures (Europe)",
+    "serials": [
+      "SCES-52412"
+    ],
+    "author": "Sal9im",
+    "author_url": "https://ko-fi.com/sal9im",
+    "licence": "Not stated",
+    "homepage": "https://gbatemp.net/threads/my-texture-pack-collection.660375/",
+    "updated": "2025-06-13",
+    "notes": "AI-upscaled textures. About 198 MB (RAR).",
+    "verified": false,
+    "recommended": false,
+    "emulator": "pcsx2",
+    "source": {
+      "type": "gdrive",
+      "file_id": "1-04EmJaT84GRgqXQY8xywEd2oEVfesY_"
+    },
+    "format": "rar",
+    "layout": "single"
+  }
+]

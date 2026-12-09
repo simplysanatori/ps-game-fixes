@@ -1,0 +1,25 @@
+[
+  {
+    "id": "ps1-slps-01556-english",
+    "console": "ps1",
+    "kind": "disc_patch",
+    "category": "translation",
+    "name": "English Translation",
+    "title": "LSD: Dream Emulator (Japan)",
+    "serials": [
+      "SLPS-01556"
+    ],
+    "author": "Mr.Nobody",
+    "author_url": "https://www.romhacking.net/translations/5523/",
+    "licence": "Not stated",
+    "homepage": "https://www.romhacking.net/translations/5523/",
+    "updated": "2020-05-01",
+    "notes": "Version 1.0.",
+    "verified": false,
+    "recommended": false,
+    "source": {
+      "type": "link"
+    },
+    "format": "ppf"
+  }
+]

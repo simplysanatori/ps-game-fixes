@@ -1,0 +1,24 @@
+[
+  {
+    "id": "psp-uljs-00343-english",
+    "console": "psp",
+    "kind": "disc_patch",
+    "category": "translation",
+    "name": "English Translation",
+    "title": "Tantei Opera Milky Holmes (Japan)",
+    "serials": [
+      "ULJS-00343"
+    ],
+    "author": "desuwa",
+    "author_url": "https://www.romhacking.net/translations/2256/",
+    "licence": "Not stated",
+    "homepage": "https://www.romhacking.net/translations/2256/",
+    "updated": "2014-08-11",
+    "notes": "Version 0.4.",
+    "verified": false,
+    "recommended": false,
+    "source": {
+      "type": "link"
+    }
+  }
+]

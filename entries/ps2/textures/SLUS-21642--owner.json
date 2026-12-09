@@ -1,0 +1,26 @@
+[
+  {
+    "id": "ps2-slus-21642-ai-upscaled",
+    "console": "ps2",
+    "name": "AI Upscaled Textures",
+    "title": "Sonic Riders: Zero Gravity (USA)",
+    "serials": [
+      "SLUS-21642"
+    ],
+    "author": "Sal9im",
+    "author_url": "https://ko-fi.com/sal9im",
+    "licence": "Not stated",
+    "homepage": "https://gbatemp.net/threads/my-texture-pack-collection.660375/",
+    "updated": "2025-06-13",
+    "notes": "AI-upscaled textures. About 921 MB (RAR).",
+    "verified": false,
+    "recommended": false,
+    "emulator": "pcsx2",
+    "source": {
+      "type": "gdrive",
+      "file_id": "1g7HZv9IaasL4J1AD5IxGskZQ7437AyaK"
+    },
+    "format": "rar",
+    "layout": "single"
+  }
+]

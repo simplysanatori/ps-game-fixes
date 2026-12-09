@@ -1,0 +1,24 @@
+[
+  {
+    "id": "ps1-slps-02100-english",
+    "console": "ps1",
+    "kind": "disc_patch",
+    "category": "translation",
+    "name": "English Translation",
+    "title": "Persona 2: Innocent Sin (Japan)",
+    "serials": [
+      "SLPS-02100"
+    ],
+    "author": "Gemini",
+    "author_url": "https://www.romhacking.net/translations/1249/",
+    "licence": "Not stated",
+    "homepage": "https://www.romhacking.net/translations/1249/",
+    "updated": "2016-07-05",
+    "notes": "Version 1.0a.",
+    "verified": false,
+    "recommended": false,
+    "source": {
+      "type": "link"
+    }
+  }
+]

@@ -1,0 +1,26 @@
+[
+  {
+    "id": "ps2-slus-21727-ai-upscaled",
+    "console": "ps2",
+    "name": "AI Upscaled Textures",
+    "title": "Naruto: Ultimate Ninja 3 (USA)",
+    "serials": [
+      "SLUS-21727"
+    ],
+    "author": "Sal9im",
+    "author_url": "https://ko-fi.com/sal9im",
+    "licence": "Not stated",
+    "homepage": "https://gbatemp.net/threads/my-texture-pack-collection.660375/",
+    "updated": "2025-06-13",
+    "notes": "AI-upscaled textures. About 1.3 GB (RAR).",
+    "verified": false,
+    "recommended": false,
+    "emulator": "pcsx2",
+    "source": {
+      "type": "gdrive",
+      "file_id": "1wbuOCR8ZH_eVLQMVGgzUyGJBYTK1EcYN"
+    },
+    "format": "rar",
+    "layout": "single"
+  }
+]

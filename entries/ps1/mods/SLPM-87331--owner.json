@@ -1,0 +1,25 @@
+[
+  {
+    "id": "ps1-slpm-87331-english",
+    "console": "ps1",
+    "kind": "disc_patch",
+    "category": "translation",
+    "name": "English Translation",
+    "title": "Front Mission 2 (Japan)",
+    "serials": [
+      "SLPM-87331",
+      "SLPM-87397"
+    ],
+    "author": "Front Mission 5 Team",
+    "author_url": "https://www.romhacking.net/translations/1750/",
+    "licence": "Not stated",
+    "homepage": "https://www.romhacking.net/translations/1750/",
+    "updated": "2017-01-28",
+    "notes": "Version Patch F. For the reprints. The original disc (SLPS-01000) needs the included conversion tool first. Some event text is in an included text file. The team asks that the patch is not re-shared.",
+    "verified": false,
+    "recommended": false,
+    "source": {
+      "type": "link"
+    }
+  }
+]

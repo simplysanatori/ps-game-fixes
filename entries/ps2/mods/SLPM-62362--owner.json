@@ -1,0 +1,24 @@
+[
+  {
+    "id": "ps2-slpm-62362-english",
+    "console": "ps2",
+    "kind": "disc_patch",
+    "category": "translation",
+    "name": "English Translation",
+    "title": "Phantasy Star Generation:1 (Japan)",
+    "serials": [
+      "SLPM-62362"
+    ],
+    "author": "Kyence",
+    "author_url": "https://www.romhacking.net/translations/1755/",
+    "licence": "Not stated",
+    "homepage": "https://www.romhacking.net/translations/1755/",
+    "updated": "2026-04-08",
+    "notes": "Version 3.03.",
+    "verified": false,
+    "recommended": false,
+    "source": {
+      "type": "link"
+    }
+  }
+]

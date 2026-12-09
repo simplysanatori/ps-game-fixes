@@ -1,0 +1,24 @@
+[
+  {
+    "id": "psp-uljm-05127-english",
+    "console": "psp",
+    "kind": "disc_patch",
+    "category": "translation",
+    "name": "English Translation",
+    "title": "Dragon Quest & Final Fantasy in Itadaki Street Portable (Japan)",
+    "serials": [
+      "ULJM-05127"
+    ],
+    "author": "MortoQueiba",
+    "author_url": "https://www.romhacking.net/translations/2077/",
+    "licence": "Not stated",
+    "homepage": "https://www.romhacking.net/translations/2077/",
+    "updated": "2017-05-22",
+    "notes": "Version PreRelease 3.",
+    "verified": false,
+    "recommended": false,
+    "source": {
+      "type": "link"
+    }
+  }
+]
