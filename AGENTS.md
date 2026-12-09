@@ -1,18 +1,35 @@
 # AGENTS.md
 
-Technical detail kept out of the README: how the repo is laid out and how an entry is added. The layout follows [gc-wii-game-fixes](https://github.com/simplysanatori/gc-wii-game-fixes) wherever the systems allow it. PSXR reads `catalog/`.
+Technical detail kept out of the README: how the repo is laid out and how a fix or an entry is added. The layout follows [ds-gba-game-fixes](https://github.com/simplysanatori/ds-gba-game-fixes): big upstream databases are indexed at a pinned commit, never copied. Linked downloads (texture packs, mods, disc patches) use the entry format of [gc-wii-game-fixes](https://github.com/simplysanatori/gc-wii-game-fixes), which Boto VR reads. PSXR reads `catalog/`, `patches/` and `cheats/`.
 
 ## Layout
 
 ```
-entries/<console>/mods/<serial>--<slug>.json      patches, mods and settings of one game (a list of entries)
-entries/<console>/textures/<serial>--<slug>.json  texture packs of one game (a list of entries)
-entries/<console>/cheats/<source>.json            cheat collections (one file per source)
-catalog/mods.json, textures.json, cheats.json     built from entries/ by tools/build.py; what PSXR reads
+games/<console>/<game>-<region>/                  our own fixes: README.md, AGENTS.md, the patch or codes, images/
+patches/<source>-index.tsv                        which upstream patch is for which game (built, see Indexes)
+cheats/<source>-index.tsv                         which upstream cheat file is for which game (built, see Indexes)
+entries/<console>/mods/<serial>--<slug>.json      linked mods, disc patches and single codes of one game
+entries/<console>/textures/<serial>--<slug>.json  linked texture packs of one game
+entries/<console>/cheats/<source>.json            cheat collections, one file per source
+catalog/mods.json, textures.json, cheats.json     built from entries/ and games/ by tools/build.py
 docs/USER_GUIDE.md                                how patches, mods and texture packs are installed
 notes/research/                                   working notes from searches, not read by anything
-tools/build.py                                    checks every entry and writes catalog/
+tools/                                            build.py and the index builders, each with its test
 ```
+
+## Indexes
+
+Each index lists one upstream database at one commit: one line a patch or file, with the game's serial (and CRC or hash), the upstream file name, its size and SHA-256, and the patch name exactly as upstream has it. Nothing upstream is stored here. An index carries its source's licence in its header, with the source, the commit and what was reduced; the repository's MIT licence covers the tools, not the indexes. PSXR pins this repo's commit and each source's, and reads an index only from the pinned commit. Each builder has `--check <file>` and a test.
+
+| Index | Source | Gives |
+|---|---|---|
+| `patches/pcsx2-index.tsv` | [pcsx2_patches](https://github.com/PCSX2/pcsx2_patches) (PCSX2 and ARMSX2 ship it as `patches.zip`) | PS2 widescreen, 60 FPS, no-interlace, fixes, by serial and CRC |
+| `patches/rpcs3-index.tsv` | RPCS3's patch file | PS3 patches by serial and PPU hash |
+| `patches/ppsspp-compat-index.tsv` | PPSSPP `assets/compat.ini` | PSP fixes PPSSPP applies by itself, for the Mods tab to show |
+| `cheats/libretro-index.tsv` | [libretro-database](https://github.com/libretro/libretro-database) `cht/` (CC-BY-SA-4.0) | PS1 and PSP cheat files by serial |
+| `cheats/<db>-index.tsv` | the PSP cheat database and PS2 pnach collections chosen from notes/research/cheats.md | as above |
+
+The **Patches** list shows an index's widescreen and 60 FPS patches first, as TWiLight Menu++'s widescreen hacks are in ds-gba-game-fixes. An entry in `entries/` can point at an index line (`kind` `builtin`) to give it a badge or notes.
 
 - `<console>`: `ps1`, `ps2`, `psp`, `ps3`.
 - A game is named by its disc serial as Redump writes it, upper case with a dash: `SLUS-20946` (PS2), `SCUS-94900` (PS1), `ULUS-10041` (PSP), `BLUS-30443` / `NPUB-30001` (PS3). An entry file is named after the first serial it lists, then `--` and a short slug of who added it, so two searches never write the same file. tools/build.py joins every file of a game.
