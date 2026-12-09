@@ -42,7 +42,3 @@ https://ko-fi.com/sana748653
 ## Licence
 
 MIT, for the list and the fixes made here. Linked work by other people keeps its own licence, and the indexes keep their sources' (see each file's header). Codes are credited to their authors.
-
-## How this was made
-
-I started this project and used AI (Claude) to speed up development. I write, review and fix code by hand all the way through, keep the AI's work checked and reined in, and aim to keep the patches as lightweight as possible.
