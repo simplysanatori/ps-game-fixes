@@ -14,11 +14,15 @@
     "licence": "Not stated",
     "homepage": "https://github.com/gothamor/tokimeki-memorial-english-patch",
     "updated": "2026-12-05",
-    "notes": "Version 1.0. A patcher program (Python, or Windows, Linux and macOS apps), not a patch file. Only for the PlayStation the Best release as a two-track BIN/CUE; it checks the disc and stops on any other.",
+    "notes": "Version 1.0. Only for the PlayStation the Best release as a two-track BIN/CUE (not CHD); the disc is checked before anything is written.",
     "verified": false,
     "recommended": false,
     "source": {
-      "type": "link"
-    }
+      "type": "https",
+      "url": "https://raw.githubusercontent.com/gothamor/tokimeki-memorial-english-patch/3ac0e4111e9f54887a91b585d6f9af2b5c698df3/app/data/english.tkp",
+      "size": 2034881,
+      "sha256": "35266a269602ef87e3baf838d6417bd8f30dc0d6abb35198200d3fc1af40e0a8"
+    },
+    "format": "tkp"
   }
 ]

@@ -29,7 +29,7 @@ SOURCES = {"github_release": ["repo", "tag", "asset_pattern"],
            "github_repo_path": ["repo", "ref", "path"], "gamebanana": ["mod"],
            "gdrive": ["file_id"], "gdrive_folder": ["folder_id", "file_pattern"],
            "mega": ["link"], "https": ["url"], "link": []}
-DISC_FORMATS = {"xdelta", "ppf", "ips", "bps"}
+DISC_FORMATS = {"xdelta", "ppf", "ips", "bps", "tkp"}
 
 COMMON = {"id": str, "console": str, "name": str, "title": str, "serials": list, "author": str,
           "licence": str, "homepage": str, "notes": str, "verified": bool, "recommended": bool}
@@ -192,7 +192,7 @@ def check_mod(entry, bad, incomplete):
         if "format" not in entry:
             incomplete("no patch format yet")
         elif entry["format"] not in DISC_FORMATS:
-            bad("disc_patch format must be xdelta, ppf, ips or bps")
+            bad("disc_patch format must be xdelta, ppf, ips, bps or tkp")
         check_source(entry.get("source"), bad)
     elif "format" in entry or "source" in entry:
         bad("format and source are for kind disc_patch")
